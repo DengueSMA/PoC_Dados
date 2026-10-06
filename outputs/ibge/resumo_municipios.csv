@@ -1,0 +1,5 @@
+municipio,uf,ibge7,n_setores,pop_setores_v0001,setores_sem_populacao,crs_setores,arquivo_malha_setores,n_bairros,pop_bairros_v0001,bairros_sem_populacao,crs_bairros,arquivo_malha_bairros,exemplos_bairros
+sao_jose_dos_campos,SP,3549904,1554,697054,0,EPSG:4674,SP_setores_CD2022.gpkg,37,763210,0,EPSG:4674,SP_bairros_CD2022.gpkg,Setor Socioeconômico 15; Setor Socioeconômico 12; Setor Socioeconômico 27; Setor Socioeconômico 01; Setor Socioeconômico 01
+ouro_preto,MG,3146107,202,74847,0,EPSG:4674,MG_setores_CD2022.gpkg,0,0,0,EPSG:4674,MG_bairros_CD2022.gpkg,
+resende,RJ,3304201,374,129612,0,EPSG:4674,RJ_setores_CD2022.gpkg,66,91122,1,EPSG:4674,RJ_bairros_CD2022.gpkg,Cidade da Alegria; Paraíso; Vila Julieta; Cabral; Vila Itapuca
+recife,PE,2611606,2836,1488924,0,EPSG:4674,PE_setores_CD2022.gpkg,95,1489461,0,EPSG:4674,PE_bairros_CD2022.gpkg,Boa Viagem; Várzea; Cohab; Imbiribeira; Iputinga

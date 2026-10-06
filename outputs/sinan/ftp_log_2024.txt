@@ -1,0 +1,1 @@
+{'ano': 2024, 'arquivo': 'DENGBR24.dbc', 'pasta_ftp': 'FINAIS', 'data_arquivo_ftp': '02-27-26 11:06AM', 'bytes_dbc': 287558389, 'registros_brasil': 6564924, 'n_colunas': 121, 'registros_3_municipios': 116917, 'seg_download': 42.1, 'seg_total': 104.5}

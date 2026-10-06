@@ -1,0 +1,191 @@
+{
+ "v1": {
+  "record_id": "17228633",
+  "doi": "10.5281/zenodo.17228633",
+  "concept_doi": "10.5281/zenodo.17228632",
+  "titulo": "Structured Dengue Data for São José dos Campos, Ouro Preto, and Resende (2014–2024)",
+  "data_publicacao": "2025-09-29",
+  "versao_declarada": null,
+  "licenca": {
+   "id": "cc-by-4.0"
+  },
+  "autores": [
+   "Ferreira Quintão Moreira, Lucas"
+  ],
+  "related_identifiers": null,
+  "criado": "2025-09-29T19:56:41.381230+00:00",
+  "atualizado": "2026-01-26T18:29:35.080051+00:00",
+  "arquivos": [
+   {
+    "key": "datasets.zip",
+    "size": 32147,
+    "checksum": "md5:de0f0fe19cf6cb9f9e1d48115117b52d",
+    "conteudo": [
+     [
+      "datasets/",
+      0
+     ],
+     [
+      "datasets/resende/",
+      0
+     ],
+     [
+      "datasets/resende/r22_resende.csv",
+      278
+     ],
+     [
+      "datasets/resende/r21_resende.csv",
+      233
+     ],
+     [
+      "datasets/resende/r23_resende.csv",
+      256
+     ],
+     [
+      "datasets/resende/r1_resende.csv",
+      20698
+     ],
+     [
+      "datasets/sao_jose_dos_campos/",
+      0
+     ],
+     [
+      "datasets/sao_jose_dos_campos/r21_sao_jose_dos_campos.csv",
+      245
+     ],
+     [
+      "datasets/sao_jose_dos_campos/r1_sao_jose_dos_campos.csv",
+      21691
+     ],
+     [
+      "datasets/sao_jose_dos_campos/r22_sao_jose_dos_campos.csv",
+      293
+     ],
+     [
+      "datasets/sao_jose_dos_campos/r23_sao_jose_dos_campos.csv",
+      271
+     ],
+     [
+      "datasets/ouro_preto/",
+      0
+     ],
+     [
+      "datasets/ouro_preto/r21_ouro_preto.csv",
+      202
+     ],
+     [
+      "datasets/ouro_preto/r22_ouro_preto.csv",
+      261
+     ],
+     [
+      "datasets/ouro_preto/r23_ouro_preto.csv",
+      240
+     ],
+     [
+      "datasets/ouro_preto/r1_ouro_preto.csv",
+      20143
+     ]
+    ]
+   }
+  ],
+  "url": "https://zenodo.org/records/17228633"
+ },
+ "v2": {
+  "record_id": "18377700",
+  "doi": "10.5281/zenodo.18377700",
+  "concept_doi": "10.5281/zenodo.17228632",
+  "titulo": "Structured Dengue Data for São José dos Campos, Ouro Preto, and Resende (2014–2025)",
+  "data_publicacao": "2026-01-26",
+  "versao_declarada": null,
+  "licenca": {
+   "id": "cc-by-4.0"
+  },
+  "autores": [
+   "Ferreira Quintão Moreira, Lucas"
+  ],
+  "related_identifiers": [
+   {
+    "identifier": "https://www.researchgate.net/publication/398744410_Data_Science_Approaches_for_Building_Dengue_Epidemiological_Datasets",
+    "relation": "isNewVersionOf",
+    "resource_type": "publication-conferencepaper",
+    "scheme": "url"
+   }
+  ],
+  "criado": "2026-01-26T15:20:43.711591+00:00",
+  "atualizado": "2026-03-03T18:38:59.786695+00:00",
+  "arquivos": [
+   {
+    "key": "datasets.zip",
+    "size": 30932,
+    "checksum": "md5:58fcdfacc3c947a6364cca472d9c55ee",
+    "conteudo": [
+     [
+      "datasets/",
+      0
+     ],
+     [
+      "datasets/Ouro_Preto/",
+      0
+     ],
+     [
+      "datasets/Ouro_Preto/R21_Ouro_Preto.csv",
+      203
+     ],
+     [
+      "datasets/Ouro_Preto/R22_Ouro_Preto.csv",
+      258
+     ],
+     [
+      "datasets/Ouro_Preto/R23_Ouro_Preto.csv",
+      236
+     ],
+     [
+      "datasets/Ouro_Preto/R1_Ouro_Preto.csv",
+      19602
+     ],
+     [
+      "datasets/Resende/",
+      0
+     ],
+     [
+      "datasets/Resende/R21_Resende.csv",
+      232
+     ],
+     [
+      "datasets/Resende/R23_Resende.csv",
+      401
+     ],
+     [
+      "datasets/Resende/R22_Resende.csv",
+      274
+     ],
+     [
+      "datasets/Resende/R1_Resende.csv",
+      20136
+     ],
+     [
+      "datasets/Sao_Jose_dos_Campos/",
+      0
+     ],
+     [
+      "datasets/Sao_Jose_dos_Campos/R22_Sao_Jose_dos_Campos.csv",
+      290
+     ],
+     [
+      "datasets/Sao_Jose_dos_Campos/R23_Sao_Jose_dos_Campos.csv",
+      266
+     ],
+     [
+      "datasets/Sao_Jose_dos_Campos/R21_Sao_Jose_dos_Campos.csv",
+      245
+     ],
+     [
+      "datasets/Sao_Jose_dos_Campos/R1_Sao_Jose_dos_Campos.csv",
+      21163
+     ]
+    ]
+   }
+  ],
+  "url": "https://zenodo.org/records/18377700"
+ }
+}

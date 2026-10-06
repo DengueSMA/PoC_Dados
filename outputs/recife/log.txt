@@ -1,0 +1,63 @@
+bairros distintos nos dados: 166; casam com IBGE: 94 (99.5% das notificações)
+não casados (top 15): [['SITIO DOS PINTOS', 441], ['CENTRO', 5], ['GRAAS', 4], ['ZONA RURAL', 3], ['ALTO DA BONDADE', 2], ['ALTO SANTA ISABEL', 2], ['BOLA NA REDE', 2], ['AREAIS', 2], ['BREJO', 2], ['MORRO DA CONCEIO', 2], ['ALTO JOS DO PINHO', 1], ["ALTO JOS' DO PINHO", 1], ['BOMBA DO HEMETRIO', 1], ['ALUIZIO PINTO', 1], ["CAIXA D' GUA", 1]]
+bairros IBGE sem nenhuma notificação: ['SITIO DOS PINTOS SAO BRAS']
+CLASSI_FIN     1     10   11  12   2  3     5     8  vazio
+ano_pri                                                   
+2013.0      1289      1    0   0  13  1  1955     0      0
+2014.0       364      2    0   0   0  0   799     0      0
+2015.0       352  23089   15   8   9  0  7872  3160      9
+2016.0         3  12118   28   2   2  0  4911  1527     23
+2017.0         0    959    3   0   0  0  1490     4      0
+2018.0         0   1188   18   1   0  0  1469    12      0
+2019.0         0   3968  121   8   0  0  2603   603      0
+2020.0         0   1532   11   1   0  0  1952   122      2
+2021.0         0   7407   26   6   0  0  3540     2      1
+2022.0         0   1254   34   4   0  0  1500     1      0
+2023.0         0   1392   23   1   0  0  2008    83      1
+2024.0         0   2591   28   0   0  0  7952     0      0
+2025.0         0   4961   99   9   0  0  3457   286    252
+                recurso  linhas                                                                                             colunas_lidas                 atualizado
+   Casos de Dengue 2025    9187 [CLASSI_FIN, CRITERIO, ID_BAIRRO, ID_DISTRIT, ID_MN_RESI, NM_BAIRRO, NU_ANO, SEM_NOT, SEM_PRI, TPAUTOCTO] 2026-03-07T01:10:16.454932
+   Casos de Dengue 2024   10548 [CLASSI_FIN, CRITERIO, ID_BAIRRO, ID_DISTRIT, ID_MN_RESI, NM_BAIRRO, NU_ANO, SEM_NOT, SEM_PRI, TPAUTOCTO] 2026-03-04T11:03:17.886323
+   Casos de Dengue 2023    3523 [CLASSI_FIN, CRITERIO, ID_BAIRRO, ID_DISTRIT, ID_MN_RESI, NM_BAIRRO, NU_ANO, SEM_NOT, SEM_PRI, TPAUTOCTO] 2026-03-13T13:40:17.321075
+   Casos de Dengue 2022    2906 [CLASSI_FIN, CRITERIO, ID_BAIRRO, ID_DISTRIT, ID_MN_RESI, NM_BAIRRO, NU_ANO, SEM_NOT, SEM_PRI, TPAUTOCTO] 2026-03-07T01:10:21.099125
+   Casos de Dengue 2021   10898 [CLASSI_FIN, CRITERIO, ID_BAIRRO, ID_DISTRIT, ID_MN_RESI, NM_BAIRRO, NU_ANO, SEM_NOT, SEM_PRI, TPAUTOCTO] 2026-03-07T01:10:23.665690
+   Casos de Dengue 2020    3540 [CLASSI_FIN, CRITERIO, ID_BAIRRO, ID_DISTRIT, ID_MN_RESI, NM_BAIRRO, NU_ANO, SEM_NOT, SEM_PRI, TPAUTOCTO] 2026-03-07T01:10:25.200755
+   Casos de Dengue 2019    7308 [CLASSI_FIN, CRITERIO, ID_BAIRRO, ID_DISTRIT, ID_MN_RESI, NM_BAIRRO, NU_ANO, SEM_NOT, SEM_PRI, TPAUTOCTO] 2026-03-13T14:45:35.069396
+   Casos de Dengue 2018    2687 [CLASSI_FIN, CRITERIO, ID_BAIRRO, ID_DISTRIT, ID_MN_RESI, NM_BAIRRO, NU_ANO, SEM_NOT, SEM_PRI, TPAUTOCTO] 2026-03-07T01:10:27.376570
+   Casos de Dengue 2017    2454 [CLASSI_FIN, CRITERIO, ID_BAIRRO, ID_DISTRIT, ID_MN_RESI, NM_BAIRRO, NU_ANO, SEM_NOT, SEM_PRI, TPAUTOCTO] 2026-03-07T01:10:28.849632
+Casos de Dengue em 2016   18612 [CLASSI_FIN, CRITERIO, ID_BAIRRO, ID_DISTRIT, ID_MN_RESI, NM_BAIRRO, NU_ANO, SEM_NOT, SEM_PRI, TPAUTOCTO] 2026-03-07T01:10:32.408831
+Casos de Dengue em 2015   34556 [CLASSI_FIN, CRITERIO, ID_BAIRRO, ID_DISTRIT, ID_MN_RESI, NM_BAIRRO, NU_ANO, SEM_NOT, SEM_PRI, TPAUTOCTO] 2026-03-13T14:41:56.545873
+Casos de Dengue em 2014    1192 [CLASSI_FIN, CRITERIO, ID_BAIRRO, ID_DISTRIT, ID_MN_RESI, NM_BAIRRO, NU_ANO, SEM_NOT, SEM_PRI, TPAUTOCTO] 2026-03-07T01:10:36.424732
+Casos de Dengue em 2013    3229 [CLASSI_FIN, CRITERIO, ID_BAIRRO, ID_DISTRIT, ID_MN_RESI, NM_BAIRRO, NU_ANO, SEM_NOT, SEM_PRI, TPAUTOCTO] 2026-03-07T01:10:38.963652
+ ano_pri  registros  residentes  descartados  confirmados  classi_vazio  bairro_vazio  provaveis_residentes
+  1950.0          1           1            1            0             0             0                   NaN
+  1952.0          1           1            1            0             0             0                   NaN
+  1970.0          1           1            1            0             0             0                   NaN
+  1972.0          1           1            0            1             0             0                   1.0
+  1973.0          1           1            0            1             0             0                   1.0
+  1990.0          1           1            1            0             0             0                   NaN
+  1995.0          1           1            1            0             0             0                   NaN
+  1997.0          2           2            1            1             0             0                   1.0
+  1998.0          2           2            0            1             0             0                   2.0
+  1999.0          1           1            0            1             0             0                   1.0
+  2000.0          1           1            1            0             0             0                   NaN
+  2002.0          1           1            1            0             0             0                   NaN
+  2004.0          1           1            0            1             0             0                   1.0
+  2005.0          1           1            1            0             0             0                   NaN
+  2009.0          1           1            0            1             0             0                   1.0
+  2010.0          1           1            0            1             0             0                   1.0
+  2012.0          3           3            1            2             0             0                   2.0
+  2013.0       3259        3259         1955         1304             0             0                1304.0
+  2014.0       1165        1165          799          366             0             0                 366.0
+  2015.0      34514       34514         7872        23473             9           229               26642.0
+  2016.0      18614       18614         4911        12153            23           338               13703.0
+  2017.0       2456        2456         1490          962             0             1                 966.0
+  2018.0       2688        2688         1469         1207             0             8                1219.0
+  2019.0       7303        7303         2603         4097             0            75                4700.0
+  2020.0       3620        3620         1952         1544             2            10                1668.0
+  2021.0      10982       10982         3540         7439             1             0                7442.0
+  2022.0       2793        2793         1500         1292             0             0                1293.0
+  2023.0       3508        3508         2008         1416             1             1                1500.0
+  2024.0      10571       10571         7952         2619             0             0                2619.0
+  2025.0       9064        9064         3457         5069           252            18                5607.0

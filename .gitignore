@@ -1,0 +1,13 @@
+# dados brutos e derivados (reprodutíveis pelos scripts; podem conter microdados)
+/data/
+/.venv/
+/r-lib/
+__pycache__/
+*.pyc
+# registros individuais (microdado público, mas não versionamos linhas individuais)
+outputs/sinan/*_registros.csv
+outputs/sinan/*_rotulos.csv
+# worktrees antigos de exploração (repositórios próprios)
+/geo/
+/infodengue/
+/sinan/
