@@ -6,9 +6,25 @@ fonte. O que não foi possível confirmar está marcado como **não verificado**
 
 ---
 
+## 0. Opções avaliadas
+
+A pergunta da POC era escolher, com evidência, entre quatro opções. Cada uma foi testada assim:
+
+| Opção | O que significa | O que foi testado | Evidência principal | Veredito |
+|---|---|---|---|---|
+| **(a)** Usar Moreira et al. como está | Consumir os CSVs do Zenodo direto no simulador | Download das versões v1 e v2 com checksum; auditoria de esquema, lacunas, nulos, duplicatas e saltos; validação cruzada com InfoDengue, SINAN e TabNet (seções 2.3–2.5) | R1 é a série de **notificações com descartados** (até 31× os prováveis em anos não epidêmicos); definição de caso e data de referência não documentadas; `epi_weeks` sem ano; ausências espúrias em R21; v1 com separador de milhar errado | **Descartada.** Definição de caso inadequada para calibrar um SIR. |
+| **(b)** Moreira et al. com correções e validação cruzada | Manter o dataset, corrigir problemas e trocar o que for inadequado | Reprodução de R1 a partir da API do InfoDengue e de R21–R23 a partir do SINAN (seção 2.5); levantamento de quanto precisaria mudar | Para corrigir, seria preciso **trocar R1 inteira** pela série de prováveis do SINAN e reconstruir o ano/SE. Isso equivale a refazer a extração (opção d), mas presa a um snapshot congelado e a só 3 municípios. | **Descartada.** Mesmo esforço de (d), com menos controle. |
+| **(c)** Substituir por outra base pronta | Usar um dataset já tratado por terceiros | InfoDengue (API), Brazil Data Commons (API), Base dos Dados (catálogo), datasets publicados (Sci Data 2022, arXiv 2601.16994) — seção 3.1 | InfoDengue é bom, mas é a mesma fonte de R1 e não traz confirmados (`casconf` sempre nulo). Brazil Data Commons: **nenhuma variável de dengue**. Base dos Dados: exige login (BigQuery) e é o mesmo SINAN. Datasets publicados param em 2020–2021. | **Descartada como fonte principal.** O InfoDengue entra como complemento (clima e nowcasting). |
+| **(d)** Extração própria das fontes oficiais | Baixar o SINAN do FTP do DATASUS, IBGE e, se preciso, o portal do Recife, com scripts próprios | Extração completa 2014–2026; mesmo recorte (SJC/2015) extraído com PySUS e microdatasus; conferência com TabNet; protótipo do conjunto final (seções 3, 4 e 6) | Três ferramentas deram contagens **idênticas**; o TabNet bate **100%** em 13 anos; a série de prováveis coincide com o `casprov` do InfoDengue (Pearson 0,9999); o pipeline roda de ponta a ponta | **Recomendada.** |
+
+Detalhes da justificativa, riscos e esforço na seção 6.
+
+---
+
 ## 1. Resumo executivo
 
-**Recomendação: opção (d), extração própria a partir das fontes oficiais.** Moreira et al. fica só
+**Recomendação: opção (d), extração própria a partir das fontes oficiais** (comparação das quatro
+opções na seção 0). Moreira et al. fica só
 como referência de validação cruzada. O pipeline já está pronto e testado neste repositório; o
 esforço restante é **baixo a médio**.
 
