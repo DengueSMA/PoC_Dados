@@ -1,0 +1,2 @@
+municípios >= 100 mil: 319
+InfoDengue baixado: 319

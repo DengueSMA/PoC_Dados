@@ -1,0 +1,25 @@
+cidade,portal,ckan,n_resultados_dengue,conjuntos,erro
+São Paulo,https://dados.prefeitura.sp.gov.br,True,0.0,,
+Rio de Janeiro,https://dados.rio,False,,,JSONDecodeError
+Brasília,https://www.dados.df.gov.br,False,,,JSONDecodeError
+Fortaleza,https://dados.fortaleza.ce.gov.br,True,0.0,,
+Salvador,http://dados.salvador.ba.gov.br,False,,,JSONDecodeError
+Curitiba,https://dadosabertos.curitiba.pr.gov.br,False,,,JSONDecodeError
+Goiânia,https://dados.goiania.go.gov.br,False,,,ConnectionError
+Porto Alegre,https://dadosabertos.poa.br,True,0.0,,
+Guarulhos,https://dados.guarulhos.sp.gov.br,False,,,ConnectionError
+Maceió,https://dados.maceio.al.gov.br,False,,,ConnectionError
+Campo Grande,https://dados.campogrande.ms.gov.br,False,,,ConnectionError
+Teresina,https://dados.teresina.pi.gov.br,False,,,KeyError
+João Pessoa,https://dados.joaopessoa.pb.gov.br,False,,,ConnectionError
+Natal,https://dados.natal.br,False,,,ConnectTimeout
+Uberlândia,https://dados.uberlandia.mg.gov.br,False,,,ConnectionError
+Joinville,https://dados.joinville.sc.gov.br,False,,,ConnectionError
+Florianópolis,https://dadosabertos.pmf.sc.gov.br,False,,,ConnectionError
+Niterói,https://dados.niteroi.rj.gov.br,False,,,ConnectTimeout
+Vitória,https://dados.vitoria.es.gov.br,False,,,KeyError
+Juiz de Fora,https://dados.pjf.mg.gov.br,False,,,ConnectionError
+Londrina,https://dados.londrina.pr.gov.br,False,,,SSLError
+Maringá,https://dados.maringa.pr.gov.br,False,,,ConnectionError
+São José dos Campos,https://dadosabertos.sjc.sp.gov.br,False,,,ConnectionError
+Recife (referência),https://dados.recife.pe.gov.br,True,1.0,"Casos de Dengue, Zika e Chikungunya [CSV, JSON]",

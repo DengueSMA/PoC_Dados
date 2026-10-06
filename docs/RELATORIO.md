@@ -6,6 +6,43 @@ fonte. O que não foi possível confirmar está marcado como **não verificado**
 
 ---
 
+## Caminho percorrido
+
+Ordem real do trabalho, o que cada passo respondeu e onde está a evidência.
+
+1. **Ponto de partida.** A tarefa trazia três municípios (SJC, Ouro Preto e Resende), que vêm do
+   dataset de Moreira et al. Eles **não foram escolhidos por mim**; foram o objeto da auditoria.
+2. **Auditoria de Moreira** (`01`, `02`). Baixei v1 e v2 do Zenodo e chequei esquema, lacunas e
+   duplicatas. Primeira descoberta: a v2 corrige a v1, e as séries semanal e anual têm definições de
+   caso diferentes.
+3. **De onde vêm os números de Moreira?** (`03`, `04`, `07`)
+   - Baixei o InfoDengue e extraí o SINAN direto do FTP do DATASUS para os 3 municípios.
+   - A série semanal R1 bateu 100% com `casos` do InfoDengue (notificações).
+   - Os anuais bateram com contagens do SINAN.
+   - O SINAN público não tem descartados, então é a série de prováveis.
+
+   Conclusão: Moreira não acrescenta dado próprio e usa, na série semanal, a definição de caso
+   inadequada para o SIR (seção 2).
+4. **As ferramentas concordam?** (`05`, `06`, `08`) Extraí o mesmo recorte (SJC/2015) com PySUS e
+   microdatasus e consultei o TabNet. Tudo idêntico, então a extração própria é confiável (seção 3.2).
+5. **Outras bases prontas** (seção 3.1). Brazil Data Commons, Base dos Dados e datasets publicados:
+   nenhuma resolvia melhor. Isso fecha a escolha das opções (seção 0).
+6. **Comparação dos 3 municípios** (`11`). Com SINAN, InfoDengue e IBGE: SJC tem a série mais
+   coerente; Ouro Preto tem séries pequenas; Resende tem SINAN incompleto.
+7. **Busca por casos abaixo do município.** Nenhum dos 3 tem bairro no SINAN público.
+   - Procurei, via API CKAN, em 8 portais municipais de dados abertos.
+   - Só **Recife** publica casos por bairro. Fortaleza, São Paulo e Porto Alegre não tinham conjunto
+     de dengue; Belo Horizonte, dados.gov.br, Curitiba e Natal não responderam à API.
+   - Recife entrou como 4º candidato **por esse motivo**, não por indicação de artigo, e passou pela
+     mesma análise (`10`, `11`).
+8. **Limite da comparação inicial.** Ela cobria só 4 municípios. Para não depender da escolha de
+   Moreira nem da sorte da busca, fiz depois uma **triagem nacional** de todos os municípios com
+   100 mil habitantes ou mais, com critérios fixados antes de ver os resultados (seção 5.1).
+9. **Brasília**, a pedido, foi avaliada **com os mesmos critérios** da triagem, sem critério extra.
+   O resultado está em documento separado: [`BRASILIA.md`](BRASILIA.md).
+
+---
+
 ## 0. Opções avaliadas
 
 A pergunta da POC era escolher, com evidência, entre quatro opções. Cada uma foi testada assim:
@@ -400,6 +437,15 @@ anterior à do FTP (26/05/2026).
 
 ## 5. Escolha do município
 
+### 5.0 Comparação inicial (4 municípios)
+
+Origem dos candidatos:
+- SJC, Ouro Preto e Resende vieram de Moreira et al., o ponto de partida da tarefa.
+- Recife entrou por ser o único município encontrado, numa busca limitada (ver "Caminho
+  percorrido"), que publica casos por bairro em dados abertos.
+
+A triagem nacional da seção 5.1 depois testou os mesmos critérios em 319 municípios.
+
 Critérios: completude da série, temporada epidêmica clara (aqui: incidência anual de prováveis
 > 300/100 mil **e** pico semanal ≥ 20 casos), e população e malha abaixo do município.
 Dados: `outputs/municipios/resumo.csv` e `temporadas.csv`.
@@ -415,7 +461,61 @@ Dados: `outputs/municipios/resumo.csv` e `temporadas.csv`.
 | Estação INMET automática | não encontrada | não encontrada | A609 | A301 |
 | Riscos específicos | 2024 tem 98,7% de confirmação clínico-epidemiológica | séries muito pequenas (332 semanas com 0) | SINAN incompleto em vários anos | Zika e chikungunya em 2015–2016 ([RSBMT](https://doaj.org/article/a577568c01ab4a5289239871d30e44d7): 86% dos suspeitos em hospital em jan.–abr./2015 compatíveis com Zika); dados sensíveis no portal |
 
-**Recomendação.**
+### 5.1 Triagem nacional (municípios com ≥ 100 mil habitantes)
+
+Scripts `14`–`17`. Universo: os **319 municípios** com população ≥ 100 mil no Censo 2022.
+
+Fontes, as mesmas para todos:
+- SINAN público 2014–2025: casos prováveis por residência e por SE de sintomas, contados direto dos
+  arquivos nacionais (total conferido: 18.440.513 registros; SJC e Recife batem com as extrações
+  anteriores);
+- InfoDengue (`casprov`);
+- IBGE Censo 2022.
+
+**Critérios, fixados antes de ver os resultados** (código em `scripts/16_triagem.py`):
+
+| Critério | Regra | Tipo | Aprovados |
+|---|---|---|---|
+| C1 Completude | SINAN com registros nos 12 anos e InfoDengue com as 627 semanas | eliminatório | 295 |
+| C2 Temporada epidêmica clara | ≥ 1 ano com incidência > 300/100 mil e pico semanal ≥ 20 | eliminatório | 283 |
+| C1 e C2 | — | — | 266 |
+| C3 Concordância | nenhum ano (com `casprov` ≥ 100) em que SINAN/`casprov` < 0,5 | alerta | 219 dos 266 |
+| C4 Divisão intramunicipal com população | bairros ou subdistritos do IBGE cobrindo ≥ 95% da população | desejável | 165 dos 219 |
+| C5 Casos abaixo do município em dados abertos | verificação manual (abaixo) | desejável | — |
+
+**Resultado.** **165 municípios passam em C1–C4**, entre eles SJC e Brasília. Recife e Resende ficam
+com alerta em C3. Na lista completa (`outputs/triagem/triagem.csv`), as posições são: Goiânia 1,
+Brasília 8, SJC 106, Rio de Janeiro 110, Resende 236, Recife 237. Também ficam com alerta em C3
+Belo Horizonte (razão mínima 0,34) e Campinas (0,44); Belém e Manaus não têm temporada que passe em
+C2.
+
+**Sobre a ordenação (limitação reconhecida).** Ordenei os aprovados por C3, C4, número de temporadas
+epidêmicas e Pearson. O número de temporadas **premia municípios endêmicos**, não "temporada clara",
+e o requisito do TCC é ter *uma* temporada clara (sim ou não). Por isso **a posição dentro dos 165
+não mede qualidade**: SJC aparece em 106º só porque teve 3 anos epidêmicos, e não 10. O resultado
+útil da triagem é o conjunto que passa nos critérios, mais o C5 abaixo.
+
+**C5: casos abaixo do município** (aprovados em C1–C4 com ≥ 400 mil habitantes, mais Recife como
+referência; `outputs/triagem/c5_portais.csv`). O método foi o mesmo que encontrou Recife (API CKAN
+dos portais), completado por busca na web e pelos TabNet municipais:
+
+| Nível encontrado | Municípios |
+|---|---|
+| Série **semanal por bairro**, CSV aberto | **Recife** (com alerta em C3; dados sensíveis no arquivo) |
+| **Bairro × mês**, consultável (TabNet municipal) | **Rio de Janeiro** ([TabNet SMS-Rio](http://tabnet.rio.rj.gov.br/tabnet/index_sinan.php); testado: 2024 = 101.318 casos em 211 linhas AP/RA/bairro, 92% do SINAN no ano; se exclui descartados, **não verificado**) |
+| Acumulados por unidade em **boletins PDF** | Brasília (por RA), São Paulo (por distrito administrativo), Goiânia (bairros), Fortaleza (bairros) |
+| Portal CKAN sem conjunto de dengue | São Paulo, Fortaleza, Porto Alegre |
+| Não encontrado (portal inexistente, fora do ar ou não-CKAN) | demais; **não significa ausência de dado**, a busca foi limitada |
+
+### 5.2 Recomendação
+
+Dos 165 municípios que passam em C1–C4, nenhum se destaca por qualidade da série. A escolha passa a
+depender de fatores secundários, aplicados igualmente a todos:
+- casos abaixo do município (C5);
+- tamanho da população, que é o número de agentes a simular — **não foi critério da triagem**, mas
+  pesa no custo computacional;
+- continuidade com Moreira et al.
+
 - **Primária: São José dos Campos**, temporada **2015** (SE 2015-01 a 2015-52; pico na SE 2015-14 com
   1.340 prováveis; 45% confirmados em laboratório).
   - Cumpre todos os requisitos obrigatórios, com a série mais consistente entre fontes.
@@ -427,10 +527,19 @@ Dados: `outputs/municipios/resumo.csv` e `temporadas.csv`.
   - Tem população por setor censitário para posicionar agentes (v2).
   - Mantém continuidade com Moreira et al. (mesmo município, já conhecido pela banca).
   - 2024 serve como segunda validação, fora da amostra e de magnitude muito maior.
-- **Alternativa espacial: Recife, temporada 2021** (7.553 prováveis; pico de 619 na SE 2021-22).
-  - É a única opção com casos por bairro.
-  - Evita 2015–2016 (Zika e chikungunya).
-  - Exige o cuidado de LGPD acima.
+  - Passa em C1–C4, com população moderada (697 mil agentes).
+  - Não tem casos abaixo do município em dados abertos.
+- **Alternativas se a validação espacial virar objetivo:**
+  - **Recife, temporada 2021** (7.553 prováveis; pico de 619 na SE 2021-22).
+    - É a única com série **semanal** por bairro.
+    - Evita 2015–2016 (Zika e chikungunya).
+    - Tem alerta em C3: o InfoDengue mostra mais casos que o SINAN; o portal municipal, porém, bate
+      com o SINAN.
+    - Exige o cuidado de LGPD acima.
+  - **Rio de Janeiro**: passa em C1–C4 e tem bairro × **mês** consultável. Contra: resolução mensal
+    (a validação da v3 é semanal) e 6,2 milhões de habitantes.
+- **Brasília**: avaliada a pedido, com os mesmos critérios, em documento separado:
+  [`BRASILIA.md`](BRASILIA.md).
 - Ouro Preto (séries pequenas, sem bairros IBGE) e Resende (SINAN incompleto em 2017–2022) não são
   recomendados.
 

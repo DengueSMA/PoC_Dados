@@ -1,11 +1,16 @@
 # Perguntas em aberto (dependem da sua decisão)
 
-1. **Município: SJC ou Recife?**
-   - SJC (recomendado) cumpre todos os requisitos obrigatórios com a série mais limpa, mas só tem
-     casos no nível municipal.
-   - Recife é o único com casos por bairro em dados abertos, ao custo de LGPD (o portal publica
-     endereço e data de nascimento) e de co-circulação de Zika e chikungunya em 2015–2016.
-   - A validação espacial (casos por bairro) é objetivo do TCC ou só "desejável"?
+1. **Município.** A triagem nacional (relatório, 5.1) mostrou 165 municípios com dados igualmente
+   adequados. A escolha depende de fatores secundários:
+   - **SJC** (recomendado): série limpa e continuidade com Moreira; 697 mil agentes; sem casos
+     abaixo do município.
+   - **Brasília**: equivalente em qualidade de dados; tem 33 RAs com população e 5 estações INMET;
+     2,8 milhões de agentes; casos por RA só em PDF (ver [`BRASILIA.md`](BRASILIA.md)).
+   - **Recife**: única com série semanal por bairro em dados abertos; alerta de concordância (C3),
+     LGPD e Zika e chikungunya em 2015–2016.
+   - **Rio de Janeiro**: bairro × mês pelo TabNet municipal; 6,2 milhões de habitantes.
+   - A validação espacial (casos por bairro ou RA) é objetivo do TCC ou só "desejável"? Qual o
+     número máximo de agentes que o simulador JADE aguenta?
 2. **Temporada de calibração e validação.**
    - SJC 2015: epidemia limpa, 45% confirmados por laboratório, mas o canal endêmico exige estender a
      extração a 2008–2014.
