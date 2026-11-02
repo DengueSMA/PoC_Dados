@@ -1,0 +1,4 @@
+temporada,notificados_portal,provaveis_portal,provaveis_com_bairro,sem_bairro_pct,bairros_com_prov,semanas,mediana_prov_por_bairro_temporada,celulas_bairro_semana_zero_pct,pico_bairro_semana,sinan_provaveis,snapshot_sinan,razao_portal_sinan
+2023,3313,1476,1469,0.5,86,52,5.0,81.6,10,1395,2026-10-05,1.058
+2024_principal,7933,1858,1836,1.2,74,35,4.0,80.4,31,1845,2026-10-05,1.007
+2024_extensao,10164,2619,2589,1.1,79,52,7.5,79.7,31,2606,2026-10-05,1.005

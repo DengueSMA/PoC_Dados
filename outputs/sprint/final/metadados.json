@@ -1,0 +1,15 @@
+{
+  "gerado_por": "scripts/27_sprint_conjunto_final.py",
+  "snapshot_sinan": "2026-10-05",
+  "snapshot_api_infodengue": "2026-11-02",
+  "sprint": {
+    "doi": "10.5281/zenodo.13328231",
+    "md5": "66ab6e5efe7566afca390f51a160310a"
+  },
+  "censo": "Agregados_por_setores_basico_BR_20260520.zip",
+  "protocolo": {
+    "t2023": "treino até SE 25/2022; alvo SE 41/2022 a SE 40/2023",
+    "t2024_principal": "treino até SE 25/2023; alvo SE 41/2023 a SE 23/2024",
+    "t2024_extensao": "treino até SE 25/2023; alvo SE 41/2023 a SE 40/2024"
+  }
+}

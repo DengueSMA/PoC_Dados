@@ -1,0 +1,6 @@
+municipio,uf,uf_no_imdc,pop_2022,domicilios_total,domicilios_part_ocupados,setores_agregados,setores_malha,setores_sem_agregado,setores_urbanos_malha,pop_mediana_setor,pop_p95_setor,subdistritos,bairros_malha,cobertura_pop_bairros_pct
+Goiânia,GO,True,1437366,655531,549509,2310,2310,0,2291,609.0,1076.0,64,0,0.0
+Brasília,DF,False,2817381,1172689,989344,5418,5418,0,5021,508.0,941.0,33,0,0.0
+Ouro Preto,MG,True,74821,37581,26590,201,202,0,151,353.0,793.0,13,0,0.0
+São José dos Campos,SP,False,697054,282214,247953,1554,1554,0,1488,444.0,802.0,3,37,97.8
+Recife,PE,False,1488920,644213,548030,2835,2836,0,2835,525.0,890.0,6,95,100.0

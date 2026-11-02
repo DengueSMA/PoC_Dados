@@ -1,0 +1,25 @@
+municipio,fonte,razao_mediana_se01_sobre_anterior,razao_max,snapshot_sinan
+Goiânia,sprint,2.42,7.31,2026-10-05
+Goiânia,sinan,3.13,6.7,2026-10-05
+Goiânia,api_casprov,1.93,7.31,2026-10-05
+Goiânia,api_casos,1.91,7.55,2026-10-05
+Brasília,sprint,1.96,4.84,2026-10-05
+Brasília,sinan,3.08,11.83,2026-10-05
+Brasília,api_casprov,1.52,4.84,2026-10-05
+Brasília,api_casos,1.76,3.6,2026-10-05
+Ouro Preto,sprint,1.0,5.0,2026-10-05
+Ouro Preto,sinan,1.0,4.0,2026-10-05
+Ouro Preto,api_casprov,1.0,3.0,2026-10-05
+Ouro Preto,api_casos,1.0,5.0,2026-10-05
+São José dos Campos,sprint,1.29,6.0,2026-10-05
+São José dos Campos,sinan,1.6,8.5,2026-10-05
+São José dos Campos,api_casprov,1.0,5.0,2026-10-05
+São José dos Campos,api_casos,1.57,6.0,2026-10-05
+Recife,sprint,1.79,5.33,2026-10-05
+Recife,sinan,2.6,6.12,2026-10-05
+Recife,api_casprov,1.42,5.33,2026-10-05
+Recife,api_casos,1.82,10.67,2026-10-05
+Resende,sprint,1.0,7.0,2026-10-05
+Resende,sinan,1.0,9.24,2026-10-05
+Resende,api_casprov,1.0,7.0,2026-10-05
+Resende,api_casos,1.78,8.0,2026-10-05

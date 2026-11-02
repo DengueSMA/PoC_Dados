@@ -1,0 +1,16 @@
+municipio,temporada,provaveis,incidencia_100mil,pico_semanal,se_pico,semanas_com_registro,sinal_claro,razao_pico_mediana,snapshot_sinan
+Goiânia,2023,21473,1493.9,899,202312,52,True,2.5,2026-10-05
+Goiânia,2024_principal,47417,3298.9,2850,202416,35,True,2.1,2026-10-05
+Goiânia,2024_extensao,56051,3899.6,2850,202416,52,True,5.4,2026-10-05
+Brasília,2023,30841,1094.7,1090,202315,52,True,1.9,2026-10-05
+Brasília,2024_principal,268054,9514.3,22140,202408,35,True,5.5,2026-10-05
+Brasília,2024_extensao,272620,9676.4,22140,202408,52,True,16.8,2026-10-05
+Ouro Preto,2023,188,251.3,23,202317,28,False,7.7,2026-10-05
+Ouro Preto,2024_principal,3615,4831.5,321,202408,31,True,3.1,2026-10-05
+Ouro Preto,2024_extensao,3703,4949.1,321,202408,46,True,13.4,2026-10-05
+São José dos Campos,2023,1001,143.6,101,202312,52,False,11.2,2026-10-05
+São José dos Campos,2024_principal,90719,13014.6,8375,202414,35,True,12.4,2026-10-05
+São José dos Campos,2024_extensao,98233,14092.6,8375,202414,52,True,27.7,2026-10-05
+Recife,2023,1395,93.7,61,202311,52,False,2.4,2026-10-05
+Recife,2024_principal,1845,123.9,153,202410,35,False,4.4,2026-10-05
+Recife,2024_extensao,2606,175.0,153,202410,52,False,4.1,2026-10-05
