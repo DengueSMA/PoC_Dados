@@ -1,0 +1,42 @@
+{
+ "consulta": "2026-11-02T20:04",
+ "brazil_data_commons": {
+  "site_status": 522,
+  "obs_status": 522,
+  "amostra_resposta": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-"
+ },
+ "base_dos_dados_pagina": {
+  "status": 200,
+  "menciona_bigquery": true,
+  "menciona_download": true,
+  "trechos_login": [
+   "tirar dúvidas ou relatar um problema\",\"helpinfooterbutton\":\"entrar em contato\",\"notificationenabled\":\"notificações ativadas pa",
+   " dados\",\"checkstatus\":\"confira o status\"}},\"menu\":{\"enter\":\"entrar\",\"register\":\"cadastrar\",\"public_profile\":\"perfil público\",\""
+  ]
+ },
+ "ibge_grade": {
+  "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/grade_estatistica/censo_2022/",
+  "status": 200,
+  "itens": [
+   "https://www.ibge.gov.br/",
+   "Notas_metodologicas_grade_estatistica_2022.pdf",
+   "Tutorial_grade_estatistica_2022.pdf",
+   "grade_1km/",
+   "grade_5km/",
+   "grade_10km/",
+   "grade_50km/",
+   "grade_100km/",
+   "grade_500km/",
+   "grade_estatistica/",
+   "https://www.ibge.gov.br/",
+   "http://www.facebook.com/ibgeoficial",
+   "https://instagram.com/ibgeoficial",
+   "https://www.tiktok.com/@ibgeoficial",
+   "https://twitter.com/ibgecomunica",
+   "http://www.youtube.com/ibgeoficial"
+  ],
+  "nota_status": 200,
+  "nota_bytes": "869225",
+  "nota_data": "Thu, 12 Jun 2025 13:13:13 GMT"
+ }
+}
