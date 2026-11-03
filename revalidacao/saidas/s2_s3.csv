@@ -1,0 +1,3 @@
+item,linhas,municipios,ufs,se_min,se_max,semanas,nulos,negativos,duplicatas,mun_com_todas_semanas,duplicatas_geocode_date
+S2,4187433,5561,27.0,201001,202423,753.0,0.0,0.0,0.0,5561.0,
+S3,4266620,5570,,200952,202424,,,,,,61270.0

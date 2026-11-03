@@ -1,0 +1,320 @@
+cd_mun,municipio,uf_imdc,pop,anos_sinan,semanas_api,C1,C2,razao_min,C3,cob_bairros,subdistritos,C4,C4_sem_exigir_mais_de_um,temporadas,C1C2,C1C2C3,C1C2C3C4
+1100122,Ji-Paraná,,124333,12,627,True,True,0.944,True,71.3,3,True,True,4,True,True,True
+1100205,Porto Velho,,460434,12,627,True,True,0.796,True,61.7,17,True,True,1,True,True,True
+1200401,Rio Branco,,364756,12,627,True,True,0.525,True,0.0,1,False,True,7,True,True,False
+1301902,Itacoatiara,AM,103598,12,627,True,True,0.972,True,62.4,2,True,True,2,True,True,True
+1302504,Manacapuru,AM,101883,12,627,True,False,0.784,True,55.6,1,False,True,0,False,False,False
+1302603,Manaus,AM,2063689,12,627,True,False,0.82,True,99.0,10,True,True,0,False,False,False
+1400100,Boa Vista,,413486,12,627,True,False,0.857,True,92.5,1,False,True,0,False,False,False
+1500107,Abaetetuba,,158188,12,627,True,False,0.951,True,55.3,2,True,True,0,False,False,False
+1500602,Altamira,,126279,12,627,True,True,0.319,False,74.4,3,True,True,2,True,False,False
+1500800,Ananindeua,,478778,12,627,True,False,0.791,True,0.0,1,False,True,0,False,False,False
+1501303,Barcarena,,126650,12,627,True,False,0.954,True,0.0,2,True,True,0,False,False,False
+1501402,Belém,,1303403,12,627,True,False,0.734,True,98.8,8,True,True,0,False,False,False
+1501709,Bragança,,123082,12,627,True,False,0.766,True,50.8,6,True,True,0,False,False,False
+1501808,Breves,,106968,12,627,True,False,0.5,True,0.0,4,True,True,0,False,False,False
+1502103,Cametá,,134184,12,627,True,True,0.943,True,33.4,9,True,True,1,True,True,True
+1502400,Castanhal,,192256,12,627,True,True,0.232,False,0.0,2,True,True,2,True,False,False
+1503606,Itaituba,,123314,12,627,True,True,0.955,True,72.2,2,True,True,3,True,True,True
+1504208,Marabá,,266533,12,627,True,False,0.519,True,0.0,1,False,True,0,False,False,False
+1504422,Marituba,,111785,12,627,True,False,0.733,True,100.0,1,True,True,0,False,False,False
+1505502,Paragominas,,105550,12,627,True,False,0.657,True,85.3,1,False,True,0,False,False,False
+1505536,Parauapebas,,267836,12,627,True,True,0.557,True,0.0,1,False,True,5,True,True,False
+1506807,Santarém,,331942,12,627,True,False,0.932,True,67.3,5,True,True,0,False,False,False
+1600303,Macapá,,442933,12,627,True,True,0.867,True,94.2,5,True,True,3,True,True,True
+1600600,Santana,,107618,12,627,True,True,0.83,True,92.2,6,True,True,1,True,True,True
+1702109,Araguaína,,171301,12,627,True,True,0.613,True,0.0,1,False,True,7,True,True,False
+1721000,Palmas,,302692,12,627,True,True,0.611,True,0.0,3,True,True,8,True,True,True
+2100055,Açailândia,,106550,10,627,False,False,,True,0.0,1,False,True,0,False,False,False
+2101202,Bacabal,,103711,12,627,True,False,1.0,True,0.0,1,False,True,0,False,False,False
+2101400,Balsas,,101767,12,627,True,True,0.915,True,0.0,1,False,True,3,True,True,False
+2103000,Caxias,,156973,12,627,True,True,0.846,True,75.2,1,False,True,1,True,True,False
+2103307,Codó,,114275,12,627,True,False,,True,0.0,3,True,True,0,False,False,False
+2105302,Imperatriz,,273110,12,627,True,False,0.644,True,0.0,1,False,True,0,False,False,False
+2107506,Paço do Lumiar,,145643,12,627,True,False,,True,0.0,1,False,True,0,False,False,False
+2111201,São José de Ribamar,,244579,12,627,True,True,1.031,True,95.1,2,True,True,1,True,True,True
+2111300,São Luís,,1037775,12,627,True,True,0.71,True,0.0,1,False,True,1,True,True,False
+2112209,Timon,,174465,12,627,True,True,1.048,True,87.5,2,True,True,2,True,True,True
+2207702,Parnaíba,,162159,12,627,True,True,0.711,True,95.4,1,True,True,3,True,True,True
+2211001,Teresina,,866300,12,627,True,True,0.929,True,91.0,6,True,True,9,True,True,True
+2303709,Caucaia,CE,355679,12,627,True,True,1.084,True,87.1,8,True,True,3,True,True,True
+2304202,Crato,CE,131050,12,627,True,True,0.888,True,73.9,10,True,True,4,True,True,True
+2304400,Fortaleza,CE,2428708,12,627,True,True,0.866,True,100.0,12,True,True,6,True,True,True
+2306405,Itapipoca,CE,131123,12,627,True,True,0.798,True,46.3,12,True,True,2,True,True,True
+2307304,Juazeiro do Norte,CE,286120,12,627,True,True,0.252,False,94.7,3,True,True,2,True,False,False
+2307650,Maracanaú,CE,234509,12,627,True,True,0.218,False,95.6,2,True,True,4,True,False,False
+2307700,Maranguape,CE,105093,12,627,True,True,0.969,True,59.0,17,True,True,3,True,True,True
+2312908,Sobral,CE,203023,12,627,True,True,0.79,True,77.4,17,True,True,4,True,True,True
+2403251,Parnamirim,,252716,12,627,True,True,1.095,True,95.7,4,True,True,7,True,True,True
+2408003,Mossoró,,264577,12,627,True,True,0.363,False,87.0,1,False,True,5,True,False,False
+2408102,Natal,,751300,12,627,True,True,0.75,True,100.0,4,True,True,10,True,True,True
+2412005,São Gonçalo do Amarante,,115838,12,627,True,True,1.575,True,87.8,1,False,True,3,True,True,False
+2504009,Campina Grande,,419379,12,627,True,False,0.589,True,92.9,4,True,True,0,False,False,False
+2507507,João Pessoa,,833932,12,627,True,True,0.864,True,99.6,1,True,True,10,True,True,True
+2510808,Patos,,103165,12,627,True,True,0.742,True,90.7,2,True,True,2,True,True,True
+2513703,Santa Rita,,149910,12,627,True,True,0.938,True,87.7,2,True,True,5,True,True,True
+2602902,Cabo de Santo Agostinho,,203440,12,627,True,True,0.17,False,86.1,4,True,True,8,True,False,False
+2603454,Camaragibe,,147771,12,627,True,True,0.844,True,100.0,5,True,True,2,True,True,True
+2604106,Caruaru,,378048,12,627,True,False,0.033,False,87.1,4,True,True,0,False,False,False
+2606002,Garanhuns,,142506,12,627,True,True,0.496,False,87.4,4,True,True,5,True,False,False
+2606804,Igarassu,,115196,12,627,True,True,0.303,False,91.1,3,True,True,4,True,False,False
+2607901,Jaboatão dos Guararapes,,644037,12,627,True,True,0.536,True,100.0,5,True,True,6,True,True,True
+2609600,Olinda,,349976,12,627,True,True,1.022,True,96.8,1,True,True,6,True,True,True
+2610707,Paulista,,342167,12,627,True,True,0.817,True,100.0,1,True,True,9,True,True,True
+2611101,Petrolina,,386791,12,627,True,True,0.324,False,73.5,8,True,True,3,True,False,False
+2611606,Recife,,1488920,12,627,True,True,0.425,False,100.0,6,True,True,5,True,False,False
+2613701,São Lourenço da Mata,,111249,12,627,True,True,0.627,True,88.1,2,True,True,4,True,True,True
+2616407,Vitória de Santo Antão,,134084,12,627,True,True,0.763,True,86.4,2,True,True,4,True,True,True
+2700300,Arapiraca,,234696,12,627,True,True,0.673,True,82.2,1,False,True,8,True,True,False
+2704302,Maceió,,957916,12,627,True,True,0.828,True,99.9,8,True,True,8,True,True,True
+2800308,Aracaju,,602757,12,627,True,True,0.362,False,99.8,1,True,True,2,True,False,False
+2802908,Itabaiana,,103440,12,627,True,True,0.641,True,81.0,1,False,True,1,True,True,False
+2803500,Lagarto,,101579,12,627,True,True,0.936,True,50.2,1,False,True,1,True,True,False
+2804805,Nossa Senhora do Socorro,,192330,12,627,True,True,1.342,True,89.1,15,True,True,2,True,True,True
+2900702,Alagoinhas,,151055,12,627,True,True,0.843,True,0.0,3,True,True,4,True,True,True
+2903201,Barreiras,,159734,12,627,True,True,0.489,False,0.0,1,False,True,5,True,False,False
+2905701,Camaçari,,300372,12,627,True,True,0.849,True,0.0,3,True,True,2,True,True,True
+2910727,Eunápolis,,113710,12,627,True,True,0.388,False,0.0,1,False,True,7,True,False,False
+2910800,Feira de Santana,,616272,12,627,True,True,0.718,True,91.8,13,True,True,4,True,True,True
+2913606,Ilhéus,,178649,12,627,True,True,0.894,True,82.3,11,True,True,8,True,True,True
+2914802,Itabuna,,186708,12,627,True,True,0.514,True,98.0,1,True,True,6,True,True,True
+2918001,Jequié,,158813,12,627,True,True,0.455,False,0.0,8,True,True,4,True,False,False
+2918407,Juazeiro,,237821,12,627,True,True,0.726,True,71.5,9,True,True,3,True,True,True
+2919207,Lauro de Freitas,,203331,12,627,True,False,0.537,True,100.0,1,True,True,0,False,False,False
+2919553,Luís Eduardo Magalhães,,107909,12,627,True,True,0.962,True,0.0,1,False,True,5,True,True,False
+2924009,Paulo Afonso,,112870,12,627,True,True,0.796,True,0.0,1,False,True,1,True,True,False
+2925303,Porto Seguro,,168326,12,627,True,True,0.836,True,0.0,5,True,True,3,True,True,True
+2927408,Salvador,,2417678,12,627,True,True,0.887,True,100.0,22,True,True,4,True,True,True
+2928703,Santo Antônio de Jesus,,103055,12,627,True,True,0.67,True,89.5,1,False,True,5,True,True,False
+2930709,Simões Filho,,114559,12,627,True,True,0.921,True,0.0,1,False,True,4,True,True,False
+2931350,Teixeira de Freitas,,145216,12,627,True,True,0.793,True,0.0,2,True,True,6,True,True,True
+2933307,Vitória da Conquista,,370879,12,627,True,True,0.031,False,85.9,12,True,True,5,True,False,False
+3103504,Araguari,MG,117808,12,627,True,True,0.906,True,0.0,4,True,True,7,True,True,True
+3104007,Araxá,MG,111691,12,627,True,True,0.46,False,73.6,2,True,True,7,True,False,False
+3105608,Barbacena,MG,125317,12,627,True,True,0.916,True,85.0,13,True,True,3,True,True,True
+3106200,Belo Horizonte,MG,2315560,12,627,True,True,0.338,False,100.0,14,True,True,5,True,False,False
+3106705,Betim,MG,411846,12,627,True,True,0.719,True,99.9,10,True,True,5,True,True,True
+3118304,Conselheiro Lafaiete,MG,131621,12,627,True,True,0.497,False,0.0,2,True,True,4,True,False,False
+3118601,Contagem,MG,621863,12,627,True,True,0.35,False,0.0,30,True,True,5,True,False,False
+3119401,Coronel Fabriciano,MG,104736,12,627,True,True,0.659,True,98.4,2,True,True,9,True,True,True
+3122306,Divinópolis,MG,231091,12,627,True,True,0.875,True,0.0,2,True,True,7,True,True,True
+3127701,Governador Valadares,MG,257171,12,627,True,True,0.795,True,93.4,17,True,True,8,True,True,True
+3129806,Ibirité,MG,170537,12,627,True,True,1.02,True,0.0,2,True,True,6,True,True,True
+3131307,Ipatinga,MG,227731,12,627,True,True,0.646,True,99.4,2,True,True,11,True,True,True
+3131703,Itabira,MG,113343,12,627,True,True,0.664,True,0.0,3,True,True,6,True,True,True
+3134202,Ituiutaba,MG,102217,12,627,True,True,0.907,True,95.4,1,True,True,10,True,True,True
+3136702,Juiz de Fora,MG,540756,12,627,True,True,0.896,True,93.0,25,True,True,5,True,True,True
+3138203,Lavras,MG,104761,12,627,True,True,0.687,True,0.0,1,False,True,8,True,True,False
+3143302,Montes Claros,MG,414240,12,627,True,True,0.161,False,0.0,10,True,True,4,True,False,False
+3143906,Muriaé,MG,104108,12,627,True,True,0.799,True,0.0,7,True,True,6,True,True,True
+3144805,Nova Lima,MG,111697,12,627,True,True,0.283,False,0.0,1,False,True,6,True,False,False
+3145208,Nova Serrana,MG,105552,12,627,True,True,0.076,False,0.0,2,True,True,9,True,False,False
+3147907,Passos,MG,111939,12,627,True,True,0.909,True,93.7,1,False,True,9,True,True,False
+3148004,Patos de Minas,MG,159235,11,627,False,True,0.0,False,85.2,8,True,True,8,False,False,False
+3151800,Poços de Caldas,MG,163742,12,627,True,True,0.773,True,90.1,1,False,True,1,True,True,False
+3152501,Pouso Alegre,MG,152217,12,627,True,True,0.924,True,0.0,2,True,True,3,True,True,True
+3154606,Ribeirão das Neves,MG,329794,12,627,True,True,0.432,False,0.0,2,True,True,5,True,False,False
+3156700,Sabará,MG,129380,12,627,True,True,1.214,True,0.0,4,True,True,7,True,True,True
+3157807,Santa Luzia,MG,219132,12,627,True,True,1.313,True,0.0,2,True,True,6,True,True,True
+3167202,Sete Lagoas,MG,227397,12,627,True,True,0.869,True,0.0,20,True,True,6,True,True,True
+3168606,Teófilo Otoni,MG,137418,12,627,True,True,0.874,True,77.8,6,True,True,9,True,True,True
+3169901,Ubá,MG,103365,11,627,False,True,0.028,False,0.0,4,True,True,7,False,False,False
+3170107,Uberaba,MG,337836,12,627,True,True,0.341,False,97.2,1,True,True,8,True,False,False
+3170206,Uberlândia,MG,713224,12,627,True,True,0.955,True,95.4,5,True,True,8,True,True,True
+3170701,Varginha,MG,136467,12,627,True,True,0.667,True,80.8,1,False,True,4,True,True,False
+3171204,Vespasiano,MG,129246,12,627,True,True,0.256,False,0.0,1,False,True,3,True,False,False
+3201209,Cachoeiro de Itapemirim,,185786,12,627,True,True,0.896,True,84.3,11,True,True,8,True,True,True
+3201308,Cariacica,,353491,12,627,True,True,0.909,True,98.8,2,True,True,8,True,True,True
+3201506,Colatina,,120033,12,627,True,True,0.411,False,82.3,6,True,True,6,True,False,False
+3202405,Guarapari,,124656,12,627,True,True,0.539,True,96.0,3,True,True,4,True,True,True
+3203205,Linhares,,166786,12,627,True,True,0.55,True,67.0,9,True,True,9,True,True,True
+3204906,São Mateus,,123752,12,627,True,True,0.907,True,0.0,5,True,True,5,True,True,True
+3205002,Serra,,520653,12,627,True,True,0.997,True,99.4,5,True,True,8,True,True,True
+3205200,Vila Velha,,467722,12,627,True,True,0.83,True,96.7,16,True,True,9,True,True,True
+3205309,Vitória,,322869,12,627,True,True,0.813,True,100.0,11,True,True,11,True,True,True
+3300100,Angra dos Reis,,167434,12,627,True,True,0.924,True,99.6,4,True,True,6,True,True,True
+3300209,Araruama,,129671,12,627,True,True,0.938,True,0.0,5,True,True,3,True,True,True
+3300407,Barra Mansa,,169894,12,627,True,True,1.045,True,98.9,25,True,True,2,True,True,True
+3300456,Belford Roxo,,483087,12,627,True,False,1.372,True,97.6,5,True,True,0,False,False,False
+3300704,Cabo Frio,,222161,12,627,True,True,0.73,True,0.0,2,True,True,1,True,True,True
+3301009,Campos dos Goytacazes,,483540,12,627,True,True,0.767,True,49.8,17,True,True,4,True,True,True
+3301702,Duque de Caxias,,808161,12,627,True,True,0.833,True,99.7,4,True,True,1,True,True,True
+3301900,Itaboraí,,224267,12,627,True,True,0.898,True,99.1,8,True,True,7,True,True,True
+3302007,Itaguaí,,116841,12,627,True,True,0.854,True,0.0,2,True,True,1,True,True,True
+3302205,Itaperuna,,101041,12,627,True,True,0.865,True,0.0,7,True,True,6,True,True,True
+3302403,Macaé,,246391,12,627,True,True,0.709,True,93.8,12,True,True,4,True,True,True
+3302502,Magé,,228127,12,627,True,True,1.112,True,0.0,6,True,True,2,True,True,True
+3302700,Maricá,,197277,12,627,True,True,0.966,True,0.0,4,True,True,1,True,True,True
+3302858,Mesquita,,167127,12,627,True,False,1.544,True,100.0,3,True,True,0,False,False,False
+3303203,Nilópolis,,146774,12,627,True,False,0.81,True,100.0,2,True,True,0,False,False,False
+3303302,Niterói,,481749,12,627,True,True,0.693,True,100.0,1,True,True,3,True,True,True
+3303401,Nova Friburgo,,189939,12,627,True,True,0.536,True,78.2,8,True,True,2,True,True,True
+3303500,Nova Iguaçu,,785867,12,627,True,False,0.86,True,99.8,9,True,True,0,False,False,False
+3303906,Petrópolis,,278881,12,627,True,True,0.294,False,0.0,5,True,True,1,True,False,False
+3304144,Queimados,,140523,12,627,True,True,1.088,True,0.0,7,True,True,1,True,True,True
+3304201,Resende,,129612,12,627,True,True,0.18,False,70.3,7,True,True,5,True,False,False
+3304524,Rio das Ostras,,156491,12,627,True,True,0.789,True,97.4,1,True,True,3,True,True,True
+3304557,Rio de Janeiro,,6211223,12,627,True,True,0.87,True,100.0,33,True,True,3,True,True,True
+3304904,São Gonçalo,,896744,12,627,True,True,0.858,True,99.9,5,True,True,2,True,True,True
+3305109,São João de Meriti,,440962,12,627,True,True,0.972,True,100.0,3,True,True,1,True,True,True
+3305208,São Pedro da Aldeia,,104029,12,627,True,True,0.828,True,94.1,5,True,True,3,True,True,True
+3305802,Teresópolis,,165123,12,627,True,True,0.973,True,79.7,3,True,True,2,True,True,True
+3306305,Volta Redonda,,261563,12,627,True,True,0.672,True,99.5,1,True,True,4,True,True,True
+3501608,Americana,,237240,12,627,True,True,0.618,True,0.0,1,False,True,8,True,True,False
+3502804,Araçatuba,,200124,12,627,True,True,0.847,True,0.0,1,False,True,10,True,True,False
+3503208,Araraquara,,242228,12,627,True,True,0.727,True,0.0,3,True,True,9,True,True,True
+3503307,Araras,,130866,12,627,True,True,0.991,True,0.0,1,False,True,7,True,True,False
+3504008,Assis,,101409,12,627,True,True,0.811,True,0.0,1,False,True,9,True,True,False
+3504107,Atibaia,,158647,12,627,True,True,0.678,True,100.0,1,True,True,6,True,True,True
+3505500,Barretos,,122485,12,627,True,True,0.696,True,0.0,3,True,True,7,True,True,True
+3505708,Barueri,,316473,12,627,True,True,0.227,False,99.7,4,True,True,3,True,False,False
+3506003,Bauru,,379146,12,627,True,True,0.739,True,96.8,2,True,True,7,True,True,True
+3506508,Birigui,,118979,12,627,True,True,0.951,True,0.0,1,False,True,10,True,True,False
+3507506,Botucatu,,145155,12,627,True,True,0.685,True,91.1,3,True,True,3,True,True,True
+3507605,Bragança Paulista,,176811,12,627,True,True,0.779,True,100.0,1,True,True,2,True,True,True
+3509502,Campinas,,1139047,12,627,True,True,0.436,False,0.0,7,True,True,9,True,False,False
+3510500,Caraguatatuba,,134873,12,627,True,True,0.85,True,0.0,2,True,True,7,True,True,True
+3510609,Carapicuíba,,386984,12,627,True,True,1.223,True,0.0,3,True,True,5,True,True,True
+3511102,Catanduva,,115791,12,627,True,True,0.689,True,99.4,1,True,True,9,True,True,True
+3513009,Cotia,,274413,12,627,True,True,0.777,True,0.0,2,True,True,3,True,True,True
+3513504,Cubatão,,112476,12,627,True,True,0.405,False,100.0,1,True,True,5,True,False,False
+3513801,Diadema,,393237,12,627,True,True,1.1,True,100.0,1,True,True,3,True,True,True
+3515004,Embu das Artes,,250691,12,627,True,True,1.218,True,100.0,1,True,True,2,True,True,True
+3515707,Ferraz de Vasconcelos,,179198,12,627,True,True,1.262,True,0.0,3,True,True,3,True,True,True
+3516200,Franca,,352536,12,627,True,True,0.858,True,0.0,1,False,True,7,True,True,False
+3516309,Francisco Morato,,165139,12,627,True,True,1.301,True,0.0,1,False,True,5,True,True,False
+3516408,Franco da Rocha,,144849,12,627,True,True,0.9,True,0.0,1,False,True,7,True,True,False
+3518404,Guaratinguetá,,118044,12,627,True,True,0.31,False,92.5,1,False,True,4,True,False,False
+3518701,Guarujá,,287634,12,627,True,True,0.899,True,100.0,2,True,True,6,True,True,True
+3518800,Guarulhos,,1291771,12,627,True,True,1.044,True,100.0,2,True,True,5,True,True,True
+3519071,Hortolândia,,236641,12,627,True,True,0.96,True,99.9,1,True,True,9,True,True,True
+3520509,Indaiatuba,,255748,12,627,True,True,0.984,True,0.0,1,False,True,5,True,True,False
+3522109,Itanhaém,,112476,12,627,True,True,0.886,True,99.3,1,True,True,5,True,True,True
+3522208,Itapecerica da Serra,,158522,12,627,True,True,1.028,True,0.0,2,True,True,2,True,True,True
+3522307,Itapetininga,,157790,12,627,True,True,0.773,True,0.0,7,True,True,4,True,True,True
+3522505,Itapevi,,232297,12,627,True,True,1.072,True,0.0,1,False,True,3,True,True,False
+3523107,Itaquaquecetuba,,369275,12,627,True,True,1.208,True,100.0,1,True,True,1,True,True,True
+3523404,Itatiba,,121590,12,627,True,True,1.004,True,0.0,1,False,True,2,True,True,False
+3523909,Itu,,168240,12,627,True,True,0.702,True,0.0,1,False,True,5,True,True,False
+3524402,Jacareí,,240275,12,627,True,True,0.824,True,0.0,3,True,True,4,True,True,True
+3525003,Jandira,,118045,12,627,True,True,2.011,True,0.0,1,False,True,4,True,True,False
+3525300,Jaú,,133497,12,627,True,True,0.726,True,0.0,2,True,True,6,True,True,True
+3525904,Jundiaí,,443221,12,627,True,True,0.283,False,99.3,1,True,True,4,True,False,False
+3526902,Limeira,,291869,12,627,True,True,0.614,True,0.0,1,False,True,5,True,True,False
+3529005,Marília,,237627,12,627,True,True,0.434,False,0.0,7,True,True,9,True,False,False
+3529401,Mauá,,418261,12,627,True,True,0.843,True,100.0,1,True,True,2,True,True,True
+3530607,Mogi das Cruzes,,451505,12,627,True,True,0.449,False,0.0,8,True,True,1,True,False,False
+3530706,Mogi Guaçu,,153658,12,627,True,True,0.93,True,0.0,2,True,True,8,True,True,True
+3534401,Osasco,,728615,12,627,True,True,0.84,True,99.5,1,True,True,4,True,True,True
+3534708,Ourinhos,,103970,12,627,True,True,0.867,True,0.0,1,False,True,7,True,True,False
+3536505,Paulínia,,110537,12,627,True,True,0.607,True,100.0,1,True,True,7,True,True,True
+3538006,Pindamonhangaba,,165428,12,627,True,True,0.627,True,0.0,2,True,True,7,True,True,True
+3538709,Piracicaba,,423323,12,627,True,True,0.89,True,94.6,6,True,True,9,True,True,True
+3539806,Poá,,103765,12,627,True,True,0.518,True,0.0,2,True,True,2,True,True,True
+3541000,Praia Grande,,349935,12,627,True,True,1.056,True,100.0,2,True,True,5,True,True,True
+3541406,Presidente Prudente,,225668,12,627,True,True,0.687,True,0.0,5,True,True,9,True,True,True
+3543303,Ribeirão Pires,,115559,12,627,True,True,0.381,False,100.0,3,True,True,1,True,False,False
+3543402,Ribeirão Preto,,698642,12,627,True,True,0.471,False,95.3,2,True,True,8,True,False,False
+3543907,Rio Claro,,201418,12,627,True,True,0.888,True,93.6,3,True,True,7,True,True,True
+3545209,Salto,,134319,12,627,True,True,0.803,True,0.0,1,False,True,5,True,True,False
+3545803,Santa Bárbara d'Oeste,,183347,12,627,True,True,0.996,True,0.0,1,False,True,9,True,True,False
+3547304,Santana de Parnaíba,,154105,12,627,True,True,1.0,True,0.0,1,False,True,3,True,True,False
+3547809,Santo André,,748919,12,627,True,True,0.696,True,100.0,3,True,True,2,True,True,True
+3548500,Santos,,418608,12,627,True,True,0.37,False,99.9,1,True,True,6,True,False,False
+3548708,São Bernardo do Campo,,810729,12,627,True,True,0.452,False,100.0,2,True,True,2,True,False,False
+3548807,São Caetano do Sul,,165655,12,627,True,True,0.414,False,100.0,1,True,True,3,True,False,False
+3548906,São Carlos,,254857,12,627,True,True,0.848,True,0.0,5,True,True,5,True,True,True
+3549805,São José do Rio Preto,,480393,12,627,True,True,0.607,True,100.0,3,True,True,9,True,True,True
+3549904,São José dos Campos,,697054,12,627,True,True,0.549,True,97.8,3,True,True,3,True,True,True
+3550308,São Paulo,,11451999,12,627,True,True,0.687,True,0.0,96,True,True,3,True,True,True
+3551009,São Vicente,,329911,12,627,True,True,1.31,True,99.8,1,True,True,4,True,True,True
+3551702,Sertãozinho,,126887,12,627,True,True,0.822,True,0.0,2,True,True,7,True,True,True
+3552205,Sorocaba,,723682,12,627,True,True,0.664,True,0.0,1,False,True,4,True,True,False
+3552403,Sumaré,,279545,12,627,True,True,0.967,True,99.0,2,True,True,6,True,True,True
+3552502,Suzano,,307429,12,627,True,True,0.988,True,0.0,3,True,True,1,True,True,True
+3552809,Taboão da Serra,,273542,12,627,True,True,1.135,True,0.0,1,False,True,4,True,True,False
+3554003,Tatuí,,123942,12,627,True,True,0.86,True,81.5,1,False,True,4,True,True,False
+3554102,Taubaté,,310739,12,627,True,True,0.5,True,95.9,2,True,True,8,True,True,True
+3556206,Valinhos,,126373,12,627,True,True,0.736,True,0.0,1,False,True,6,True,True,False
+3556503,Várzea Paulista,,115771,12,627,True,True,1.005,True,0.0,1,False,True,7,True,True,False
+3557006,Votorantim,,127923,12,627,True,True,1.021,True,0.0,1,False,True,5,True,True,False
+4100400,Almirante Tamandaré,PR,119825,11,627,False,True,,True,0.0,1,False,True,1,False,False,False
+4101408,Apucarana,PR,130134,12,627,True,True,0.101,False,0.0,5,True,True,4,True,False,False
+4101507,Arapongas,PR,119138,12,627,True,True,0.932,True,0.0,1,False,True,5,True,True,False
+4101804,Araucária,PR,151666,11,627,False,True,1.028,True,90.9,2,True,True,1,False,False,False
+4103701,Cambé,PR,107208,12,627,True,True,0.699,True,0.0,2,True,True,10,True,True,True
+4104204,Campo Largo,PR,136327,12,627,True,False,0.607,True,0.0,5,True,True,0,False,False,False
+4104808,Cascavel,PR,348051,12,627,True,True,0.846,True,94.5,8,True,True,6,True,True,True
+4105805,Colombo,PR,232212,12,627,True,True,1.225,True,99.8,1,True,True,1,True,True,True
+4106902,Curitiba,PR,1773718,12,627,True,True,0.505,True,100.0,10,True,True,1,True,True,True
+4107652,Fazenda Rio Grande,PR,148873,12,627,True,False,,True,98.9,1,True,True,0,False,False,False
+4108304,Foz do Iguaçu,PR,285415,12,627,True,True,0.7,True,99.4,2,True,True,9,True,True,True
+4109401,Guarapuava,PR,182093,11,627,False,True,0.932,True,86.8,6,True,True,2,False,False,False
+4113700,Londrina,PR,555965,12,627,True,True,0.543,True,94.6,13,True,True,9,True,True,True
+4115200,Maringá,PR,409657,12,627,True,True,0.668,True,43.9,49,True,True,8,True,True,True
+4118204,Paranaguá,PR,145829,12,627,True,True,0.798,True,58.5,2,True,True,7,True,True,True
+4119152,Pinhais,PR,127019,11,627,False,True,0.571,True,100.0,1,True,True,1,False,False,False
+4119509,Piraquara,PR,118730,12,627,True,True,1.436,True,0.0,1,False,True,1,True,True,False
+4119905,Ponta Grossa,PR,358371,12,627,True,True,0.589,True,96.7,5,True,True,1,True,True,True
+4125506,São José dos Pinhais,PR,329628,12,627,True,False,0.586,True,93.6,2,True,True,0,False,False,False
+4126256,Sarandi,PR,118455,12,627,True,True,0.841,True,0.0,1,False,True,7,True,True,False
+4127700,Toledo,PR,150470,12,627,True,True,0.759,True,87.7,10,True,True,7,True,True,True
+4128104,Umuarama,PR,117095,12,627,True,True,0.528,True,0.0,5,True,True,7,True,True,True
+4202008,Balneário Camboriú,,139155,12,627,True,True,0.106,False,100.0,1,True,True,3,True,False,False
+4202404,Blumenau,,361261,12,627,True,True,0.734,True,95.8,3,True,True,3,True,True,True
+4202909,Brusque,,141385,11,627,False,True,0.815,True,95.3,1,True,True,2,False,False,False
+4203204,Camboriú,,103074,12,627,True,True,1.315,True,89.7,2,True,True,5,True,True,True
+4204202,Chapecó,,254785,10,627,False,True,0.667,True,89.7,5,True,True,4,False,False,False
+4204608,Criciúma,,214493,11,627,False,False,0.619,True,93.1,2,True,True,0,False,False,False
+4205407,Florianópolis,,537211,12,627,True,True,0.532,True,96.7,12,True,True,4,True,True,True
+4208203,Itajaí,,264054,12,627,True,True,0.748,True,89.2,1,False,True,4,True,True,False
+4208906,Jaraguá do Sul,,182660,10,627,False,True,0.662,True,92.0,1,False,True,1,False,False,False
+4209102,Joinville,,616317,12,627,True,True,0.678,True,96.5,2,True,True,5,True,True,True
+4209300,Lages,,164981,9,627,False,False,0.888,True,96.6,3,True,True,0,False,False,False
+4211900,Palhoça,,222598,12,627,True,True,1.218,True,5.9,2,True,True,2,True,True,True
+4216602,São José,,270299,12,627,True,True,1.057,True,95.7,3,True,True,3,True,True,True
+4218707,Tubarão,,110088,12,627,True,False,0.405,False,89.6,1,False,True,0,False,False,False
+4300604,Alvorada,,187315,12,627,True,True,1.359,True,0.0,12,True,True,3,True,True,True
+4301602,Bagé,,117938,9,627,False,False,,True,0.0,5,True,True,0,False,False,False
+4302105,Bento Gonçalves,,123151,11,627,False,False,0.974,True,94.5,5,True,True,0,False,False,False
+4303103,Cachoeirinha,,136258,12,627,True,True,1.108,True,0.0,1,False,True,3,True,True,False
+4304606,Canoas,,347657,11,627,False,True,0.611,True,100.0,1,True,True,1,False,False,False
+4305108,Caxias do Sul,,463501,11,627,False,False,1.03,True,95.2,22,True,True,0,False,False,False
+4307005,Erechim,,105705,11,627,False,True,0.528,True,95.6,3,True,True,3,False,False,False
+4309209,Gravataí,,265074,10,627,False,True,0.96,True,0.0,5,True,True,2,False,False,False
+4313409,Novo Hamburgo,,227646,12,627,True,True,0.857,True,97.6,1,True,True,4,True,True,True
+4314100,Passo Fundo,,206215,12,627,True,True,0.647,True,1.6,29,True,True,2,True,True,True
+4314407,Pelotas,,325685,11,627,False,False,0.889,True,0.0,15,True,True,0,False,False,False
+4314902,Porto Alegre,,1332845,12,627,True,True,0.567,True,100.0,1,True,True,4,True,True,True
+4315602,Rio Grande,,191900,12,627,True,False,,True,16.6,47,True,True,0,False,False,False
+4316808,Santa Cruz do Sul,,133230,9,627,False,True,0.431,False,84.7,8,True,True,3,False,False,False
+4316907,Santa Maria,,271735,12,627,True,True,0.935,True,94.0,17,True,True,2,True,True,True
+4318705,São Leopoldo,,217409,11,627,False,True,0.286,False,99.0,1,True,True,2,False,False,False
+4320008,Sapucaia do Sul,,132107,11,627,False,True,1.01,True,0.0,1,False,True,4,False,False,False
+4322400,Uruguaiana,,117210,9,627,False,True,0.991,True,93.0,5,True,True,1,False,False,False
+4323002,Viamão,,224112,12,627,True,True,1.061,True,75.8,8,True,True,2,True,True,True
+5002704,Campo Grande,,898100,12,627,True,True,0.762,True,98.4,10,True,True,6,True,True,True
+5003702,Dourados,,243367,12,627,True,True,0.755,True,0.0,9,True,True,6,True,True,True
+5008305,Três Lagoas,,132152,12,627,True,True,0.009,False,81.7,5,True,True,9,True,False,False
+5103403,Cuiabá,,650877,12,627,True,True,0.457,False,80.0,13,True,True,3,True,False,False
+5107602,Rondonópolis,,244911,12,627,True,True,0.838,True,0.0,5,True,True,3,True,True,True
+5107909,Sinop,,196312,12,627,True,True,0.696,True,36.9,1,False,True,9,True,True,False
+5107925,Sorriso,,110635,12,627,True,True,0.043,False,37.5,4,True,True,6,True,False,False
+5107958,Tangará da Serra,,106434,11,627,False,True,0.857,True,80.4,4,True,True,5,False,False,False
+5108402,Várzea Grande,,300078,12,627,True,True,0.919,True,96.8,5,True,True,5,True,True,True
+5200258,Águas Lindas de Goiás,GO,225693,12,627,True,True,1.008,True,0.0,1,False,True,7,True,True,False
+5201108,Anápolis,GO,398869,12,627,True,True,0.842,True,0.0,5,True,True,11,True,True,True
+5201405,Aparecida de Goiânia,GO,527796,12,627,True,True,0.922,True,0.0,2,True,True,12,True,True,True
+5205109,Catalão,GO,114427,12,627,True,True,0.802,True,0.0,3,True,True,8,True,True,True
+5208004,Formosa,GO,115901,12,627,True,True,0.958,True,0.0,4,True,True,11,True,True,True
+5208707,Goiânia,GO,1437366,12,627,True,True,0.655,True,0.0,64,True,True,12,True,True,True
+5211503,Itumbiara,GO,107970,12,627,True,True,0.53,True,0.0,1,False,True,7,True,True,False
+5211909,Jataí,GO,105729,12,627,True,True,0.798,True,0.0,1,False,True,11,True,True,False
+5212501,Luziânia,GO,209129,12,627,True,True,0.914,True,0.0,2,True,True,11,True,True,True
+5215231,Novo Gama,GO,103804,12,627,True,True,0.751,True,0.0,1,False,True,10,True,True,False
+5217609,Planaltina,GO,105031,12,627,True,True,1.008,True,0.0,3,True,True,9,True,True,True
+5218805,Rio Verde,GO,225696,12,627,True,True,0.454,False,0.0,4,True,True,9,True,False,False
+5220454,Senador Canedo,GO,155635,12,627,True,True,0.815,True,0.0,1,False,True,11,True,True,False
+5221403,Trindade,GO,142431,12,627,True,True,0.543,True,0.0,1,False,True,10,True,True,False
+5221858,Valparaíso de Goiás,GO,198861,12,627,True,True,0.35,False,0.0,1,False,True,9,True,False,False
+5300108,Brasília,,2817381,12,627,True,True,0.865,True,0.0,33,True,True,10,True,True,True

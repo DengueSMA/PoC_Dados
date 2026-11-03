@@ -1,0 +1,5 @@
+flag,linhas_true,primeira_SE,ultima_SE,primeira_data,ultima_data,n_semanas_distintas,contiguo,municipios_com_true,municipios_total,variantes_min,variantes_max,variantes_count,casos_true
+train_1,3703626,201001,202240,2010-01-03,2022-10-02,666,True,5561,5561,1,1,1,17185208
+train_2,3992798,201001,202340,2010-01-03,2023-10-01,718,True,5561,5561,1,1,1,18805226
+target_1,283611,202241,202339,2022-10-09,2023-09-24,51,True,5561,5561,1,1,1,1613220
+target_2,194635,202341,202423,2023-10-08,2024-06-02,35,True,5561,5561,1,1,1,5892885

@@ -10,3 +10,5 @@ pyogrio==0.13.0
 pypdf==6.19.0
 openpyxl==3.1.5
 # R 4.6.1 + microdatasus 3.0.0 para a checagem P12 (D:\poc-dados-R)
+# Só para r08_figuras.py, instalado fora do venv em D:/poc-dados-data/revalidacao/pylib
+pymupdf
