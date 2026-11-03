@@ -8,7 +8,7 @@ Feita em 02/11/2026, na branch `revalidacao`. Só esta pasta foi alterada. Dados
 
 1. **P1 confirmada, com 0 exceções:** o `casos` do sprint é igual a notificações até a SE 201952 e igual a `casprov` de SE 202001 a 202401. **O sprint não pode ser usado inteiro como série de prováveis; só a partir de 2020.**
 2. **2024 é um retrato parcial:** a partir da SE 202402, o sprint vai se afastando de `casprov`, até 0,21 na SE 202423 (320 municípios).
-3. Dos 32 itens em escopo com classificação: **19 confirmados, 5 parciais, 1 refutado, 1 não verificável e 6 não priorizados**.
+3. Dos 45 itens classificados: **28 confirmados, 8 parciais, 1 refutado, 2 não verificáveis e 6 não priorizados**. Isso não inclui os itens fora do escopo nem os demais I não priorizados, nem a afirmação "Recife é o único".
 4. **Todos os números pedidos em P2 a P8 foram reproduzidos** pelo agente às cegas, de forma exata.
 5. **P9 é parcial:** a faixa de erro de 0,36 a 0,85 °C e o máximo de 4,30 °C vieram de só 5 anos. Com todos os anos: ERA5 de 0,32 a 1,15 °C; API até 5,33 °C. O ERA5 continua melhor na maior parte, mas não sempre.
 6. **Refutada:** a frase "o ERA5 só perde em Brasília 2015". A API também é melhor em Recife 2016, 2017 e 2019.
