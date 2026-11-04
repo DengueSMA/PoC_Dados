@@ -204,3 +204,43 @@ python revalidacao/r12_complementos.py
 ```
 
 Scripts do agente às cegas em `cego/` (`s_*.py`, `b_*.py`), com caminhos de trabalho em `D:\poc-dados-data\revalidacao\cego` e `D:\poc-dados-data\tmp\cego\excl_b`. Não há script `r04` nem `r06`: Moreira e Recife saíram do escopo.
+
+## 7. Teste adicional com o portal do Recife (04/11/2026)
+
+Pergunta: "até 2019, o `casos` do sprint é mesmo notificação, com descartados?" Scripts `r13` (portal do Recife, com descartados identificados) e `r14` (SINAN por município de notificação e de residência).
+
+**1. Os descartados batem.** No portal, só residentes de Recife:
+
+| Ano | Descartados no portal | API `casos` − `casprov` |
+|---|---|---|
+| 2015 | 7.872 | 8.565 |
+| 2016 | 4.911 | 6.893 |
+| 2017 | 1.490 | 1.968 |
+| 2018 | 1.469 | 1.862 |
+| 2019 | 2.603 | 3.162 |
+| 2020 | 1.952 | 1.951 |
+| 2021 | 3.540 | 3.472 |
+| 2022 | 1.500 | 1.297 |
+| 2023 | 2.008 | 1.912 |
+
+A diferença entre as duas colunas da API tem o tamanho dos descartados de uma fonte independente. Isso confirma que `casos` inclui descartados. Como o sprint é igual a `casos` até 2019, o sprint também inclui.
+
+**2. Contagem pelo município de notificação.** O sprint até 2019 fica 20–54% acima de todas as notificações de residentes no portal (2015–2019), logo não é contagem por residência. No SINAN, `casprov` da API bate com os prováveis contados pelo **município de notificação** (`ID_MUNICIP`), não pelo de residência (`ID_MN_RESI`):
+
+| Razão `casprov` ÷ SINAN, 2015–2020 | Brasília | Goiânia | Recife | Resende | SJC |
+|---|---|---|---|---|---|
+| Por notificação | 1,00–1,04 | 1,00–1,01 | 1,00–1,04 | 1,00–1,06 | 1,00–1,01 |
+| Por residência | 1,03–1,08 | 0,97–1,07 | 1,23–1,93 | 1,08–2,83 | 1,04–1,31 |
+
+Fonte: `saidas/r14_casprov_x_municipio.csv`.
+
+Em 2021–2023 a concordância piora (SJC 2023: 1,49; Goiânia 2021: 0,85), e 2014 também diverge (Goiânia e Recife: 1,4). Causa **não verificada**. É uma comparação anual, não semanal.
+
+**Conclusão.** A hipótese mais provável, sustentada pelos dois testes, é:
+- até 2019, o sprint traz notificações com descartados;
+- de 2020 a 2023, traz prováveis;
+- nos dois períodos, **pelo município onde o caso foi notificado**, não onde a pessoa mora.
+
+O dicionário não informa isso. Não é prova completa: a documentação do InfoDengue sobre o município usado não foi verificada.
+
+**Consequência para o TCC:** em municípios que atendem gente de fora, como capitais e polos regionais, o sprint conta casos de não residentes. A população do Censo é de residentes, então a incidência calculada com o sprint fica inflada nesses municípios. Recife é o caso extremo: 1,2 a 1,9× em 2015–2020. Em Goiânia, o efeito é pequeno nesses anos.
