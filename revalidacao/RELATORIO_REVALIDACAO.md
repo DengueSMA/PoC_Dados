@@ -244,3 +244,34 @@ Em 2021–2023 a concordância piora (SJC 2023: 1,49; Goiânia 2021: 0,85), e 20
 O dicionário não informa isso. Não é prova completa: a documentação do InfoDengue sobre o município usado não foi verificada.
 
 **Consequência para o TCC:** em municípios que atendem gente de fora, como capitais e polos regionais, o sprint conta casos de não residentes. A população do Censo é de residentes, então a incidência calculada com o sprint fica inflada nesses municípios. Recife é o caso extremo: 1,2 a 1,9× em 2015–2020. Em Goiânia, o efeito é pequeno nesses anos.
+
+## 8. Metadados do SINAN, código do InfoDengue e CNES (04/11/2026)
+
+**Documentação oficial do SINAN.** FTP do DATASUS, `/dissemin/publicos/SINAN/DOCS/Docs_TAB_SINAN.zip`; MD5 em `saidas/docs_datasus.jsonl`.
+- O dicionário de dengue (`DENGON_DIC_DADOS.pdf`, rev. 21/10/2015) e a ficha definem `CLASSI_FIN` = 5 como "Descartado".
+- O manual de normas e rotinas (2ª ed.) diz que a notificação "deverá ser realizada sempre pelo **município notificante**, independentemente do local de residência do paciente". O registro vai ao município de residência pelo "fluxo de retorno". A chave do registro inclui o "município notificante".
+- **Nenhum documento do pacote diz que o arquivo público exclui os descartados.** O procedimento de acesso aos microdados (`POP_I_Acesso_a_Microdados_5.pdf`) fala só em anonimização. A ausência de `CLASSI_FIN = 5` segue sendo uma constatação nos dados, sem documento que a explique.
+- A atualização de 04/11/2026 da pasta FINAIS não alterou os arquivos de dengue: datas e tamanhos iguais aos do snapshot.
+
+**Código do InfoDengue** ([AlertaDengue/AlertaDengue](https://github.com/AlertaDengue/AlertaDengue), consultado em 04/11/2026):
+- `AlertaDengue/ingestion/sinan_specs.py`: `"ID_MUNICIP": "municipio_geocodigo"`. `ID_MN_RESI` só aparece como sinônimo, para quando `ID_MUNICIP` falta.
+- `containers/postgres/sql_history/public_municipio_notificacao/README.md`: a tabela se chama `municipio_notificacao`, com chave `(NU_NOTIFIC, DT_NOTIFIC, ID_AGRAVO, ID_MUNICIP)`.
+- **Ressalva:** esse código é de 2026 (criado em 30/01/2026), posterior ao sprint (2024). Ele mostra o funcionamento atual. Que o pipeline de 2024 fosse igual é **não verificado**, embora os números da seção 7 sejam compatíveis com isso.
+- Há um comando que preenche `casprov` retroativamente a partir de arquivo externo (`backfill_casprov.py`, abril de 2026). Ele pode ter alterado os valores de `casprov` da API em anos antigos; efeito **não verificado**.
+
+**CNES** (`r15`). Cruzei `ID_UNIDADE` (código CNES da unidade notificadora) com o município da unidade nos arquivos ST de dezembro de 2019 e 2023 (PE e GO):
+
+| Ano | Município | Notificados ali | Unidade no mesmo município que `ID_MUNICIP` | Não residentes entre os notificados | Residentes notificados em outro município |
+|---|---|---|---|---|---|
+| 2019 | Recife | 7.157 | 99,76% | 2.774 (38,8%) | 286 |
+| 2019 | Goiânia | 33.570 | 100% | 2.571 (7,7%) | 2.460 |
+| 2023 | Recife | 2.435 | 100% | 1.048 (43,0%) | 50 |
+| 2023 | Goiânia | 20.797 | 100% | 2.425 (11,7%) | 1.860 |
+
+Prováveis do SINAN público. De 95% a 100% das unidades foram encontradas no CNES.
+
+**Conclusão.**
+- `ID_MUNICIP` é o município da unidade notificadora.
+- O InfoDengue conta por esse campo.
+- Em Recife, cerca de 40% dos casos notificados são de não residentes.
+- Em Goiânia, as entradas (não residentes notificados na cidade) e as saídas (residentes notificados fora) quase se compensam: efeito líquido de +0,3% em 2019 e +2,8% em 2023.
