@@ -1,0 +1,62 @@
+{
+  "SP": {
+    "n_poligonos": 645,
+    "crs": "EPSG:4674",
+    "tempo_carga_s": 21.75,
+    "memoria_bytes": 213499,
+    "colunas": [
+      "code_muni",
+      "name_muni",
+      "code_state",
+      "abbrev_state",
+      "name_state",
+      "code_region",
+      "name_region",
+      "year",
+      "geometry"
+    ],
+    "geojson_bytes": 32350309,
+    "parquet_bytes": 13781808,
+    "dtypes": {
+      "code_muni": "float64",
+      "name_muni": "object",
+      "code_state": "float64",
+      "abbrev_state": "object",
+      "name_state": "object",
+      "code_region": "float64",
+      "name_region": "object",
+      "year": "float64",
+      "geometry": "geometry"
+    }
+  },
+  "MG": {
+    "n_poligonos": 853,
+    "crs": "EPSG:4674",
+    "tempo_carga_s": 0.495,
+    "memoria_bytes": 265031,
+    "colunas": [
+      "code_muni",
+      "name_muni",
+      "code_state",
+      "abbrev_state",
+      "name_state",
+      "code_region",
+      "name_region",
+      "year",
+      "geometry"
+    ],
+    "geojson_bytes": 98816557,
+    "parquet_bytes": 45372401,
+    "dtypes": {
+      "code_muni": "float64",
+      "name_muni": "object",
+      "code_state": "float64",
+      "abbrev_state": "object",
+      "name_state": "object",
+      "code_region": "float64",
+      "name_region": "object",
+      "year": "float64",
+      "geometry": "geometry"
+    }
+  }
+}

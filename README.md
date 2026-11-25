@@ -1,12 +1,31 @@
 # POC-dados
 
-POC de dados do TCC de simulação multiagente da dengue (SIR humanos + SI mosquitos, Java/JADE).
-Este repositório audita o dataset de Moreira et al. (2025), compara fontes oficiais e gera um
-protótipo do conjunto de dados que o simulador vai consumir (versões v2 e v3).
+PoC de dados do TCC de simulação multiagente da dengue. É a pesquisa documental do trabalho: investiga as bases
+abertas de casos, clima e população, compara as fontes e registra cada achado.
+
+**Comece por [`docs/PERCURSO.md`](docs/PERCURSO.md):** o caminho percorrido, em ordem, a decisão atual sobre as
+bases, os artefatos superados e a lista do que falta para fechar a PoC.
+
+**Análises documentais por etapa de Gil (2022):** [`metodo-documental/`](metodo-documental/README.md), com uma ficha
+por análise (A01–A12) e o status de cada uma. **Linha do tempo com commits, dependências e pontos de falha entre
+sistemas:** [`docs/REGISTRO_CRONOLOGICO.md`](docs/REGISTRO_CRONOLOGICO.md).
+
+Decisão atual: **Mosqlimate (base do IMDC) para casos e clima, desde 2020; IBGE (Censo 2022) para população,
+setores e deslocamento; SINAN e InfoDengue só para conferência.**
+
+| Etapa | Documento |
+|---|---|
+| Investigações exploratórias (InfoDengue, SINAN, geo, mobilidade) | fichas A01–A04 e A12 em [`metodo-documental/2-fontes-localizacao/`](metodo-documental/2-fontes-localizacao) |
+| Auditoria de Moreira et al. e comparação de fontes (05/10) | [`docs/RELATORIO.md`](docs/RELATORIO.md) |
+| Auditoria da base do sprint do IMDC (02/11) | [`docs/SPRINT_AUDITORIA.md`](docs/SPRINT_AUDITORIA.md) |
+| Revalidação às cegas (02–04/11) | [`revalidacao/RELATORIO_REVALIDACAO.md`](revalidacao/RELATORIO_REVALIDACAO.md) |
+
+Os documentos abaixo descrevem a investigação de 05/10, que recomendava a extração própria do SINAN; a decisão
+mudou depois (ver `docs/PERCURSO.md`).
 
 - **Relatório:** [`docs/RELATORIO.md`](docs/RELATORIO.md)
-- **Dicionário do conjunto final:** [`docs/DICIONARIO_DADOS.md`](docs/DICIONARIO_DADOS.md)
-- **Perguntas em aberto:** [`docs/PERGUNTAS_EM_ABERTO.md`](docs/PERGUNTAS_EM_ABERTO.md)
+- **Dicionário do conjunto final (05/10):** [`docs/DICIONARIO_DADOS.md`](docs/DICIONARIO_DADOS.md)
+- **Perguntas em aberto (05/10):** [`docs/PERGUNTAS_EM_ABERTO.md`](docs/PERGUNTAS_EM_ABERTO.md)
 
 ## Como reproduzir
 

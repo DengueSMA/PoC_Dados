@@ -1,0 +1,103 @@
+tabela,municipio,categoria,detalhe,unidade,valor
+10329,São José dos Campos (SP),Total,retorno 3+ dias: Total,Pessoas,331602
+10329,São José dos Campos (SP),Município de residência,retorno 3+ dias: Total,Pessoas,301773
+10329,São José dos Campos (SP),Município de residência - no domicílio de residência,retorno 3+ dias: Total,Pessoas,52576
+10329,São José dos Campos (SP),Município de residência - fora do domicílio de residência,retorno 3+ dias: Total,Pessoas,249196
+10329,São José dos Campos (SP),Outro município,retorno 3+ dias: Total,Pessoas,19693
+10329,São José dos Campos (SP),Outro município,retorno 3+ dias: Sim,Pessoas,16027
+10329,São José dos Campos (SP),Outro município,retorno 3+ dias: Não,Pessoas,3648
+10329,São José dos Campos (SP),País estrangeiro,retorno 3+ dias: Total,Pessoas,110
+10329,São José dos Campos (SP),Mais de um município ou país,retorno 3+ dias: Total,Pessoas,2150
+10329,São José dos Campos (SP),Total,retorno 3+ dias: Total,Percentual,100.00
+10329,São José dos Campos (SP),Município de residência,retorno 3+ dias: Total,Percentual,91.00
+10329,São José dos Campos (SP),Município de residência - no domicílio de residência,retorno 3+ dias: Total,Percentual,15.86
+10329,São José dos Campos (SP),Município de residência - fora do domicílio de residência,retorno 3+ dias: Total,Percentual,75.15
+10329,São José dos Campos (SP),Outro município,retorno 3+ dias: Total,Percentual,5.94
+10329,São José dos Campos (SP),Outro município,retorno 3+ dias: Sim,Percentual,4.83
+10329,São José dos Campos (SP),Outro município,retorno 3+ dias: Não,Percentual,1.10
+10329,São José dos Campos (SP),País estrangeiro,retorno 3+ dias: Total,Percentual,0.03
+10329,São José dos Campos (SP),Mais de um município ou país,retorno 3+ dias: Total,Percentual,0.65
+10329,Ouro Preto (MG),Total,retorno 3+ dias: Total,Pessoas,36975
+10329,Ouro Preto (MG),Município de residência,retorno 3+ dias: Total,Pessoas,32306
+10329,Ouro Preto (MG),Município de residência - no domicílio de residência,retorno 3+ dias: Total,Pessoas,4143
+10329,Ouro Preto (MG),Município de residência - fora do domicílio de residência,retorno 3+ dias: Total,Pessoas,28163
+10329,Ouro Preto (MG),Outro município,retorno 3+ dias: Total,Pessoas,3986
+10329,Ouro Preto (MG),Outro município,retorno 3+ dias: Sim,Pessoas,3439
+10329,Ouro Preto (MG),Outro município,retorno 3+ dias: Não,Pessoas,548
+10329,Ouro Preto (MG),País estrangeiro,retorno 3+ dias: Total,Pessoas,-
+10329,Ouro Preto (MG),Mais de um município ou país,retorno 3+ dias: Total,Pessoas,238
+10329,Ouro Preto (MG),Total,retorno 3+ dias: Total,Percentual,100.00
+10329,Ouro Preto (MG),Município de residência,retorno 3+ dias: Total,Percentual,87.37
+10329,Ouro Preto (MG),Município de residência - no domicílio de residência,retorno 3+ dias: Total,Percentual,11.20
+10329,Ouro Preto (MG),Município de residência - fora do domicílio de residência,retorno 3+ dias: Total,Percentual,76.17
+10329,Ouro Preto (MG),Outro município,retorno 3+ dias: Total,Percentual,10.78
+10329,Ouro Preto (MG),Outro município,retorno 3+ dias: Sim,Percentual,9.30
+10329,Ouro Preto (MG),Outro município,retorno 3+ dias: Não,Percentual,1.48
+10329,Ouro Preto (MG),País estrangeiro,retorno 3+ dias: Total,Percentual,-
+10329,Ouro Preto (MG),Mais de um município ou país,retorno 3+ dias: Total,Percentual,0.64
+10329,Resende (RJ),Total,retorno 3+ dias: Total,Pessoas,62000
+10329,Resende (RJ),Município de residência,retorno 3+ dias: Total,Pessoas,55053
+10329,Resende (RJ),Município de residência - no domicílio de residência,retorno 3+ dias: Total,Pessoas,8186
+10329,Resende (RJ),Município de residência - fora do domicílio de residência,retorno 3+ dias: Total,Pessoas,46867
+10329,Resende (RJ),Outro município,retorno 3+ dias: Total,Pessoas,5710
+10329,Resende (RJ),Outro município,retorno 3+ dias: Sim,Pessoas,4967
+10329,Resende (RJ),Outro município,retorno 3+ dias: Não,Pessoas,732
+10329,Resende (RJ),País estrangeiro,retorno 3+ dias: Total,Pessoas,22
+10329,Resende (RJ),Mais de um município ou país,retorno 3+ dias: Total,Pessoas,244
+10329,Resende (RJ),Total,retorno 3+ dias: Total,Percentual,100.00
+10329,Resende (RJ),Município de residência,retorno 3+ dias: Total,Percentual,88.80
+10329,Resende (RJ),Município de residência - no domicílio de residência,retorno 3+ dias: Total,Percentual,13.20
+10329,Resende (RJ),Município de residência - fora do domicílio de residência,retorno 3+ dias: Total,Percentual,75.59
+10329,Resende (RJ),Outro município,retorno 3+ dias: Total,Percentual,9.21
+10329,Resende (RJ),Outro município,retorno 3+ dias: Sim,Percentual,8.01
+10329,Resende (RJ),Outro município,retorno 3+ dias: Não,Percentual,1.18
+10329,Resende (RJ),País estrangeiro,retorno 3+ dias: Total,Percentual,0.04
+10329,Resende (RJ),Mais de um município ou país,retorno 3+ dias: Total,Percentual,0.39
+10331,São José dos Campos (SP),Total,,Pessoas,268999
+10331,São José dos Campos (SP),Até cinco minutos,,Pessoas,14711
+10331,São José dos Campos (SP),De seis minutos até quinze minutos,,Pessoas,61574
+10331,São José dos Campos (SP),Mais de quinze minutos até meia hora,,Pessoas,94020
+10331,São José dos Campos (SP),Mais de meia hora até uma hora,,Pessoas,67662
+10331,São José dos Campos (SP),Mais de uma hora até duas horas,,Pessoas,25682
+10331,São José dos Campos (SP),Mais de duas horas até quatro horas,,Pessoas,1989
+10331,São José dos Campos (SP),Mais de quatro horas,,Pessoas,760
+10331,São José dos Campos (SP),Total,,Percentual,100.00
+10331,São José dos Campos (SP),Até cinco minutos,,Percentual,5.47
+10331,São José dos Campos (SP),De seis minutos até quinze minutos,,Percentual,22.89
+10331,São José dos Campos (SP),Mais de quinze minutos até meia hora,,Percentual,34.95
+10331,São José dos Campos (SP),Mais de meia hora até uma hora,,Percentual,25.15
+10331,São José dos Campos (SP),Mais de uma hora até duas horas,,Percentual,9.55
+10331,São José dos Campos (SP),Mais de duas horas até quatro horas,,Percentual,0.74
+10331,São José dos Campos (SP),Mais de quatro horas,,Percentual,0.28
+10331,Ouro Preto (MG),Total,,Pessoas,32150
+10331,Ouro Preto (MG),Até cinco minutos,,Pessoas,2497
+10331,Ouro Preto (MG),De seis minutos até quinze minutos,,Pessoas,7069
+10331,Ouro Preto (MG),Mais de quinze minutos até meia hora,,Pessoas,10576
+10331,Ouro Preto (MG),Mais de meia hora até uma hora,,Pessoas,8116
+10331,Ouro Preto (MG),Mais de uma hora até duas horas,,Pessoas,3217
+10331,Ouro Preto (MG),Mais de duas horas até quatro horas,,Pessoas,241
+10331,Ouro Preto (MG),Mais de quatro horas,,Pessoas,125
+10331,Ouro Preto (MG),Total,,Percentual,100.00
+10331,Ouro Preto (MG),Até cinco minutos,,Percentual,7.77
+10331,Ouro Preto (MG),De seis minutos até quinze minutos,,Percentual,21.99
+10331,Ouro Preto (MG),Mais de quinze minutos até meia hora,,Percentual,32.90
+10331,Ouro Preto (MG),Mais de meia hora até uma hora,,Percentual,25.24
+10331,Ouro Preto (MG),Mais de uma hora até duas horas,,Percentual,10.01
+10331,Ouro Preto (MG),Mais de duas horas até quatro horas,,Percentual,0.75
+10331,Ouro Preto (MG),Mais de quatro horas,,Percentual,0.39
+10331,Resende (RJ),Total,,Pessoas,52599
+10331,Resende (RJ),Até cinco minutos,,Pessoas,4337
+10331,Resende (RJ),De seis minutos até quinze minutos,,Pessoas,12931
+10331,Resende (RJ),Mais de quinze minutos até meia hora,,Pessoas,19671
+10331,Resende (RJ),Mais de meia hora até uma hora,,Pessoas,12182
+10331,Resende (RJ),Mais de uma hora até duas horas,,Pessoas,2511
+10331,Resende (RJ),Mais de duas horas até quatro horas,,Pessoas,450
+10331,Resende (RJ),Mais de quatro horas,,Pessoas,209
+10331,Resende (RJ),Total,,Percentual,100.00
+10331,Resende (RJ),Até cinco minutos,,Percentual,8.25
+10331,Resende (RJ),De seis minutos até quinze minutos,,Percentual,24.58
+10331,Resende (RJ),Mais de quinze minutos até meia hora,,Percentual,37.40
+10331,Resende (RJ),Mais de meia hora até uma hora,,Percentual,23.16
+10331,Resende (RJ),Mais de uma hora até duas horas,,Percentual,4.77
+10331,Resende (RJ),Mais de duas horas até quatro horas,,Percentual,0.86
+10331,Resende (RJ),Mais de quatro horas,,Percentual,0.40
