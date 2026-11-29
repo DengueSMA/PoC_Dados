@@ -1,0 +1,14 @@
+ano,populacao,fonte,consulta
+2010,286205,censo_2010,https://servicodados.ibge.gov.br/api/v3/agregados/202/periodos/2010/variaveis/93
+2014,309259,estimativa,https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2014|2015|2016|2017|2018|2019|2020|2021|2024|2025/variaveis/9324
+2015,312778,estimativa,https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2014|2015|2016|2017|2018|2019|2020|2021|2024|2025/variaveis/9324
+2016,316226,estimativa,https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2014|2015|2016|2017|2018|2019|2020|2021|2024|2025/variaveis/9324
+2017,319608,estimativa,https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2014|2015|2016|2017|2018|2019|2020|2021|2024|2025/variaveis/9324
+2018,324476,estimativa,https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2014|2015|2016|2017|2018|2019|2020|2021|2024|2025/variaveis/9324
+2019,328454,estimativa,https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2014|2015|2016|2017|2018|2019|2020|2021|2024|2025/variaveis/9324
+2020,332333,estimativa,https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2014|2015|2016|2017|2018|2019|2020|2021|2024|2025/variaveis/9324
+2021,336073,estimativa,https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2014|2015|2016|2017|2018|2019|2020|2021|2024|2025/variaveis/9324
+2022,348051,censo_2022,https://servicodados.ibge.gov.br/api/v3/agregados/4709/periodos/2022/variaveis/93
+2023,356078,interpolado 2022-2024,
+2024,364104,estimativa,https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2014|2015|2016|2017|2018|2019|2020|2021|2024|2025/variaveis/9324
+2025,368195,estimativa,https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2014|2015|2016|2017|2018|2019|2020|2021|2024|2025/variaveis/9324

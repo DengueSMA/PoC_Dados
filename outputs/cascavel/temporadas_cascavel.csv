@@ -1,0 +1,14 @@
+temporada,casos_provaveis,pico_semanal,se_do_pico,semanas_com_casos,populacao_ano_final,incidencia_100mil,classificacao,cobertura_sinan
+2013-2014,134,11,201421,37,309259,43.3,sem epidemia,incompleta
+2014-2015,668,55,201518,52,312778,213.6,sem epidemia,completa
+2015-2016,2156,217,201615,51,316226,681.8,epidêmica,completa
+2016-2017,317,25,201647,47,319608,99.2,sem epidemia,completa
+2017-2018,118,11,201742,34,324476,36.4,sem epidemia,completa
+2018-2019,1665,142,201919,45,328454,506.9,epidêmica,completa
+2019-2020,7609,758,202014,49,332333,2289.6,epidêmica,completa
+2020-2021,89,8,202111,31,336073,26.5,sem epidemia,completa
+2021-2022,13018,1456,202217,38,348051,3740.3,epidêmica,completa
+2022-2023,279,33,202336,42,356078,78.4,sem epidemia,completa
+2023-2024,33535,3367,202411,52,364104,9210.3,epidêmica,completa
+2024-2025,6734,428,202514,52,368195,1828.9,epidêmica,completa
+2025-2026,837,113,202548,13,,,sem epidemia,incompleta
