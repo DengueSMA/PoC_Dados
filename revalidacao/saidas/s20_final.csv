@@ -1,0 +1,12 @@
+,valor
+linhas,3135
+setores,12318
+duplicatas,0
+semanas_por_mun,[627]
+semanas_casos_diferentes_do_sinan,0
+casos_sprint_ref_diferente,0
+semanas_era5_sem_par,0
+max_dif_temp_era5,0.0005000000000023874
+janelas_ok,True
+semanas_alvo_t2024,35
+fonte_temp,"{'era5_sprint': 2685, 'api_infodengue': 405, 'era5_sprint_ponderado': 45}"

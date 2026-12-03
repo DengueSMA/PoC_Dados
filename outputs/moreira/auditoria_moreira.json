@@ -1,0 +1,1207 @@
+{
+ "sao_jose_dos_campos": {
+  "r1_v1": {
+   "linhas": 575,
+   "colunas": [
+    "epi_weeks",
+    "cases",
+    "avg_temp",
+    "avg_humid"
+   ],
+   "dtypes": {
+    "epi_weeks": "int64",
+    "cases": "int64",
+    "avg_temp": "float64",
+    "avg_humid": "float64"
+   },
+   "indice_continuo_1_a_n": true,
+   "primeira_se": "2014-01",
+   "ultima_se": "2025-01",
+   "semanas_por_ano": {
+    "2014": 53,
+    "2015": 52,
+    "2016": 52,
+    "2017": 52,
+    "2018": 52,
+    "2019": 52,
+    "2020": 53,
+    "2021": 52,
+    "2022": 52,
+    "2023": 52,
+    "2024": 52,
+    "2025": 1
+   },
+   "nulos": {
+    "cases": 0,
+    "avg_temp": 13,
+    "avg_humid": 13
+   },
+   "duplicatas_epi_weeks": 0,
+   "linhas_duplicadas_inteiras": 1,
+   "casos_negativos": 0,
+   "casos_nao_inteiros": 0,
+   "semanas_com_zero": 1,
+   "maior_sequencia_zeros": 1,
+   "temp_min_max": [
+    9.1591835714,
+    28.6323622857
+   ],
+   "umid_min_max": [
+    47.6120714286,
+    107.6086541429
+   ],
+   "saltos_x3_base20": 3,
+   "pico": {
+    "ano": 2024,
+    "se": 14,
+    "casos": 12123
+   },
+   "total_por_ano": {
+    "2014": 9918,
+    "2015": 22184,
+    "2016": 19955,
+    "2017": 9247,
+    "2018": 6022,
+    "2019": 11785,
+    "2020": 7106,
+    "2021": 6319,
+    "2022": 11145,
+    "2023": 13129,
+    "2024": 163681,
+    "2025": 559
+   }
+  },
+  "r1_v2": {
+   "linhas": 624,
+   "colunas": [
+    "epi_weeks",
+    "cases",
+    "avg_temp",
+    "avg_humid"
+   ],
+   "dtypes": {
+    "epi_weeks": "int64",
+    "cases": "int64",
+    "avg_temp": "float64",
+    "avg_humid": "float64"
+   },
+   "indice_continuo_1_a_n": true,
+   "primeira_se": "2014-01",
+   "ultima_se": "2025-50",
+   "semanas_por_ano": {
+    "2014": 53,
+    "2015": 52,
+    "2016": 52,
+    "2017": 52,
+    "2018": 52,
+    "2019": 52,
+    "2020": 53,
+    "2021": 52,
+    "2022": 52,
+    "2023": 52,
+    "2024": 52,
+    "2025": 50
+   },
+   "nulos": {
+    "cases": 0,
+    "avg_temp": 13,
+    "avg_humid": 13
+   },
+   "duplicatas_epi_weeks": 0,
+   "linhas_duplicadas_inteiras": 1,
+   "casos_negativos": 0,
+   "casos_nao_inteiros": 0,
+   "semanas_com_zero": 1,
+   "maior_sequencia_zeros": 1,
+   "temp_min_max": [
+    9.1591835714,
+    28.6323622857
+   ],
+   "umid_min_max": [
+    47.6120714286,
+    107.6086541429
+   ],
+   "saltos_x3_base20": 3,
+   "pico": {
+    "ano": 2024,
+    "se": 14,
+    "casos": 12123
+   },
+   "total_por_ano": {
+    "2014": 9918,
+    "2015": 22184,
+    "2016": 19955,
+    "2017": 9247,
+    "2018": 6022,
+    "2019": 11785,
+    "2020": 7106,
+    "2021": 6319,
+    "2022": 11145,
+    "2023": 13129,
+    "2024": 163681,
+    "2025": 43502
+   }
+  },
+  "r1_v1_vs_v2": {
+   "semanas_comparadas": 575,
+   "semanas_casos_diferentes": 2,
+   "detalhe": [
+    {
+     "ano": 2024,
+     "se": 39,
+     "v1": 560,
+     "v2": 559
+    },
+    {
+     "ano": 2024,
+     "se": 44,
+     "v1": 551,
+     "v2": 552
+    }
+   ],
+   "temp_max_abs_diff": 0.0,
+   "umid_max_abs_diff": 0.0
+  },
+  "r21": {
+   "linhas_v1": 11,
+   "linhas_v2": 12,
+   "colunas_v2": [
+    "year",
+    "cases_autoc",
+    "cases_clinical",
+    "cases_laboratory"
+   ],
+   "celulas_v1_com_ponto_de_milhar": 9,
+   "nulos_v2": {
+    "year": 0,
+    "cases_autoc": 2,
+    "cases_clinical": 3,
+    "cases_laboratory": 0
+   },
+   "anos_v2": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "diferencas_v1_v2_apos_corrigir_milhar": [
+    {
+     "year": 2025,
+     "campo": "cases_autoc",
+     "v1": null,
+     "v2": 5545.0
+    },
+    {
+     "year": 2025,
+     "campo": "cases_clinical",
+     "v1": null,
+     "v2": 5116.0
+    },
+    {
+     "year": 2025,
+     "campo": "cases_laboratory",
+     "v1": null,
+     "v2": 656.0
+    }
+   ]
+  },
+  "r22": {
+   "linhas_v1": 22,
+   "linhas_v2": 24,
+   "colunas_v2": [
+    "year",
+    "hospitalization",
+    "quantity"
+   ],
+   "celulas_v1_com_ponto_de_milhar": 5,
+   "nulos_v2": {
+    "year": 0,
+    "hospitalization": 0,
+    "quantity": 0
+   },
+   "anos_v2": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "diferencas_v1_v2_apos_corrigir_milhar": [
+    {
+     "year": 2025,
+     "hospitalization": 0,
+     "campo": "quantity",
+     "v1": null,
+     "v2": 3488.0
+    },
+    {
+     "year": 2025,
+     "hospitalization": 1,
+     "campo": "quantity",
+     "v1": null,
+     "v2": 300.0
+    }
+   ]
+  },
+  "r23": {
+   "linhas_v1": 22,
+   "linhas_v2": 24,
+   "colunas_v2": [
+    "year",
+    "status",
+    "quantity"
+   ],
+   "celulas_v1_com_ponto_de_milhar": 5,
+   "nulos_v2": {
+    "year": 0,
+    "status": 0,
+    "quantity": 6
+   },
+   "anos_v2": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "diferencas_v1_v2_apos_corrigir_milhar": [
+    {
+     "year": 2025,
+     "status": 0,
+     "campo": "quantity",
+     "v1": null,
+     "v2": 5.0
+    },
+    {
+     "year": 2025,
+     "status": 1,
+     "campo": "quantity",
+     "v1": null,
+     "v2": 5680.0
+    }
+   ]
+  },
+  "coerencia_r1_r21": [
+   {
+    "ano": 2014,
+    "r1_soma_semanal": 9918,
+    "r21_autoctones": 619.0,
+    "r21_clinico": 4.0,
+    "r21_laboratorial": 832,
+    "r21_clin_mais_lab": 836.0,
+    "razao_r1_sobre_autoc": 16.02
+   },
+   {
+    "ano": 2015,
+    "r1_soma_semanal": 22184,
+    "r21_autoctones": 13983.0,
+    "r21_clinico": 7945.0,
+    "r21_laboratorial": 6554,
+    "r21_clin_mais_lab": 14499.0,
+    "razao_r1_sobre_autoc": 1.59
+   },
+   {
+    "ano": 2016,
+    "r1_soma_semanal": 19955,
+    "r21_autoctones": 1611.0,
+    "r21_clinico": 143.0,
+    "r21_laboratorial": 1587,
+    "r21_clin_mais_lab": 1730.0,
+    "razao_r1_sobre_autoc": 12.39
+   },
+   {
+    "ano": 2017,
+    "r1_soma_semanal": 9247,
+    "r21_autoctones": 402.0,
+    "r21_clinico": NaN,
+    "r21_laboratorial": 451,
+    "r21_clin_mais_lab": 451.0,
+    "razao_r1_sobre_autoc": 23.0
+   },
+   {
+    "ano": 2018,
+    "r1_soma_semanal": 6022,
+    "r21_autoctones": 153.0,
+    "r21_clinico": NaN,
+    "r21_laboratorial": 192,
+    "r21_clin_mais_lab": 192.0,
+    "razao_r1_sobre_autoc": 39.36
+   },
+   {
+    "ano": 2019,
+    "r1_soma_semanal": 11785,
+    "r21_autoctones": 545.0,
+    "r21_clinico": 36.0,
+    "r21_laboratorial": 635,
+    "r21_clin_mais_lab": 671.0,
+    "razao_r1_sobre_autoc": 21.62
+   },
+   {
+    "ano": 2020,
+    "r1_soma_semanal": 7106,
+    "r21_autoctones": 380.0,
+    "r21_clinico": 1.0,
+    "r21_laboratorial": 453,
+    "r21_clin_mais_lab": 454.0,
+    "razao_r1_sobre_autoc": 18.7
+   },
+   {
+    "ano": 2021,
+    "r1_soma_semanal": 6319,
+    "r21_autoctones": NaN,
+    "r21_clinico": 1.0,
+    "r21_laboratorial": 618,
+    "r21_clin_mais_lab": 619.0,
+    "razao_r1_sobre_autoc": NaN
+   },
+   {
+    "ano": 2022,
+    "r1_soma_semanal": 11145,
+    "r21_autoctones": NaN,
+    "r21_clinico": NaN,
+    "r21_laboratorial": 1695,
+    "r21_clin_mais_lab": 1695.0,
+    "razao_r1_sobre_autoc": NaN
+   },
+   {
+    "ano": 2023,
+    "r1_soma_semanal": 13129,
+    "r21_autoctones": 886.0,
+    "r21_clinico": 295.0,
+    "r21_laboratorial": 753,
+    "r21_clin_mais_lab": 1048.0,
+    "razao_r1_sobre_autoc": 14.82
+   },
+   {
+    "ano": 2024,
+    "r1_soma_semanal": 163681,
+    "r21_autoctones": 97952.0,
+    "r21_clinico": 96978.0,
+    "r21_laboratorial": 1244,
+    "r21_clin_mais_lab": 98222.0,
+    "razao_r1_sobre_autoc": 1.67
+   },
+   {
+    "ano": 2025,
+    "r1_soma_semanal": 43502,
+    "r21_autoctones": 5545.0,
+    "r21_clinico": 5116.0,
+    "r21_laboratorial": 656,
+    "r21_clin_mais_lab": 5772.0,
+    "razao_r1_sobre_autoc": 7.85
+   }
+  ]
+ },
+ "ouro_preto": {
+  "r1_v1": {
+   "linhas": 575,
+   "colunas": [
+    "epi_weeks",
+    "cases",
+    "avg_temp",
+    "avg_humid"
+   ],
+   "dtypes": {
+    "epi_weeks": "int64",
+    "cases": "int64",
+    "avg_temp": "float64",
+    "avg_humid": "float64"
+   },
+   "indice_continuo_1_a_n": true,
+   "primeira_se": "2014-01",
+   "ultima_se": "2025-01",
+   "semanas_por_ano": {
+    "2014": 53,
+    "2015": 52,
+    "2016": 52,
+    "2017": 52,
+    "2018": 52,
+    "2019": 52,
+    "2020": 53,
+    "2021": 52,
+    "2022": 52,
+    "2023": 52,
+    "2024": 52,
+    "2025": 1
+   },
+   "nulos": {
+    "cases": 0,
+    "avg_temp": 14,
+    "avg_humid": 14
+   },
+   "duplicatas_epi_weeks": 0,
+   "linhas_duplicadas_inteiras": 11,
+   "casos_negativos": 0,
+   "casos_nao_inteiros": 0,
+   "semanas_com_zero": 328,
+   "maior_sequencia_zeros": 50,
+   "temp_min_max": [
+    11.8714285714,
+    29.4189075714
+   ],
+   "umid_min_max": [
+    30.7909497143,
+    93.7551062857
+   ],
+   "saltos_x3_base20": 0,
+   "pico": {
+    "ano": 2024,
+    "se": 9,
+    "casos": 467
+   },
+   "total_por_ano": {
+    "2014": 38,
+    "2015": 75,
+    "2016": 373,
+    "2017": 13,
+    "2018": 8,
+    "2019": 230,
+    "2020": 35,
+    "2021": 1,
+    "2022": 24,
+    "2023": 551,
+    "2024": 6074,
+    "2025": 8
+   }
+  },
+  "r1_v2": {
+   "linhas": 624,
+   "colunas": [
+    "epi_weeks",
+    "cases",
+    "avg_temp",
+    "avg_humid"
+   ],
+   "dtypes": {
+    "epi_weeks": "int64",
+    "cases": "int64",
+    "avg_temp": "float64",
+    "avg_humid": "float64"
+   },
+   "indice_continuo_1_a_n": true,
+   "primeira_se": "2014-01",
+   "ultima_se": "2025-50",
+   "semanas_por_ano": {
+    "2014": 53,
+    "2015": 52,
+    "2016": 52,
+    "2017": 52,
+    "2018": 52,
+    "2019": 52,
+    "2020": 53,
+    "2021": 52,
+    "2022": 52,
+    "2023": 52,
+    "2024": 52,
+    "2025": 50
+   },
+   "nulos": {
+    "cases": 0,
+    "avg_temp": 14,
+    "avg_humid": 14
+   },
+   "duplicatas_epi_weeks": 0,
+   "linhas_duplicadas_inteiras": 11,
+   "casos_negativos": 0,
+   "casos_nao_inteiros": 0,
+   "semanas_com_zero": 332,
+   "maior_sequencia_zeros": 50,
+   "temp_min_max": [
+    11.8714285714,
+    29.4189075714
+   ],
+   "umid_min_max": [
+    30.7909497143,
+    93.7551062857
+   ],
+   "saltos_x3_base20": 0,
+   "pico": {
+    "ano": 2024,
+    "se": 9,
+    "casos": 467
+   },
+   "total_por_ano": {
+    "2014": 38,
+    "2015": 75,
+    "2016": 373,
+    "2017": 13,
+    "2018": 8,
+    "2019": 230,
+    "2020": 35,
+    "2021": 1,
+    "2022": 24,
+    "2023": 551,
+    "2024": 6074,
+    "2025": 477
+   }
+  },
+  "r1_v1_vs_v2": {
+   "semanas_comparadas": 575,
+   "semanas_casos_diferentes": 0,
+   "detalhe": [],
+   "temp_max_abs_diff": 0.0,
+   "umid_max_abs_diff": 0.0
+  },
+  "r21": {
+   "linhas_v1": 11,
+   "linhas_v2": 12,
+   "colunas_v2": [
+    "year",
+    "cases_autoc",
+    "cases_clinical",
+    "cases_laboratory"
+   ],
+   "celulas_v1_com_ponto_de_milhar": 3,
+   "nulos_v2": {
+    "year": 0,
+    "cases_autoc": 1,
+    "cases_clinical": 4,
+    "cases_laboratory": 1
+   },
+   "anos_v2": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "diferencas_v1_v2_apos_corrigir_milhar": [
+    {
+     "year": 2025,
+     "campo": "cases_autoc",
+     "v1": null,
+     "v2": 47.0
+    },
+    {
+     "year": 2025,
+     "campo": "cases_clinical",
+     "v1": null,
+     "v2": 18.0
+    },
+    {
+     "year": 2025,
+     "campo": "cases_laboratory",
+     "v1": null,
+     "v2": 32.0
+    }
+   ]
+  },
+  "r22": {
+   "linhas_v1": 22,
+   "linhas_v2": 24,
+   "colunas_v2": [
+    "year",
+    "hospitalization",
+    "quantity"
+   ],
+   "celulas_v1_com_ponto_de_milhar": 1,
+   "nulos_v2": {
+    "year": 0,
+    "hospitalization": 0,
+    "quantity": 3
+   },
+   "anos_v2": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "diferencas_v1_v2_apos_corrigir_milhar": [
+    {
+     "year": 2025,
+     "hospitalization": 0,
+     "campo": "quantity",
+     "v1": null,
+     "v2": 47.0
+    },
+    {
+     "year": 2025,
+     "hospitalization": 1,
+     "campo": "quantity",
+     "v1": null,
+     "v2": 6.0
+    }
+   ]
+  },
+  "r23": {
+   "linhas_v1": 22,
+   "linhas_v2": 24,
+   "colunas_v2": [
+    "year",
+    "status",
+    "quantity"
+   ],
+   "celulas_v1_com_ponto_de_milhar": 1,
+   "nulos_v2": {
+    "year": 0,
+    "status": 0,
+    "quantity": 12
+   },
+   "anos_v2": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "diferencas_v1_v2_apos_corrigir_milhar": [
+    {
+     "year": 2025,
+     "status": 1,
+     "campo": "quantity",
+     "v1": null,
+     "v2": 47.0
+    }
+   ]
+  },
+  "coerencia_r1_r21": [
+   {
+    "ano": 2014,
+    "r1_soma_semanal": 38,
+    "r21_autoctones": 8.0,
+    "r21_clinico": 1.0,
+    "r21_laboratorial": 10.0,
+    "r21_clin_mais_lab": 11.0,
+    "razao_r1_sobre_autoc": 4.75
+   },
+   {
+    "ano": 2015,
+    "r1_soma_semanal": 75,
+    "r21_autoctones": 12.0,
+    "r21_clinico": NaN,
+    "r21_laboratorial": 16.0,
+    "r21_clin_mais_lab": 16.0,
+    "razao_r1_sobre_autoc": 6.25
+   },
+   {
+    "ano": 2016,
+    "r1_soma_semanal": 373,
+    "r21_autoctones": 146.0,
+    "r21_clinico": 28.0,
+    "r21_laboratorial": 171.0,
+    "r21_clin_mais_lab": 199.0,
+    "razao_r1_sobre_autoc": 2.55
+   },
+   {
+    "ano": 2017,
+    "r1_soma_semanal": 13,
+    "r21_autoctones": 3.0,
+    "r21_clinico": NaN,
+    "r21_laboratorial": 3.0,
+    "r21_clin_mais_lab": 3.0,
+    "razao_r1_sobre_autoc": 4.33
+   },
+   {
+    "ano": 2018,
+    "r1_soma_semanal": 8,
+    "r21_autoctones": 3.0,
+    "r21_clinico": NaN,
+    "r21_laboratorial": 1.0,
+    "r21_clin_mais_lab": 1.0,
+    "razao_r1_sobre_autoc": 2.67
+   },
+   {
+    "ano": 2019,
+    "r1_soma_semanal": 230,
+    "r21_autoctones": 75.0,
+    "r21_clinico": 24.0,
+    "r21_laboratorial": 62.0,
+    "r21_clin_mais_lab": 86.0,
+    "razao_r1_sobre_autoc": 3.07
+   },
+   {
+    "ano": 2020,
+    "r1_soma_semanal": 35,
+    "r21_autoctones": 6.0,
+    "r21_clinico": 1.0,
+    "r21_laboratorial": 5.0,
+    "r21_clin_mais_lab": 6.0,
+    "razao_r1_sobre_autoc": 5.83
+   },
+   {
+    "ano": 2021,
+    "r1_soma_semanal": 1,
+    "r21_autoctones": 3.0,
+    "r21_clinico": NaN,
+    "r21_laboratorial": NaN,
+    "r21_clin_mais_lab": 0.0,
+    "razao_r1_sobre_autoc": 0.33
+   },
+   {
+    "ano": 2022,
+    "r1_soma_semanal": 24,
+    "r21_autoctones": NaN,
+    "r21_clinico": 1.0,
+    "r21_laboratorial": 9.0,
+    "r21_clin_mais_lab": 10.0,
+    "razao_r1_sobre_autoc": NaN
+   },
+   {
+    "ano": 2023,
+    "r1_soma_semanal": 551,
+    "r21_autoctones": 162.0,
+    "r21_clinico": 14.0,
+    "r21_laboratorial": 165.0,
+    "r21_clin_mais_lab": 179.0,
+    "razao_r1_sobre_autoc": 3.4
+   },
+   {
+    "ano": 2024,
+    "r1_soma_semanal": 6074,
+    "r21_autoctones": 2917.0,
+    "r21_clinico": 2418.0,
+    "r21_laboratorial": 1107.0,
+    "r21_clin_mais_lab": 3525.0,
+    "razao_r1_sobre_autoc": 2.08
+   },
+   {
+    "ano": 2025,
+    "r1_soma_semanal": 477,
+    "r21_autoctones": 47.0,
+    "r21_clinico": 18.0,
+    "r21_laboratorial": 32.0,
+    "r21_clin_mais_lab": 50.0,
+    "razao_r1_sobre_autoc": 10.15
+   }
+  ]
+ },
+ "resende": {
+  "r1_v1": {
+   "linhas": 575,
+   "colunas": [
+    "epi_weeks",
+    "cases",
+    "avg_temp",
+    "avg_humid"
+   ],
+   "dtypes": {
+    "epi_weeks": "int64",
+    "cases": "int64",
+    "avg_temp": "float64",
+    "avg_humid": "float64"
+   },
+   "indice_continuo_1_a_n": true,
+   "primeira_se": "2014-01",
+   "ultima_se": "2025-01",
+   "semanas_por_ano": {
+    "2014": 53,
+    "2015": 52,
+    "2016": 52,
+    "2017": 52,
+    "2018": 52,
+    "2019": 52,
+    "2020": 53,
+    "2021": 52,
+    "2022": 52,
+    "2023": 52,
+    "2024": 52,
+    "2025": 1
+   },
+   "nulos": {
+    "cases": 0,
+    "avg_temp": 14,
+    "avg_humid": 14
+   },
+   "duplicatas_epi_weeks": 0,
+   "linhas_duplicadas_inteiras": 7,
+   "casos_negativos": 0,
+   "casos_nao_inteiros": 0,
+   "semanas_com_zero": 10,
+   "maior_sequencia_zeros": 2,
+   "temp_min_max": [
+    8.7142857143,
+    29.945055
+   ],
+   "umid_min_max": [
+    42.6442837143,
+    95.6315571429
+   ],
+   "saltos_x3_base20": 8,
+   "pico": {
+    "ano": 2024,
+    "se": 9,
+    "casos": 1607
+   },
+   "total_por_ano": {
+    "2014": 1262,
+    "2015": 12750,
+    "2016": 2402,
+    "2017": 417,
+    "2018": 232,
+    "2019": 1121,
+    "2020": 443,
+    "2021": 495,
+    "2022": 1313,
+    "2023": 6527,
+    "2024": 20877,
+    "2025": 73
+   }
+  },
+  "r1_v2": {
+   "linhas": 624,
+   "colunas": [
+    "epi_weeks",
+    "cases",
+    "avg_temp",
+    "avg_humid"
+   ],
+   "dtypes": {
+    "epi_weeks": "int64",
+    "cases": "int64",
+    "avg_temp": "float64",
+    "avg_humid": "float64"
+   },
+   "indice_continuo_1_a_n": true,
+   "primeira_se": "2014-01",
+   "ultima_se": "2025-50",
+   "semanas_por_ano": {
+    "2014": 53,
+    "2015": 52,
+    "2016": 52,
+    "2017": 52,
+    "2018": 52,
+    "2019": 52,
+    "2020": 53,
+    "2021": 52,
+    "2022": 52,
+    "2023": 52,
+    "2024": 52,
+    "2025": 50
+   },
+   "nulos": {
+    "cases": 0,
+    "avg_temp": 14,
+    "avg_humid": 14
+   },
+   "duplicatas_epi_weeks": 0,
+   "linhas_duplicadas_inteiras": 7,
+   "casos_negativos": 0,
+   "casos_nao_inteiros": 0,
+   "semanas_com_zero": 12,
+   "maior_sequencia_zeros": 2,
+   "temp_min_max": [
+    8.7142857143,
+    29.945055
+   ],
+   "umid_min_max": [
+    42.6442837143,
+    95.6315571429
+   ],
+   "saltos_x3_base20": 8,
+   "pico": {
+    "ano": 2024,
+    "se": 9,
+    "casos": 1607
+   },
+   "total_por_ano": {
+    "2014": 1262,
+    "2015": 12750,
+    "2016": 2402,
+    "2017": 417,
+    "2018": 232,
+    "2019": 1121,
+    "2020": 443,
+    "2021": 495,
+    "2022": 1313,
+    "2023": 6527,
+    "2024": 20877,
+    "2025": 2749
+   }
+  },
+  "r1_v1_vs_v2": {
+   "semanas_comparadas": 575,
+   "semanas_casos_diferentes": 0,
+   "detalhe": [],
+   "temp_max_abs_diff": 0.0,
+   "umid_max_abs_diff": 0.0
+  },
+  "r21": {
+   "linhas_v1": 11,
+   "linhas_v2": 12,
+   "colunas_v2": [
+    "year",
+    "cases_autoc",
+    "cases_clinical",
+    "cases_laboratory"
+   ],
+   "celulas_v1_com_ponto_de_milhar": 7,
+   "nulos_v2": {
+    "year": 0,
+    "cases_autoc": 2,
+    "cases_clinical": 1,
+    "cases_laboratory": 0
+   },
+   "anos_v2": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "diferencas_v1_v2_apos_corrigir_milhar": [
+    {
+     "year": 2025,
+     "campo": "cases_autoc",
+     "v1": null,
+     "v2": 222.0
+    },
+    {
+     "year": 2025,
+     "campo": "cases_clinical",
+     "v1": null,
+     "v2": 159.0
+    },
+    {
+     "year": 2025,
+     "campo": "cases_laboratory",
+     "v1": null,
+     "v2": 75.0
+    }
+   ]
+  },
+  "r22": {
+   "linhas_v1": 22,
+   "linhas_v2": 24,
+   "colunas_v2": [
+    "year",
+    "hospitalization",
+    "quantity"
+   ],
+   "celulas_v1_com_ponto_de_milhar": 3,
+   "nulos_v2": {
+    "year": 0,
+    "hospitalization": 0,
+    "quantity": 0
+   },
+   "anos_v2": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "diferencas_v1_v2_apos_corrigir_milhar": [
+    {
+     "year": 2025,
+     "hospitalization": 0,
+     "campo": "quantity",
+     "v1": null,
+     "v2": 225.0
+    },
+    {
+     "year": 2025,
+     "hospitalization": 1,
+     "campo": "quantity",
+     "v1": null,
+     "v2": 9.0
+    }
+   ]
+  },
+  "r23": {
+   "linhas_v1": 22,
+   "linhas_v2": 24,
+   "colunas_v2": [
+    "year",
+    "status",
+    "quantity"
+   ],
+   "celulas_v1_com_ponto_de_milhar": 3,
+   "nulos_v2": {
+    "year": 0,
+    "status": 0,
+    "quantity": 8
+   },
+   "anos_v2": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "diferencas_v1_v2_apos_corrigir_milhar": [
+    {
+     "year": 2025,
+     "status": 1,
+     "campo": "quantity",
+     "v1": null,
+     "v2": 238.0
+    }
+   ]
+  },
+  "coerencia_r1_r21": [
+   {
+    "ano": 2014,
+    "r1_soma_semanal": 1262,
+    "r21_autoctones": 383.0,
+    "r21_clinico": 229.0,
+    "r21_laboratorial": 157,
+    "r21_clin_mais_lab": 386.0,
+    "razao_r1_sobre_autoc": 3.3
+   },
+   {
+    "ano": 2015,
+    "r1_soma_semanal": 12750,
+    "r21_autoctones": 8235.0,
+    "r21_clinico": 7601.0,
+    "r21_laboratorial": 1030,
+    "r21_clin_mais_lab": 8631.0,
+    "razao_r1_sobre_autoc": 1.55
+   },
+   {
+    "ano": 2016,
+    "r1_soma_semanal": 2402,
+    "r21_autoctones": 621.0,
+    "r21_clinico": 616.0,
+    "r21_laboratorial": 46,
+    "r21_clin_mais_lab": 662.0,
+    "razao_r1_sobre_autoc": 3.87
+   },
+   {
+    "ano": 2017,
+    "r1_soma_semanal": 417,
+    "r21_autoctones": 16.0,
+    "r21_clinico": 12.0,
+    "r21_laboratorial": 10,
+    "r21_clin_mais_lab": 22.0,
+    "razao_r1_sobre_autoc": 26.06
+   },
+   {
+    "ano": 2018,
+    "r1_soma_semanal": 232,
+    "r21_autoctones": 6.0,
+    "r21_clinico": NaN,
+    "r21_laboratorial": 7,
+    "r21_clin_mais_lab": 7.0,
+    "razao_r1_sobre_autoc": 38.67
+   },
+   {
+    "ano": 2019,
+    "r1_soma_semanal": 1121,
+    "r21_autoctones": 283.0,
+    "r21_clinico": 301.0,
+    "r21_laboratorial": 43,
+    "r21_clin_mais_lab": 344.0,
+    "razao_r1_sobre_autoc": 3.96
+   },
+   {
+    "ano": 2020,
+    "r1_soma_semanal": 443,
+    "r21_autoctones": 38.0,
+    "r21_clinico": 15.0,
+    "r21_laboratorial": 27,
+    "r21_clin_mais_lab": 42.0,
+    "razao_r1_sobre_autoc": 11.66
+   },
+   {
+    "ano": 2021,
+    "r1_soma_semanal": 495,
+    "r21_autoctones": NaN,
+    "r21_clinico": 3.0,
+    "r21_laboratorial": 20,
+    "r21_clin_mais_lab": 23.0,
+    "razao_r1_sobre_autoc": NaN
+   },
+   {
+    "ano": 2022,
+    "r1_soma_semanal": 1313,
+    "r21_autoctones": NaN,
+    "r21_clinico": 7.0,
+    "r21_laboratorial": 55,
+    "r21_clin_mais_lab": 62.0,
+    "razao_r1_sobre_autoc": NaN
+   },
+   {
+    "ano": 2023,
+    "r1_soma_semanal": 6527,
+    "r21_autoctones": 1371.0,
+    "r21_clinico": 548.0,
+    "r21_laboratorial": 1480,
+    "r21_clin_mais_lab": 2028.0,
+    "razao_r1_sobre_autoc": 4.76
+   },
+   {
+    "ano": 2024,
+    "r1_soma_semanal": 20877,
+    "r21_autoctones": 5947.0,
+    "r21_clinico": 8129.0,
+    "r21_laboratorial": 556,
+    "r21_clin_mais_lab": 8685.0,
+    "razao_r1_sobre_autoc": 3.51
+   },
+   {
+    "ano": 2025,
+    "r1_soma_semanal": 2749,
+    "r21_autoctones": 222.0,
+    "r21_clinico": 159.0,
+    "r21_laboratorial": 75,
+    "r21_clin_mais_lab": 234.0,
+    "razao_r1_sobre_autoc": 12.38
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+municipio,serie_a,serie_b,semanas,semanas_diferentes,soma_a,soma_b,MAE,max_abs_diff,SE_max_diff,pearson
+sao_jose_dos_campos,Moreira v2 R1,InfoDengue casos (hoje),574,0,280491,280491,0.0,0,201401,1.0
+sao_jose_dos_campos,Moreira v1 R1,Moreira v2 R1,574,2,280491,280491,0.0,1,202439,1.0
+sao_jose_dos_campos,InfoDengue casprov,SINAN público por SE início sintomas,574,468,127795,120578,12.65,334,202413,0.9999
+sao_jose_dos_campos,InfoDengue casprov,SINAN público por SE notificação,574,513,127795,120578,24.59,1358,202412,0.9955
+sao_jose_dos_campos,InfoDengue casos,SINAN público por SE início sintomas,574,573,280491,120578,278.61,3748,202414,0.9868
+sao_jose_dos_campos,Moreira v2 R1,SINAN público por SE início sintomas,574,573,280491,120578,278.61,3748,202414,0.9868
+ouro_preto,Moreira v2 R1,InfoDengue casos (hoje),574,0,7422,7422,0.0,0,201401,1.0
+ouro_preto,Moreira v1 R1,Moreira v2 R1,574,0,7422,7422,0.0,0,201401,1.0
+ouro_preto,InfoDengue casprov,SINAN público por SE início sintomas,574,137,3674,4367,1.38,95,202406,0.9836
+ouro_preto,InfoDengue casprov,SINAN público por SE notificação,574,205,3674,4366,1.72,99,202406,0.9868
+ouro_preto,InfoDengue casos,SINAN público por SE início sintomas,574,231,7422,4367,5.59,225,202415,0.9666
+ouro_preto,Moreira v2 R1,SINAN público por SE início sintomas,574,231,7422,4367,5.59,225,202415,0.9666
+resende,Moreira v2 R1,InfoDengue casos (hoje),574,0,47839,47839,0.0,0,201401,1.0
+resende,Moreira v1 R1,Moreira v2 R1,574,0,47839,47839,0.0,0,201401,1.0
+resende,InfoDengue casprov,SINAN público por SE início sintomas,574,350,25748,20737,9.17,205,202409,0.9913
+resende,InfoDengue casprov,SINAN público por SE notificação,574,427,25748,20737,12.48,430,202401,0.9561
+resende,InfoDengue casos,SINAN público por SE início sintomas,574,561,47839,20737,47.42,855,202409,0.9705
+resende,Moreira v2 R1,SINAN público por SE início sintomas,574,561,47839,20737,47.42,855,202409,0.9705

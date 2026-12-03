@@ -1,0 +1,16 @@
+# Python 3.11. Versões do ambiente em que a revalidação rodou.
+pandas==2.3.3
+numpy==2.4.6
+pyarrow==25.0.1
+requests==2.34.2
+duckdb==1.5.6
+pyreaddbc==2.0.4
+geopandas==1.2.0
+pyogrio==0.13.0
+pypdf==6.19.0
+openpyxl==3.1.5
+# R 4.6.1 + microdatasus 3.0.0 para a checagem P12 (no Windows: D:\poc-dados-R; no Docker: perfil "r")
+# Só para r08_figuras.py. No Windows foi instalado sem versão, fora do venv
+# (D:/poc-dados-data/revalidacao/pylib); a versão usada não foi registrada.
+# Fixado em 25/11/2026 na mais recente do PyPI (2.1, publicada em 02/11/2026).
+pymupdf==2.1

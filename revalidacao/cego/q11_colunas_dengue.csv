@@ -1,0 +1,15 @@
+coluna,tipo
+date,datetime64[ns]
+year,int64
+epiweek,int64
+casos,int64
+geocode,int64
+regional,object
+regional_geocode,int64
+macroregional,object
+macroregional_geocode,int64
+uf,object
+train_1,bool
+train_2,bool
+target_1,bool
+target_2,bool

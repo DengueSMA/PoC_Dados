@@ -1,0 +1,17 @@
+# Dados e saídas não entram na imagem: são montados pelo docker-compose.yml.
+data/
+outputs/
+revalidacao/saidas/
+docs/figuras/
+# Ambientes e caches locais
+.venv/
+r-lib/
+**/__pycache__/
+**/*.pyc
+.env
+# Metadados de git e de IDE
+.git/
+.gitattributes
+.idea/
+.vscode/
+.claude/

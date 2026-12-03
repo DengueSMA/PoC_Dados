@@ -1,0 +1,106 @@
+{
+ "gerado_em": "2026-10-05T23:36:23",
+ "periodo": [
+  201401,
+  202552
+ ],
+ "definicoes": {
+  "notificados": "todas as notificações de dengue (inclui descartadas). SJC: InfoDengue `casos`; Recife: portal municipal.",
+  "provaveis": "notificações não descartadas (CLASSI_FIN != 5), inclui inconclusivas (8) e em investigação (vazio). SJC: microdado público do SINAN (que já exclui descartados); Recife: portal municipal.",
+  "confirmados": "CLASSI_FIN em {1,2,3,4,10,11,12}",
+  "confirmados_lab": "confirmados com CRITERIO=1 (laboratório); só no cenário SJC",
+  "data_referencia": "semana epidemiológica de início dos sintomas (SEM_PRI), residência do paciente"
+ },
+ "fontes_por_cenario": {
+  "sjc_municipio": {
+   "notificados": "InfoDengue API alertcity, coluna `casos`",
+   "provaveis/confirmados": "SINAN/DATASUS FTP DENGBRaa.dbc (residência = 354990)",
+   "populacao/malha": "IBGE Censo 2022, agregados e malha por setor censitário"
+  },
+  "recife_bairro": {
+   "notificados/provaveis/confirmados": "Portal de Dados Abertos do Recife, agregado por bairro",
+   "populacao/malha": "IBGE Censo 2022, agregados e malha por bairro"
+  },
+  "clima": "InfoDengue API alertcity (tempmin/tempmed/tempmax/umidmed)"
+ },
+ "inventario_sinan": [
+  {
+   "ano": 2014,
+   "arquivo": "DENGBR14.dbc",
+   "pasta_ftp": "FINAIS",
+   "data_arquivo_ftp": "06-02-26 08:38AM"
+  },
+  {
+   "ano": 2015,
+   "arquivo": "DENGBR15.dbc",
+   "pasta_ftp": "FINAIS",
+   "data_arquivo_ftp": "05-26-26 02:24PM"
+  },
+  {
+   "ano": 2016,
+   "arquivo": "DENGBR16.dbc",
+   "pasta_ftp": "FINAIS",
+   "data_arquivo_ftp": "05-20-26 10:40AM"
+  },
+  {
+   "ano": 2017,
+   "arquivo": "DENGBR17.dbc",
+   "pasta_ftp": "FINAIS",
+   "data_arquivo_ftp": "05-12-26 03:32PM"
+  },
+  {
+   "ano": 2018,
+   "arquivo": "DENGBR18.dbc",
+   "pasta_ftp": "FINAIS",
+   "data_arquivo_ftp": "05-12-26 03:32PM"
+  },
+  {
+   "ano": 2019,
+   "arquivo": "DENGBR19.dbc",
+   "pasta_ftp": "FINAIS",
+   "data_arquivo_ftp": "05-06-26 12:19PM"
+  },
+  {
+   "ano": 2020,
+   "arquivo": "DENGBR20.dbc",
+   "pasta_ftp": "FINAIS",
+   "data_arquivo_ftp": "04-10-26 12:09PM"
+  },
+  {
+   "ano": 2021,
+   "arquivo": "DENGBR21.dbc",
+   "pasta_ftp": "FINAIS",
+   "data_arquivo_ftp": "09-10-26 03:45PM"
+  },
+  {
+   "ano": 2022,
+   "arquivo": "DENGBR22.dbc",
+   "pasta_ftp": "FINAIS",
+   "data_arquivo_ftp": "03-19-26 03:03PM"
+  },
+  {
+   "ano": 2023,
+   "arquivo": "DENGBR23.dbc",
+   "pasta_ftp": "FINAIS",
+   "data_arquivo_ftp": "03-17-26 08:35AM"
+  },
+  {
+   "ano": 2024,
+   "arquivo": "DENGBR24.dbc",
+   "pasta_ftp": "FINAIS",
+   "data_arquivo_ftp": "02-27-26 11:06AM"
+  },
+  {
+   "ano": 2025,
+   "arquivo": "DENGBR25.dbc",
+   "pasta_ftp": "FINAIS",
+   "data_arquivo_ftp": "07-21-26 04:35PM"
+  },
+  {
+   "ano": 2026,
+   "arquivo": "DENGBR26.dbc",
+   "pasta_ftp": "PRELIM",
+   "data_arquivo_ftp": "09-29-26 08:04AM"
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+arquivo,primeira_SE,ultima_SE,primeira_data,ultima_data,n_linhas,n_geocode,n_SE,n_datas
+dengue.csv.gz,201001,202423,2010-01-03,2024-06-02,4187433,5561,753,753
+climate.csv.gz,200952,202424,2009-12-27,2024-06-09,4266620,5570,755,755

@@ -1,0 +1,5 @@
+municipio,uf,pop_2022,n_setores,n_bairros_ibge,pop_coberta_bairros_ibge,semanas_infodengue_faltando_2014_2025,sinan_provaveis_2014_2025,info_provaveis_2014_2025,razao_sinan_info_mediana,temporadas_epidemicas,casos_abaixo_do_municipio
+sao_jose_dos_campos,SP,697054,1554,37,763210,0,126127,134433,0.835,"2015 (14563; 2089.2/100k), 2024 (98230; 14092.2/100k), 2025 (5549; 796.1/100k)",não (só município nos dados públicos)
+ouro_preto,MG,74847,202,0,0,0,4433,3726,1.3399999999999999,"2016 (243; 324.7/100k), 2024 (3712; 4959.5/100k)",não (só município nos dados públicos)
+resende,RJ,129612,374,66,91122,0,20976,26324,0.64,"2014 (398; 307.1/100k), 2015 (8474; 6538.0/100k), 2016 (651; 502.3/100k), 2023 (2029; 1565.4/100k), 2024 (8686; 6701.5/100k)",não (só município nos dados públicos)
+recife,PE,1488924,2836,95,1489461,0,68403,96579,0.55,"2015 (26682; 1792.0/100k), 2016 (14442; 970.0/100k), 2019 (4669; 313.6/100k), 2021 (7553; 507.3/100k), 2025 (4825; 324.1/100k)","sim (bairro, portal municipal)"

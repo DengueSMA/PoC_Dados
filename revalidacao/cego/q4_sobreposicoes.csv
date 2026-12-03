@@ -1,0 +1,7 @@
+a,b,linhas,n_SE,primeira,ultima
+train_1,train_2,3703626,666,201001.0,202240.0
+train_1,target_1,0,0,,
+train_1,target_2,0,0,,
+train_2,target_1,283611,51,202241.0,202339.0
+train_2,target_2,0,0,,
+target_1,target_2,0,0,,

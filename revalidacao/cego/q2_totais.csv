@@ -1,0 +1,5 @@
+municipio,geocode,ano,semanas_sprint,sprint,sinan_provaveis,dif_sprint_menos_sinan,razao_sprint_sobre_sinan,api_casos,api_casprov,arquivos_sinan
+São José dos Campos,3549904,2018,52,6022,192,5830,31.364583333333332,6022,245,{'DENGBR18': 192}
+São José dos Campos,3549904,2016,52,19955,1729,18226,11.541353383458647,19955,1907,{'DENGBR16': 1729}
+Brasília,5300108,2014,53,20004,11631,8373,1.7198865101882899,20004,13216,{'DENGBR14': 11631}
+Recife,2611606,2019,52,10335,4669,5666,2.213536089098308,10335,7173,{'DENGBR19': 4669}

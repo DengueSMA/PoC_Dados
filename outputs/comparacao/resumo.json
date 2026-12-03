@@ -1,0 +1,198 @@
+{
+ "duplicatas_identicas_entre_arquivos_anuais": 213,
+ "semanas_provaveis_maior_que_notificados": {
+  "ouro_preto": 44,
+  "resende": 3,
+  "sao_jose_dos_campos": 1
+ },
+ "semanas_notificados_zero_com_provaveis": [
+  [
+   "sao_jose_dos_campos",
+   202251
+  ],
+  [
+   "ouro_preto",
+   201453
+  ],
+  [
+   "ouro_preto",
+   201622
+  ],
+  [
+   "ouro_preto",
+   201637
+  ],
+  [
+   "ouro_preto",
+   201642
+  ],
+  [
+   "ouro_preto",
+   201713
+  ],
+  [
+   "ouro_preto",
+   201715
+  ],
+  [
+   "ouro_preto",
+   201728
+  ],
+  [
+   "ouro_preto",
+   201737
+  ],
+  [
+   "ouro_preto",
+   201836
+  ],
+  [
+   "ouro_preto",
+   201901
+  ],
+  [
+   "ouro_preto",
+   201903
+  ],
+  [
+   "ouro_preto",
+   201906
+  ],
+  [
+   "ouro_preto",
+   201935
+  ],
+  [
+   "ouro_preto",
+   201941
+  ],
+  [
+   "ouro_preto",
+   202003
+  ],
+  [
+   "ouro_preto",
+   202011
+  ],
+  [
+   "ouro_preto",
+   202101
+  ],
+  [
+   "ouro_preto",
+   202151
+  ],
+  [
+   "ouro_preto",
+   202206
+  ],
+  [
+   "ouro_preto",
+   202215
+  ],
+  [
+   "ouro_preto",
+   202247
+  ],
+  [
+   "ouro_preto",
+   202303
+  ],
+  [
+   "ouro_preto",
+   202308
+  ],
+  [
+   "ouro_preto",
+   202338
+  ],
+  [
+   "ouro_preto",
+   202341
+  ],
+  [
+   "ouro_preto",
+   202344
+  ],
+  [
+   "ouro_preto",
+   202345
+  ],
+  [
+   "ouro_preto",
+   202347
+  ],
+  [
+   "ouro_preto",
+   202351
+  ]
+ ],
+ "checagem_ferramentas": [
+  {
+   "medida": "registros Brasil",
+   "extracao_propria_ftp": 1623172,
+   "pysus": 1623172,
+   "microdatasus": 1623172
+  },
+  {
+   "medida": "residência (ID_MN_RESI)",
+   "extracao_propria_ftp": 14563,
+   "pysus": 14563,
+   "microdatasus": 14563
+  },
+  {
+   "medida": "notificação (ID_MUNICIP)",
+   "extracao_propria_ftp": 15143,
+   "pysus": 15143,
+   "microdatasus": 15143
+  },
+  {
+   "medida": "tabela de frequência CLASSI_FIN (4 categorias)",
+   "extracao_propria_ftp": "idêntica",
+   "pysus": "idêntica",
+   "microdatasus": "idêntica"
+  },
+  {
+   "medida": "tabela de frequência CRITERIO (3 categorias)",
+   "extracao_propria_ftp": "idêntica",
+   "pysus": "idêntica",
+   "microdatasus": "idêntica"
+  },
+  {
+   "medida": "tabela de frequência TPAUTOCTO (4 categorias)",
+   "extracao_propria_ftp": "idêntica",
+   "pysus": "idêntica",
+   "microdatasus": "idêntica"
+  },
+  {
+   "medida": "tabela de frequência HOSPITALIZ (4 categorias)",
+   "extracao_propria_ftp": "idêntica",
+   "pysus": "idêntica",
+   "microdatasus": "idêntica"
+  },
+  {
+   "medida": "tabela de frequência EVOLUCAO (5 categorias)",
+   "extracao_propria_ftp": "idêntica",
+   "pysus": "idêntica",
+   "microdatasus": "idêntica"
+  },
+  {
+   "medida": "tabela de frequência SEM_PRI (52 categorias)",
+   "extracao_propria_ftp": "idêntica",
+   "pysus": "idêntica",
+   "microdatasus": "idêntica"
+  },
+  {
+   "medida": "tabela de frequência SEM_NOT (52 categorias)",
+   "extracao_propria_ftp": "idêntica",
+   "pysus": "idêntica",
+   "microdatasus": "idêntica"
+  },
+  {
+   "medida": "tabela de frequência NU_ANO (2 categorias)",
+   "extracao_propria_ftp": "idêntica",
+   "pysus": "idêntica",
+   "microdatasus": "idêntica"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+municipio,janela,semanas_sprint,sprint,api_casprov,api_casos,semanas_api,sinan_provaveis,sinan_sem_classif,sprint_sobre_sinan,casprov_sobre_sinan,casos_sobre_sinan
+Goiânia,a_202401_202423,23.0,42678.0,55794,61768,23,44693,24,0.9549,1.2484,1.3821
+Goiânia,b_202341_202423,35.0,45467.0,58583,65014,35,47417,25,0.9589,1.2355,1.3711
+Goiânia,c_202341_202440,,,69333,76644,52,56051,26,,1.237,1.3674

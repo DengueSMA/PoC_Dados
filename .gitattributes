@@ -1,0 +1,15 @@
+# Normaliza quebras de linha (o checkout no Windows gerava CRLF; ver docs/REGISTRO_CRONOLOGICO.md §3.3).
+* text=auto
+# Arquivos lidos dentro de contêineres Linux: sempre LF, inclusive no Windows.
+*.sh text eol=lf
+*.py text eol=lf
+*.R text eol=lf
+Dockerfile text eol=lf
+*.Dockerfile text eol=lf
+docker-compose.yml text eol=lf
+# Binários
+*.png binary
+*.gpkg binary
+*.parquet binary
+*.zip binary
+*.dbc binary

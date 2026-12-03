@@ -1,0 +1,5 @@
+flag,tipo,linhas_true,se_min,se_max,semanas,contigua,municipios,varia_entre_municipios
+train_1,bool,3703626,201001,202240,666,True,5561,False
+train_2,bool,3992798,201001,202340,718,True,5561,False
+target_1,bool,283611,202241,202339,51,True,5561,False
+target_2,bool,194635,202341,202423,35,True,5561,False
