@@ -2,6 +2,8 @@
 /data/
 /.venv/
 /r-lib/
+# configuração local do Docker (modelo versionado: .env.example)
+.env
 __pycache__/
 *.pyc
 # registros individuais (microdado público, mas não versionamos linhas individuais)

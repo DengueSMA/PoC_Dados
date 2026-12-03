@@ -1,0 +1,43 @@
+# PoC de dados — ambiente Docker (Windows, Linux e macOS).
+#
+#   docker compose build                                   # imagem Python
+#   docker compose run --rm poc                            # teste rápido (docker/smoke_test.py)
+#   docker compose run --rm poc python scripts/03_infodengue.py
+#   docker compose --profile r build r                     # opcional: R + microdatasus
+#   docker compose --profile r run --rm r                  # teste rápido do R
+#
+# Os dados ficam fora da imagem, em pastas do host montadas no contêiner:
+#   ${DATA_DIR_HOST:-./data} -> /poc/data   (brutos, processados, tmp, cache do PySUS; fora do git)
+#   ./outputs                -> /poc/outputs (saídas agregadas, versionadas)
+#   ./revalidacao/saidas     -> /poc/revalidacao/saidas
+#   ./docs/figuras           -> /poc/docs/figuras
+# Ajuste em um arquivo .env (modelo: .env.example).
+name: poc-dados
+
+x-volumes: &volumes
+  - ${DATA_DIR_HOST:-./data}:/poc/data
+  - ./outputs:/poc/outputs
+  - ./revalidacao/saidas:/poc/revalidacao/saidas
+  - ./docs/figuras:/poc/docs/figuras
+
+services:
+  poc:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: poc-dados-python:3.11.9
+    user: "${UID:-1000}:${GID:-1000}"
+    working_dir: /poc
+    volumes: *volumes
+    command: ["python", "docker/smoke_test.py"]
+
+  r:
+    profiles: ["r"]
+    build:
+      context: .
+      dockerfile: docker/r.Dockerfile
+    image: poc-dados-r:4.6.1
+    user: "${UID:-1000}:${GID:-1000}"
+    working_dir: /poc
+    volumes: *volumes
+    command: ["Rscript", "docker/smoke_test.R"]
