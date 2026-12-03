@@ -171,7 +171,7 @@ nativas.
 | 5 | Strings cruas com barra invertida e concatenação `TMP+r"\b_x.parquet"` | `revalidacao/cego/*.py` (os 19 `.py` têm caminho Windows; 13 usam `r"\..."`) | No POSIX, gera arquivos com `\` no nome; mantido intacto como registro histórico |
 | 6 | `.libPaths("D:/poc-dados-R/library")` | `revalidacao/r10b_microdatasus.R:3` | Biblioteca R inexistente |
 | 7 | `install.packages(..., type = "binary")` | `scripts/r/install.R:9` | O CRAN não oferece binário para Linux, e a instalação falha (confirmado em 24/11 no Ubuntu) |
-| 8 | Instruções só para Windows ou mistas | `README.md:33` (`.venv/Scripts/python`), `README.md:38` (`SINAN_TMP=D:/tmp python …`: sintaxe bash com caminho Windows, que não funciona no PowerShell nem no cmd) | Usuário de outro sistema precisa adaptar |
+| 8 | Instruções só para Windows ou mistas | `README.md` de 16/11, linhas 33 (`.venv/Scripts/python`) e 38 (`SINAN_TMP=D:/tmp python …`: sintaxe bash com caminho Windows, que não funciona no PowerShell nem no cmd) | Usuário de outro sistema precisa adaptar |
 | 9 | Quebras de linha CRLF nas cópias e nenhum `.gitattributes` | todas as cópias soltas | Scripts `.sh` quebram no Linux; os hashes diferem do git |
 | 10 | Cache do PySUS em `~/pysus` (no Windows, `C:\Users\raque\pysus`) | `PERCURSO.md` §7 | Grava na pasta pessoal, fora do projeto |
 | 11 | Disco temporário do SINAN 2024 (6,5 milhões de registros; `.dbf` com vários GB) | `scripts/04_sinan_ftp.py:109` (`SINAN_TMP`) | Precisa de volume com espaço |
@@ -204,7 +204,58 @@ nativas.
 
 ---
 
-## 5. Ambiente Docker
+## 5. Ambiente Docker (25/11/2026)
 
-*A preencher na Fase 3, depois da aprovação da autora:* imagem, versões medidas no contêiner, testes executados e
-resultados.
+Feito na branch `registro-docker` depois da aprovação da Fase 1 pela autora. Testado num host Ubuntu (kernel 7.0.0-31,
+x86_64) com Docker 29.0.2 e Compose v2.40.3.
+
+### 5.1 O que foi criado ou alterado
+
+| Arquivo | O quê |
+|---|---|
+| `Dockerfile` | `python:3.11.9-slim-bookworm`, fixada por digest (`sha256:8fb09919…c317`, índice multi-arquitetura). Instala `requirements.txt` + `revalidacao/requirements.txt` com `-c docker/requirements.lock.txt` e roda `pip check`. Variáveis: `TZ=America/Sao_Paulo`, `PYSUS_CACHEPATH=/poc/data/cache/pysus`. |
+| `docker/requirements.lock.txt` | `pip freeze` com 80 pacotes, gerado num contêiner limpo. Fixa as transitivas do PySUS (por exemplo, `fastparquet==2024.11.0`, `pydantic==2.14.4`, `boto3==1.44.11`). |
+| `docker/r.Dockerfile` | Perfil opcional `r`: `rocker/r-ver:4.6.1` + `remotes::install_version("microdatasus", "3.0.0")` + `jsonlite`. O `arrow` do `install.R` fica de fora, porque nenhum script R o usa. |
+| `docker-compose.yml` | Serviços `poc` e `r` (`profiles: [r]`). Monta `${DATA_DIR_HOST:-./data}`, `outputs/`, `revalidacao/saidas/` e `docs/figuras/`. Roda como `${UID:-1000}:${GID:-1000}`. |
+| `.dockerignore`, `.env.example`, `.gitattributes` | Dados fora da imagem; modelo de configuração; LF forçado em `.py`, `.R`, `.sh`, `Dockerfile` e no compose (ponto de falha 9). |
+| `docker/smoke_test.py`, `docker/smoke_test.R` | Testes rápidos, sem rede |
+| `scripts/common.py` | `DATA_DIR`, `OUTPUT_DIR`, `SINAN_TMP` e `SPRINT_DIR` lidos de variáveis de ambiente, com padrão relativo. O manifesto grava sempre `data/raw/...`, mesmo com `DATA_DIR` fora do repositório; antes, `relative_to(ROOT)` falhava nesse caso. |
+| `scripts/20`–`25`, `27` | Usam `SPRINT_DIR`/`SINAN_TMP` do `common.py` no lugar do padrão `D:/poc-dados-data/...` (pontos de falha 1 e 11) |
+| `revalidacao/caminhos.py` (novo) e `r01`–`r05`, `r08`–`r15` | `D:/poc-dados-data` → `DATA_DIR`/`RAW`/`TMP_DIR`/`REVAL_DIR`; OneDrive → `PESQUISA_DIR`; `sys.path` do pylib → `usar_pylib()`, que só age se `POC_PYLIB` estiver definida (pontos de falha 2 a 4) |
+| `revalidacao/r10b_microdatasus.R` | `.libPaths` só com `POC_R_LIB` (ponto de falha 6) |
+| `scripts/r/install.R` | `type = "binary"` só no Windows e no macOS; no Linux, código-fonte (ponto de falha 7) |
+| `revalidacao/requirements.txt` | `pymupdf==2.1`. A versão usada no Windows não foi registrada; a 2.1 saiu em 02/11/2026 17:15 UTC, horas antes da revalidação [INFERIDO: pode ter sido a 2.1 ou a 2.0]. |
+| `README.md` | Seção Docker; venv para os três sistemas; tabela de variáveis de ambiente com sintaxe para PowerShell, cmd e bash (ponto de falha 8) |
+
+**Não alterado:** `revalidacao/cego/`, mantido como registro histórico (ponto de falha 5). A varredura do teste rápido o
+exclui de propósito.
+
+### 5.2 Testes e resultados
+
+| Teste | Comando | Resultado |
+|---|---|---|
+| Resolução das dependências | `pip install` dos dois requirements em `python:3.11.9-slim-bookworm` + `pip freeze` | 80 pacotes; as 17 versões fixadas foram respeitadas |
+| Build Python | `docker compose build` | ok. `pip check`: "No broken requirements found". Imagem `poc-dados-python:3.11.9`, com 1,25 GB. |
+| Teste rápido Python | `docker compose run --rm poc` | **exit 0**. Python 3.11.9; 17 bibliotecas importadas nas versões fixadas (pandas 2.3.3, numpy 2.4.6, pyarrow 25.0.1, duckdb 1.5.6, pyreaddbc 2.0.4, pysus 2.11.6, geopandas 1.2.0, pyogrio 0.13.0, shapely 2.1.2, pyproj 3.7.2, matplotlib 3.11.2, scipy 1.17.1, openpyxl 3.1.5, pypdf 6.19.0, pymupdf 2.1…); GDAL 3.12.4, PROJ 9.5.1, GEOS 3.13.1; ciclo GPKG → UTM 22S → Parquet → DuckDB ok; escrita ok nas 4 pastas montadas; **0 caminhos fixos de Windows em 43 arquivos**. Controle negativo: a mesma regex detecta 19 de 19 arquivos de `cego/`. |
+| Script leve real | `docker compose run --rm poc python scripts/03_infodengue.py` | **exit 0**. 4 municípios × 880 semanas, SE 201001–202645. Arquivos em `data/raw/infodengue/*_2026-11-25.csv` e `data/processed/`, com o UID do host. 4 registros novos no `data/raw/manifest.jsonl`, no formato `data/raw/...`. |
+| `DATA_DIR` fora do repositório | `docker compose run --rm -e DATA_DIR=/tmp/outra poc …` | `common.DATA_DIR=/tmp/outra`; o manifesto grava `data/raw/sprint/x.zip`; a revalidação segue o mesmo `DATA_DIR` |
+| Build R (perfil `r`) | `docker compose --profile r build r` | ok. Base `rocker/r-ver:4.6.1@sha256:780bc872…b4bb`. CRAN pelo snapshot `p3m.dev/cran/__linux__/noble/2026-10-28`; todos os pacotes instalados como **binário**, sem compilação (o `install.R` com `type="binary"` falhava no Ubuntu em 24/11). Imagem `poc-dados-r:4.6.1`, com 984 MB. |
+| Teste rápido R | `docker compose --profile r run --rm r` | **exit 0**. R 4.6.1 (2026-06-24); microdatasus 3.0.0; `fetch_datasus` e `process_sinan_dengue` presentes; jsonlite 2.0.0; escrita ok em `data/`, `outputs/` e `revalidacao/saidas/`. |
+| Rodada final | os dois builds refeitos com os arquivos definitivos + os dois testes rápidos | `poc`: **exit 0**; `r`: **exit 0** |
+
+**Avisos observados (não são falhas):**
+- O PySUS imprime uma mensagem de boas-vindas ao ser importado, mostrando `Data cache: /poc/data/cache/pysus`.
+- O `import fitz` emite `FutureWarning` porque a API `fitz` foi descontinuada em favor de `import pymupdf`. Ela ainda funciona na 2.1.
+
+**Versões para o capítulo de Suporte Tecnológico do TCC.** Todas foram medidas no contêiner, e não declaradas:
+- Python 3.11.9 e as bibliotecas acima;
+- R 4.6.1 e microdatasus 3.0.0;
+- Docker 29.0.2 e Compose v2.40.3 no host.
+
+Elas coincidem com as do Windows (`c80c832` do TCC1), e agora podem ser descritas como as do ambiente Docker, sem
+depender do Windows [INFERIDO: decisão de redação que cabe à autora].
+
+**Não testado no Docker:**
+- Etapas que baixam vários GB: SINAN `04`/`14`, PySUS `05`, sprint `20`, revalidação `r03`.
+- Scripts que dependem desses brutos.
+- Os hosts Windows e macOS: só o Linux foi testado. A imagem tem wheels para arm64, mas o build arm64 não foi executado.
