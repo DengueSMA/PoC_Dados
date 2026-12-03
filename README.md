@@ -1,4 +1,4 @@
-# POC-dados
+# PoC_Dados
 
 PoC de dados do TCC de simulação multiagente da dengue. É a pesquisa documental do trabalho: investiga as bases
 abertas de casos, clima e população, compara as fontes e registra cada achado.
