@@ -20,8 +20,10 @@ clima e população, compara as fontes e registra cada achado.
 
 O resumo da decisão está em
 [`metodo-documental/4-selecao-organizacao/decisao-atual.md`](metodo-documental/4-selecao-organizacao/decisao-atual.md).
-O caminho até ela, em ordem, está em [`docs/PERCURSO.md`](docs/PERCURSO.md), escrito até 16/11/2026 (antes da
-escolha de Cascavel).
+O caminho até ela, em ordem, está em [`docs/PERCURSO.md`](docs/PERCURSO.md), atualizado em 03/12/2026.
+
+Nos documentos, "sprint" é a base do IMDC (*Infodengue-Mosqlimate Dengue Challenge*), publicada para o sprint de
+2024.
 
 **Análises documentais por etapa de Gil (2022):** [`metodo-documental/`](metodo-documental/README.md), com uma ficha
 por análise (A01–A14) e o status de cada uma. **Linha do tempo com commits, dependências e pontos de falha entre
@@ -32,7 +34,7 @@ sistemas:** [`docs/REGISTRO_CRONOLOGICO.md`](docs/REGISTRO_CRONOLOGICO.md).
 | Investigações exploratórias (InfoDengue, SINAN, geo, mobilidade) | fichas A01–A04 e A12 em [`metodo-documental/2-fontes-localizacao/`](metodo-documental/2-fontes-localizacao) |
 | Auditoria de Moreira et al. e comparação de fontes (05/10) | [`docs/RELATORIO.md`](docs/RELATORIO.md) |
 | Auditoria da base do sprint do IMDC (02/11) | [`docs/SPRINT_AUDITORIA.md`](docs/SPRINT_AUDITORIA.md) |
-| Revalidação às cegas (02–04/11) | [`revalidacao/RELATORIO_REVALIDACAO.md`](revalidacao/RELATORIO_REVALIDACAO.md) |
+| Revalidação (02–04/11; P1–P11 às cegas) | [`revalidacao/RELATORIO_REVALIDACAO.md`](revalidacao/RELATORIO_REVALIDACAO.md) |
 | Seleção de Cascavel: SINAN desde 2014, clima e população (29/11) | fichas A13 e A14 em [`metodo-documental/4-selecao-organizacao/`](metodo-documental/4-selecao-organizacao); dados em [`outputs/cascavel/`](outputs/cascavel) |
 
 Os documentos abaixo descrevem a investigação de 05/10, que recomendava a extração própria do SINAN; a decisão
@@ -102,6 +104,20 @@ python 10_recife_bairros.py          # Recife por bairro (lê só colunas de agr
 python 11_municipios_candidatos.py   # comparação dos municípios
 python 12_figuras.py                 # figuras do relatório
 python 13_conjunto_final.py          # protótipo do conjunto final (outputs/final/)
+python 14_sinan_nacional.py          # contagem nacional do SINAN por município de residência e SE
+python 15_infodengue_grandes.py      # universo da triagem (>= 100 mil hab.)
+python 16_triagem.py                 # triagem nacional, critérios C1-C4
+python 17_c5_portais.py              # C5: casos abaixo do município em portais municipais
+python 18_brasilia.py                # Brasília: indicadores da seção 5 do relatório
+python 20_sprint_download.py         # base do IMDC (sprint 2024), com conferência do MD5
+python 21_sprint_teste_casos.py      # teste eliminatório da coluna de casos
+python 22_sprint_auditoria.py        # auditoria da base do IMDC
+python 23_clima_inmet.py             # temperatura das estações do INMET
+python 24_sinan_digitacao.py         # prováveis por SE de sintomas e de digitação
+python 25_sprint_validacao.py        # validação cruzada da base do IMDC
+python 26_sprint_candidatos.py       # comparação dos candidatos em 2023 e 2024
+python 27_sprint_conjunto_final.py   # conjunto final da base do IMDC (superado)
+python 28_tabnet_goiania.py          # TabNet de Goiânia, 2022-2024
 # Cascavel (29/11/2026), na raiz do repositório:
 python scripts/29_clima_mosqlimate_cascavel.py   # clima diário e semanal (precisa de MOSQLIMATE_KEY ou .env)
 python scripts/30_populacao_ibge_cascavel.py     # população por ano (IBGE)
