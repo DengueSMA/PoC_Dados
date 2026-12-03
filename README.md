@@ -1,17 +1,31 @@
 # PoC_Dados
 
-PoC de dados do TCC de simulação multiagente da dengue. É a pesquisa documental do trabalho: investiga as bases
-abertas de casos, clima e população, compara as fontes e registra cada achado.
+PoC de dados do TCC **Sistemas Multiagentes e Dengue: Uma Simulação *in silico* Orientada a Dados Abertos**, da organização
+[DengueSMA](https://github.com/DengueSMA). É a pesquisa documental do trabalho: investiga as bases abertas de casos,
+clima e população, compara as fontes e registra cada achado.
 
-**Comece por [`docs/PERCURSO.md`](docs/PERCURSO.md):** o caminho percorrido, em ordem, a decisão atual sobre as
-bases, os artefatos superados e a lista do que falta para fechar a PoC.
+| Repositório | Conteúdo |
+|---|---|
+| [TCC1](https://github.com/DengueSMA/TCC1) | Texto do TCC em LaTeX |
+| **PoC_Dados** | Seleção e tratamento dos dados abertos (este) |
+| [PoC_Agentes](https://github.com/DengueSMA/PoC_Agentes) | Autômato celular SIR com agentes JADE e teste de carga |
+| [DOC_DengueSMA](https://github.com/DengueSMA/DOC_DengueSMA) | Estudo dos modelos e documentação do projeto |
+
+**Decisão atual (29/11/2026, ficha [A13](metodo-documental/4-selecao-organizacao/A13_2026-11-29_cascavel-sinan-clima-populacao/README.md)):**
+- **Município:** Cascavel (PR).
+- **Casos:** SINAN público, casos prováveis por residência, de 2014 a 2026. A base do IMDC fica só para conferência,
+  a partir de 2020.
+- **Clima:** API da Mosqlimate, série diária de 2014 a outubro de 2026.
+- **População e deslocamento:** IBGE, população por ano e deslocamento para o trabalho do Censo 2022.
+
+O resumo da decisão está em
+[`metodo-documental/4-selecao-organizacao/decisao-atual.md`](metodo-documental/4-selecao-organizacao/decisao-atual.md).
+O caminho até ela, em ordem, está em [`docs/PERCURSO.md`](docs/PERCURSO.md), escrito até 16/11/2026 (antes da
+escolha de Cascavel).
 
 **Análises documentais por etapa de Gil (2022):** [`metodo-documental/`](metodo-documental/README.md), com uma ficha
-por análise (A01–A12) e o status de cada uma. **Linha do tempo com commits, dependências e pontos de falha entre
+por análise (A01–A14) e o status de cada uma. **Linha do tempo com commits, dependências e pontos de falha entre
 sistemas:** [`docs/REGISTRO_CRONOLOGICO.md`](docs/REGISTRO_CRONOLOGICO.md).
-
-Decisão atual: **Mosqlimate (base do IMDC) para casos e clima, desde 2020; IBGE (Censo 2022) para população,
-setores e deslocamento; SINAN e InfoDengue só para conferência.**
 
 | Etapa | Documento |
 |---|---|
@@ -19,6 +33,7 @@ setores e deslocamento; SINAN e InfoDengue só para conferência.**
 | Auditoria de Moreira et al. e comparação de fontes (05/10) | [`docs/RELATORIO.md`](docs/RELATORIO.md) |
 | Auditoria da base do sprint do IMDC (02/11) | [`docs/SPRINT_AUDITORIA.md`](docs/SPRINT_AUDITORIA.md) |
 | Revalidação às cegas (02–04/11) | [`revalidacao/RELATORIO_REVALIDACAO.md`](revalidacao/RELATORIO_REVALIDACAO.md) |
+| Seleção de Cascavel: SINAN desde 2014, clima e população (29/11) | fichas A13 e A14 em [`metodo-documental/4-selecao-organizacao/`](metodo-documental/4-selecao-organizacao); dados em [`outputs/cascavel/`](outputs/cascavel) |
 
 Os documentos abaixo descrevem a investigação de 05/10, que recomendava a extração própria do SINAN; a decisão
 mudou depois (ver `docs/PERCURSO.md`).
@@ -87,7 +102,15 @@ python 10_recife_bairros.py          # Recife por bairro (lê só colunas de agr
 python 11_municipios_candidatos.py   # comparação dos municípios
 python 12_figuras.py                 # figuras do relatório
 python 13_conjunto_final.py          # protótipo do conjunto final (outputs/final/)
+# Cascavel (29/11/2026), na raiz do repositório:
+python scripts/29_clima_mosqlimate_cascavel.py   # clima diário e semanal (precisa de MOSQLIMATE_KEY ou .env)
+python scripts/30_populacao_ibge_cascavel.py     # população por ano (IBGE)
+python scripts/31_temporadas_cascavel.py         # casos prováveis por temporada e por semana
+python scripts/32_deslocamento_sidra_cascavel.py # deslocamento para o trabalho (Censo 2022, SIDRA)
 ```
+
+A chave da API da Mosqlimate vai na variável `MOSQLIMATE_KEY` ou numa linha `MOSQLIMATE_KEY=...` do `.env`, que
+não é versionado. A chave nunca é gravada nas saídas.
 
 **Variáveis de ambiente.** Todas são opcionais; sem elas, valem os padrões relativos à raiz do repositório. Elas
 são lidas por `scripts/common.py` e `revalidacao/caminhos.py`.
@@ -114,9 +137,9 @@ estão documentados como registro histórico (`docs/REGISTRO_CRONOLOGICO.md` §3
 
 | Pasta | Conteúdo | No git? |
 |---|---|---|
-| `scripts/` | pipeline Python (`01`–`28`) e R (`r/`) | sim |
+| `scripts/` | pipeline Python (`01`–`32`) e R (`r/`) | sim |
 | `revalidacao/` | revalidação (`r01`–`r15`, `cego/`, `saidas/`) | sim |
-| `metodo-documental/` | fichas das análises A01–A12 por etapa de Gil (2022) | sim |
+| `metodo-documental/` | fichas das análises A01–A14 por etapa de Gil (2022) | sim |
 | `docker/`, `Dockerfile`, `docker-compose.yml` | ambiente reprodutível e testes rápidos | sim |
 | `outputs/` | resultados pequenos e agregados (CSV/JSON/GPKG) que sustentam o relatório | sim, exceto registros individuais |
 | `docs/` | relatório, dicionário, perguntas, figuras | sim |
@@ -130,3 +153,9 @@ estão documentados como registro histórico (`docs/REGISTRO_CRONOLOGICO.md` §3
 - Os CSVs do portal do Recife contêm endereço e data de nascimento. O script `10` lê apenas as
   colunas de agregação e não grava o arquivo bruto.
 - O CNEFE (endereços com coordenadas) não é usado.
+
+## Licença
+
+O código (scripts Python e R, Docker e testes) está sob a [GNU General Public License, versão 3](LICENSE). Os dados
+vêm de fontes públicas (DATASUS/SINAN, IBGE, Mosqlimate, InfoDengue e outras citadas nas fichas) e seguem os termos
+de cada fonte.
