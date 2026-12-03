@@ -7,7 +7,7 @@
 > - **Clima:** API da Mosqlimate, série diária de 2014 a outubro de 2026, já baixada.
 > - **População:** por ano, pelo IBGE.
 >
-> Onde o texto abaixo disser o contrário, vale esta atualização. O `docs/PERCURSO.md` **ainda não foi atualizado**.
+> Onde o texto abaixo disser o contrário, vale esta atualização. O `docs/PERCURSO.md` foi atualizado em 03/12/2026.
 
 Fonte: [`docs/PERCURSO.md`](../../docs/PERCURSO.md), seções "Decisão atual", §4 e §6. Esta página repete esse conteúdo
 para fechar a etapa 4 do método. Se houver diferença, vale o PERCURSO.
@@ -26,6 +26,8 @@ Origem da decisão, nas palavras da autora citadas no PERCURSO:
 - **04/11:** "posso não me comprometer a usar exatamente o mesmo dado da sprint, mas usar a metodologia".
 
 ## Papel de cada dado no simulador (PERCURSO §4)
+
+Tabela de 16/11, **substituída** pela de 29/11 no `docs/PERCURSO.md` §4 (casos do SINAN desde 2014):
 
 | Dado | Fonte adotada | Papel |
 |---|---|---|

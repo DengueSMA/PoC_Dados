@@ -36,7 +36,7 @@ endêmicos, com muitos anos epidêmicos, e não a existência de uma temporada c
 **Brasília.** "Sim, é boa para usar": passa em C1–C4 e é "tecnicamente equivalente a SJC". A troca teria custo: 2,8
 milhões de agentes contra 697 mil.
 
-## Status: substituído (a escolha do município está em aberto)
+## Status: triagem mantida; município escolhido em A13 (Cascavel, 29/11/2026)
 
 **Revalidação (A11):**
 - **P17a ✅:** as contagens 295/283/266/219/165 foram reproduzidas. Restringindo aos estados do IMDC, o funil vai de 82 municípios para 76/77/71/56/43.
