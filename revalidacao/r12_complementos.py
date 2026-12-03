@@ -9,11 +9,13 @@ import sys
 import zipfile
 from pathlib import Path
 
+from caminhos import DATA_DIR, PESQUISA_DIR, RAW, REVAL_DIR, TMP_DIR, usar_pylib  # noqa: F401
+
 import pandas as pd
 
-Z = Path("D:/poc-dados-data/raw/sprint/infodengue_sprint_24-25.zip")
-RAW = Path("D:/poc-dados-data/raw/infodengue")
-AGG = Path("D:/poc-dados-data/revalidacao/sinan_agg")
+Z = RAW / "sprint/infodengue_sprint_24-25.zip"
+RAW = RAW / "infodengue"
+AGG = REVAL_DIR / "sinan_agg"
 OUT = Path(__file__).parent / "saidas"
 ARQ = {3146107: "ouro_preto", 3549904: "sao_jose_dos_campos", 3304201: "resende", 2611606: "recife"}
 pd.set_option("display.width", 200, "display.max_columns", 30, "display.max_rows", 100)
@@ -56,9 +58,9 @@ fora = sn[sn.ibge6.str.startswith("5399")]
 info["5399xx_por_codigo"] = fora.groupby("ibge6").registros.sum().to_dict()
 info["5399xx_por_ano"] = fora.groupby(fora.se // 100).registros.sum().astype(int).to_dict()
 info["sinan_sem_uf_total_top"] = sn[sn.uf.isna()].groupby("ibge6").registros.sum().sort_values(ascending=False).head(8).to_dict()
-sys.path.insert(0, "D:/poc-dados-data/revalidacao/pylib")
+usar_pylib()
 import duckdb
-tmp = Path("D:/poc-dados-data/tmp/rev/ep.duckdb")
+tmp = TMP_DIR / "rev/ep.duckdb"
 tmp.write_bytes(z.read("episcanner/episcanner.duckdb"))
 c = duckdb.connect(str(tmp), read_only=True)
 info["episcanner_tabelas"] = len(c.execute("show tables").fetchall())

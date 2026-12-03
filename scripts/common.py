@@ -2,20 +2,43 @@
 
 Todos os caminhos são relativos à raiz do repositório. Dados brutos ficam em
 data/raw (fora do git); saídas pequenas e reprodutíveis ficam em outputs/.
+
+Cada caminho pode ser trocado por variável de ambiente (sem ela, vale o padrão):
+
+| Variável    | Padrão                  | Uso                                              |
+|-------------|-------------------------|--------------------------------------------------|
+| DATA_DIR    | <repo>/data             | brutos (raw/) e extrações (processed/)           |
+| OUTPUT_DIR  | <repo>/outputs          | saídas agregadas versionadas                     |
+| SINAN_TMP   | $DATA_DIR/raw/sinan_ftp | .dbf temporário do SINAN (vários GB em 2024)     |
+| SPRINT_DIR  | $DATA_DIR/raw/sprint    | base do sprint do IMDC (scripts 20-27)           |
+
+No Windows original, D:/poc-dados-data fazia o papel de DATA_DIR
+(docs/PERCURSO.md §7).
 """
 from __future__ import annotations
 
 import datetime as dt
 import hashlib
 import json
+import os
 from pathlib import Path
 
 import requests
 
 ROOT = Path(__file__).resolve().parents[1]
-RAW = ROOT / "data" / "raw"
-PROCESSED = ROOT / "data" / "processed"
-OUTPUTS = ROOT / "outputs"
+
+
+def _env_path(nome: str, padrao: Path) -> Path:
+    valor = os.environ.get(nome)
+    return Path(valor) if valor else padrao
+
+
+DATA_DIR = _env_path("DATA_DIR", ROOT / "data")
+RAW = DATA_DIR / "raw"
+PROCESSED = DATA_DIR / "processed"
+OUTPUTS = _env_path("OUTPUT_DIR", ROOT / "outputs")
+SINAN_TMP = _env_path("SINAN_TMP", RAW / "sinan_ftp")
+SPRINT_DIR = _env_path("SPRINT_DIR", RAW / "sprint")
 
 for _d in (RAW, PROCESSED, OUTPUTS):
     _d.mkdir(parents=True, exist_ok=True)
@@ -73,10 +96,26 @@ def download(url: str, dest: Path, params: dict | None = None, force: bool = Fal
     return dest
 
 
+def _caminho_manifesto(dest: Path) -> str:
+    """Caminho gravado no manifesto, sempre no formato "data/raw/...".
+
+    Mantém o formato dos registros antigos mesmo quando DATA_DIR fica fora do
+    repositório (antes: dest.relative_to(ROOT), que falhava nesse caso).
+    """
+    dest = dest.resolve()
+    try:
+        return "data/" + dest.relative_to(DATA_DIR.resolve()).as_posix()
+    except ValueError:
+        try:
+            return dest.relative_to(ROOT).as_posix()
+        except ValueError:
+            return dest.as_posix()
+
+
 def log_manifest(url: str, dest: Path) -> None:
     rec = {
         "url": url,
-        "arquivo": str(dest.relative_to(ROOT)).replace("\\", "/"),
+        "arquivo": _caminho_manifesto(dest),
         "bytes": dest.stat().st_size,
         "md5": md5(dest),
         "baixado_em": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),

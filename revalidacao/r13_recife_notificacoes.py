@@ -13,12 +13,14 @@ import io
 import zipfile
 from pathlib import Path
 
+from caminhos import DATA_DIR, PESQUISA_DIR, RAW, REVAL_DIR, TMP_DIR, usar_pylib  # noqa: F401
+
 import pandas as pd
 import requests
 
 OUT = Path(__file__).parent / "saidas"
-Z = Path("D:/poc-dados-data/raw/sprint/infodengue_sprint_24-25.zip")
-API = Path("D:/poc-dados-data/raw/infodengue_snapshots/2026-11-02/2611606.csv")
+Z = RAW / "sprint/infodengue_sprint_24-25.zip"
+API = RAW / "infodengue_snapshots/2026-11-02/2611606.csv"
 UA = {"User-Agent": "revalidacao-TCC-dengue"}
 SINONIMOS = {
     "SEM_PRI": ["SEM_PRI", "ds_semana_sintoma"],

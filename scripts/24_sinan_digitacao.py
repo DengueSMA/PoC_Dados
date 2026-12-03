@@ -13,7 +13,7 @@ from pathlib import Path
 import pandas as pd
 import pyreaddbc
 
-from common import PROCESSED, RAW
+from common import PROCESSED, RAW, SINAN_TMP
 
 spec = importlib.util.spec_from_file_location("s04", Path(__file__).with_name("04_sinan_ftp.py"))
 s04 = importlib.util.module_from_spec(spec)
@@ -21,7 +21,7 @@ spec.loader.exec_module(s04)
 ALVOS = {"520870", "530010", "314610", "354990", "261160", "330420"}
 s04.ALVOS = {a.encode() for a in ALVOS}
 
-TMP = Path(os.environ.get("SINAN_TMP", "D:/poc-dados-data/tmp"))
+TMP = SINAN_TMP  # antes: padrão D:/poc-dados-data/tmp
 TMP.mkdir(parents=True, exist_ok=True)
 partes = []
 for ano in (2022, 2023, 2024, 2025):

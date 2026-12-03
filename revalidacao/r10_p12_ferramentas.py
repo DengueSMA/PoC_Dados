@@ -12,13 +12,14 @@ import re
 import struct
 from pathlib import Path
 
+from caminhos import DATA_DIR, PESQUISA_DIR, RAW, REVAL_DIR, TMP_DIR, usar_pylib  # noqa: F401
+
 import numpy as np
 import pandas as pd
 import pyreaddbc
 
-RAW = Path("D:/poc-dados-data/raw")
-TMP = Path("D:/poc-dados-data/tmp/rev")
-AGG = Path("D:/poc-dados-data/revalidacao/sinan_agg")
+TMP = TMP_DIR / "rev"
+AGG = REVAL_DIR / "sinan_agg"
 OUT = Path(__file__).parent / "saidas"
 TMP.mkdir(parents=True, exist_ok=True)
 COLS = ["ID_MN_RESI", "ID_MUNICIP", "SEM_PRI", "CLASSI_FIN", "CRITERIO", "TPAUTOCTO", "EVOLUCAO", "HOSPITALIZ"]

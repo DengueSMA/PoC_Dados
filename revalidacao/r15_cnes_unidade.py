@@ -12,13 +12,15 @@ import struct
 from ftplib import FTP
 from pathlib import Path
 
+from caminhos import DATA_DIR, PESQUISA_DIR, RAW, REVAL_DIR, TMP_DIR, usar_pylib  # noqa: F401
+
 import numpy as np
 import pandas as pd
 import pyreaddbc
 
-RAW = Path("D:/poc-dados-data/raw/sinan_ftp")
-CN = Path("D:/poc-dados-data/revalidacao/cnes")
-TMP = Path("D:/poc-dados-data/tmp/rev")
+RAW = RAW / "sinan_ftp"
+CN = REVAL_DIR / "cnes"
+TMP = TMP_DIR / "rev"
 OUT = Path(__file__).parent / "saidas"
 for d in (CN, TMP):
     d.mkdir(parents=True, exist_ok=True)

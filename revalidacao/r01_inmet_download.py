@@ -4,9 +4,11 @@ import hashlib
 import json
 from pathlib import Path
 
+from caminhos import DATA_DIR, PESQUISA_DIR, RAW, REVAL_DIR, TMP_DIR, usar_pylib  # noqa: F401
+
 import requests
 
-DEST = Path("D:/poc-dados-data/revalidacao/inmet")
+DEST = REVAL_DIR / "inmet"
 LOG = Path(__file__).parent / "saidas" / "inmet_downloads.jsonl"
 with open(LOG, "a", encoding="utf-8") as saida:
     for ano in (2014, 2016, 2017, 2019, 2020, 2022):

@@ -16,9 +16,9 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from common import OUTPUTS, PROCESSED, RAW, download
+from common import OUTPUTS, PROCESSED, RAW, SPRINT_DIR, download
 
-DIR = Path(os.environ.get("SPRINT_DIR", "D:/poc-dados-data/raw/sprint")) / "extraido"
+DIR = SPRINT_DIR / "extraido"
 OUT = OUTPUTS / "sprint"
 ESTACOES = {"A002": (5208707, "Goiânia"), "A001": (5300108, "Brasília"), "A301": (2611606, "Recife")}
 ANOS = [2015, 2018, 2021, 2023, 2024]

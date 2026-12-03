@@ -7,10 +7,12 @@ import io
 import zipfile
 from pathlib import Path
 
+from caminhos import DATA_DIR, PESQUISA_DIR, RAW, REVAL_DIR, TMP_DIR, usar_pylib  # noqa: F401
+
 import pandas as pd
 import pyogrio
 
-IBGE = Path("D:/poc-dados-data/raw/ibge")
+IBGE = RAW / "ibge"
 OUT = Path(__file__).parent / "saidas"
 MUN = {"5208707": ("Goiânia", "GO"), "5300108": ("Brasília", "DF"), "3146107": ("Ouro Preto (só registro de falha)", "MG")}
 z = zipfile.ZipFile(IBGE / "Agregados_por_setores_basico_BR_20260520.zip")

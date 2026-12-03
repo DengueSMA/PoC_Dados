@@ -9,13 +9,15 @@ import io
 import zipfile
 from pathlib import Path
 
+from caminhos import DATA_DIR, PESQUISA_DIR, RAW, REVAL_DIR, TMP_DIR, usar_pylib  # noqa: F401
+
 import numpy as np
 import pandas as pd
 
-Z = Path("D:/poc-dados-data/raw/sprint/infodengue_sprint_24-25.zip")
-AGG = Path("D:/poc-dados-data/revalidacao/sinan_agg")
-API = Path("D:/poc-dados-data/raw/infodengue_snapshots/2026-11-02")
-CENSO = Path("D:/poc-dados-data/raw/ibge/Agregados_por_setores_basico_BR_20260520.zip")
+Z = RAW / "sprint/infodengue_sprint_24-25.zip"
+AGG = REVAL_DIR / "sinan_agg"
+API = RAW / "infodengue_snapshots/2026-11-02"
+CENSO = RAW / "ibge/Agregados_por_setores_basico_BR_20260520.zip"
 FINAL = Path(__file__).parents[1] / "outputs" / "sprint" / "final"
 OUT = Path(__file__).parent / "saidas"
 MUN = {5208707: "Goiânia", 5300108: "Brasília", 3146107: "Ouro Preto", 3549904: "São José dos Campos", 2611606: "Recife", 3304201: "Resende"}

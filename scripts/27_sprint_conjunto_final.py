@@ -13,9 +13,9 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from common import OUTPUTS, PROCESSED
+from common import OUTPUTS, PROCESSED, SPRINT_DIR
 
-DIR = Path(os.environ.get("SPRINT_DIR", "D:/poc-dados-data/raw/sprint")) / "extraido"
+DIR = SPRINT_DIR / "extraido"
 OUT = OUTPUTS / "sprint" / "final"
 OUT.mkdir(parents=True, exist_ok=True)
 SNAP_SINAN = "2026-10-05"

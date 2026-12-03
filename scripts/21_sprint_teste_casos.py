@@ -16,9 +16,9 @@ from pathlib import Path
 
 import pandas as pd
 
-from common import OUTPUTS, PROCESSED, RAW
+from common import OUTPUTS, PROCESSED, RAW, SPRINT_DIR
 
-DIR = Path(os.environ.get("SPRINT_DIR", "D:/poc-dados-data/raw/sprint")) / "extraido"
+DIR = SPRINT_DIR / "extraido"
 OUT = OUTPUTS / "sprint"
 ULTIMA_SE_SPRINT = 202424
 CANDIDATOS = {

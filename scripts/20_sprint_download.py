@@ -2,7 +2,7 @@
 e extrai o zip, sem refazer o download se o arquivo já existir.
 
 Zenodo: https://doi.org/10.5281/zenodo.13328231 (CC BY 4.0)
-Saída: D:/poc-dados-data/raw/sprint (ou $SPRINT_DIR) e outputs/sprint/arquivos.csv
+Saída: $SPRINT_DIR (padrão data/raw/sprint; no Windows original, D:/poc-dados-data/raw/sprint) e outputs/sprint/arquivos.csv
 """
 import os
 import zipfile
@@ -11,11 +11,11 @@ from pathlib import Path
 import pandas as pd
 import requests
 
-from common import OUTPUTS, UA, md5
+from common import OUTPUTS, SPRINT_DIR, UA, md5
 
 URL = "https://zenodo.org/api/records/13328231/files/infodengue_sprint_24-25.zip/content"
 MD5_ESPERADO = "66ab6e5efe7566afca390f51a160310a"
-DIR = Path(os.environ.get("SPRINT_DIR", "D:/poc-dados-data/raw/sprint"))
+DIR = SPRINT_DIR
 ZIP = DIR / "infodengue_sprint_24-25.zip"
 EXTRAIDO = DIR / "extraido"
 OUT = OUTPUTS / "sprint"

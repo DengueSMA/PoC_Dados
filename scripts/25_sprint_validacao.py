@@ -22,9 +22,9 @@ import numpy as np
 import pandas as pd
 import requests
 
-from common import OUTPUTS, PROCESSED, RAW, UA
+from common import OUTPUTS, PROCESSED, RAW, SPRINT_DIR, UA
 
-DIR = Path(os.environ.get("SPRINT_DIR", "D:/poc-dados-data/raw/sprint")) / "extraido"
+DIR = SPRINT_DIR / "extraido"
 OUT = OUTPUTS / "sprint"
 SNAP_SINAN = "2026-10-05"
 SNAP_API_ANTIGA = "2026-10-05"

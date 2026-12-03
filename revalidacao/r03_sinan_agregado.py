@@ -4,7 +4,7 @@ Referência independente para auditar o sprint; não é entrada do modelo.
 Leitura em blocos com numpy e checkpoint por arquivo: pode ser interrompida e retomada.
 Não importa nada dos scripts antigos. Prováveis = CLASSI_FIN != 5. Grava só contagens.
 Saídas:
-  D:/poc-dados-data/revalidacao/sinan_agg/agg_<ano>.parquet (arquivo, ibge6, se, classi, registros)
+  $REVAL_DIR/sinan_agg/agg_<ano>.parquet (antes D:/poc-dados-data/revalidacao) (arquivo, ibge6, se, classi, registros)
   saidas/i8_sinan_arquivos.csv, saidas/i8_classi_fin.csv, saidas/i8_campos.txt
 """
 import hashlib
@@ -13,13 +13,15 @@ import struct
 from collections import Counter
 from pathlib import Path
 
+from caminhos import DATA_DIR, PESQUISA_DIR, RAW, REVAL_DIR, TMP_DIR, usar_pylib  # noqa: F401
+
 import numpy as np
 import pandas as pd
 import pyreaddbc
 
-RAW = Path("D:/poc-dados-data/raw/sinan_ftp")
-TMP = Path("D:/poc-dados-data/tmp/rev")
-AGG = Path("D:/poc-dados-data/revalidacao/sinan_agg")
+RAW = RAW / "sinan_ftp"
+TMP = TMP_DIR / "rev"
+AGG = REVAL_DIR / "sinan_agg"
 for d in (TMP, AGG):
     d.mkdir(parents=True, exist_ok=True)
 OUT = Path(__file__).parent / "saidas"

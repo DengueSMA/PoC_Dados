@@ -2,11 +2,13 @@
 import sys
 from pathlib import Path
 
-sys.path.insert(0, "D:/poc-dados-data/revalidacao/pylib")
+from caminhos import DATA_DIR, PESQUISA_DIR, RAW, REVAL_DIR, TMP_DIR, usar_pylib  # noqa: F401
+
+usar_pylib()
 import fitz
 
-B = Path("C:/Users/raque/OneDrive/Documentos/tcc/pesquisa/objetivos")
-OUT = Path("D:/poc-dados-data/revalidacao/figuras")
+B = PESQUISA_DIR
+OUT = REVAL_DIR / "figuras"
 OUT.mkdir(exist_ok=True)
 for arq, pg, nome in [("leveraging.pdf", 8, "fig2"), ("suplementar-original.pdf", 1, "figS1")]:
     d = fitz.open(B / arq)

@@ -12,11 +12,13 @@ import io
 import zipfile
 from pathlib import Path
 
+from caminhos import DATA_DIR, PESQUISA_DIR, RAW, REVAL_DIR, TMP_DIR, usar_pylib  # noqa: F401
+
 import pandas as pd
 
-IBGE = Path("D:/poc-dados-data/raw/ibge")
-API = Path("D:/poc-dados-data/raw/infodengue_grandes")
-AGG = Path("D:/poc-dados-data/revalidacao/sinan_agg")
+IBGE = RAW / "ibge"
+API = RAW / "infodengue_grandes"
+AGG = REVAL_DIR / "sinan_agg"
 OUT = Path(__file__).parent / "saidas"
 IMDC = {"AM", "CE", "GO", "MG", "PR"}
 UF_COD = {"13": "AM", "23": "CE", "52": "GO", "31": "MG", "41": "PR"}

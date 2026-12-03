@@ -10,9 +10,9 @@ import duckdb
 import numpy as np
 import pandas as pd
 
-from common import OUTPUTS
+from common import OUTPUTS, SPRINT_DIR
 
-DIR = Path(os.environ.get("SPRINT_DIR", "D:/poc-dados-data/raw/sprint")) / "extraido"
+DIR = SPRINT_DIR / "extraido"
 OUT = OUTPUTS / "sprint"
 CANDIDATOS = {
     5208707: "Goiânia", 5300108: "Brasília", 3146107: "Ouro Preto", 3549904: "São José dos Campos",

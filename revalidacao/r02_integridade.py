@@ -7,9 +7,11 @@ import hashlib
 import json
 from pathlib import Path
 
+from caminhos import DATA_DIR, PESQUISA_DIR, RAW, REVAL_DIR, TMP_DIR, usar_pylib  # noqa: F401
+
 import pandas as pd
 
-RAIZ = Path("D:/poc-dados-data")
+RAIZ = DATA_DIR
 SAIDA = Path(__file__).parent / "saidas"
 man = {}
 for l in (RAIZ / "raw" / "manifest.jsonl").read_text(encoding="utf-8").splitlines():

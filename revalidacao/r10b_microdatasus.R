@@ -1,6 +1,8 @@
 # P12: contagens de SJC/2015 pelo microdatasus, em nova chamada ao FTP do DATASUS.
 # Saída: saidas/p12_microdatasus.json
-.libPaths("D:/poc-dados-R/library")
+# Biblioteca R opcional (no Windows original: D:/poc-dados-R/library). No Docker o microdatasus já está na imagem.
+# Rodar da raiz do repositório: Rscript revalidacao/r10b_microdatasus.R
+if (nzchar(Sys.getenv("POC_R_LIB"))) .libPaths(c(Sys.getenv("POC_R_LIB"), .libPaths()))
 library(microdatasus)
 vars <- c("ID_MN_RESI", "ID_MUNICIP", "CLASSI_FIN", "CRITERIO", "TPAUTOCTO", "EVOLUCAO", "HOSPITALIZ")
 d <- fetch_datasus(year_start = 2015, year_end = 2015, information_system = "SINAN-DENGUE", vars = vars)

@@ -7,12 +7,14 @@ Saída: saidas/r14_notificacao_residencia.csv
 import struct
 from pathlib import Path
 
+from caminhos import DATA_DIR, PESQUISA_DIR, RAW, REVAL_DIR, TMP_DIR, usar_pylib  # noqa: F401
+
 import numpy as np
 import pandas as pd
 import pyreaddbc
 
-RAW = Path("D:/poc-dados-data/raw/sinan_ftp")
-TMP = Path("D:/poc-dados-data/tmp/rev")
+RAW = RAW / "sinan_ftp"
+TMP = TMP_DIR / "rev"
 TMP.mkdir(parents=True, exist_ok=True)
 OUT = Path(__file__).parent / "saidas"
 ALVO = {b"261160": "Recife", b"354990": "São José dos Campos", b"520870": "Goiânia", b"530010": "Brasília", b"330420": "Resende"}
